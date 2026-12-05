@@ -236,6 +236,7 @@ namespace fabomatic
       changeStatus(Status::NotAllowed);
       beepFail();
       Tasks::delay(conf::lcd::SHORT_MESSAGE_DELAY);
+      return false;
     }
 
     return true;
@@ -669,7 +670,14 @@ namespace fabomatic
       }
       if (req->request_type == "stop")
       {
-        logout();
+        if (!machine.isFree())
+        {
+          logout();
+        }
+        else
+        {
+          ESP_LOGW(TAG, "Ignoring stop request from backend: machine is not in use");
+        }
       }
     }
   }
