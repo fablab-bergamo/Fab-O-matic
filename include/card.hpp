@@ -34,15 +34,18 @@ namespace fabomatic::card
   /**
    * @brief Returns an UID from its string representation
    * @param str hex string to convert
-   * @return uid value
+   * @return uid value, or card::INVALID if the string is not an hex number
    */
   [[nodiscard]] inline auto str_uid(const std::string &str) -> card::uid_t
   {
-    uint64_t ll_value;
+    uint64_t ll_value{INVALID};
 
     std::stringstream ss{};
     ss << std::hex << str;
-    ss >> ll_value;
+    if (!(ss >> ll_value))
+    {
+      return INVALID;
+    }
 
     return ll_value;
   }

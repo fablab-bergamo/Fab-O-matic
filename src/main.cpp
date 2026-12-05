@@ -78,7 +78,7 @@ namespace fabomatic
         const auto response = Board::logic.getServer().inUse(
             machine.getActiveUser().card_uid,
             machine.getUsageDuration());
-        if (!response)
+        if (!response->request_ok)
         {
           ESP_LOGE(TAG, "taskConnect - inUse failed");
         }
