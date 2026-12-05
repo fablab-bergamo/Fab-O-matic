@@ -9,3 +9,5 @@ secrets.hpp
 tools/__pycache__/
 build/
 managed_components/
+# Per-user Claude Code settings
+.claude/settings.local.json
