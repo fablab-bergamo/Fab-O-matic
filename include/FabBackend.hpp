@@ -95,6 +95,8 @@ namespace fabomatic
 
     auto connect() -> bool;
     auto connectWiFi() -> bool;
+    /// @brief Indicates if the IP link is usable (WiFi connected, or always true with WIFI_SIMULATION)
+    [[nodiscard]] static auto linkUp() -> bool;
     auto loop() -> bool;
 
     auto configure(const SavedConfig &config) -> void; // Must be called before using the server

@@ -11,6 +11,17 @@
 #include <string_view>
 #include <array>
 
+#if (WIFI_SIMULATION)
+#include <Network.h>
+#include <atomic>
+
+namespace
+{
+  /// Set once the TCP/IP stack is running; read by the mock broker thread through linkUp()
+  std::atomic<bool> simulated_link_up{false};
+} // namespace
+#endif
+
 namespace fabomatic
 {
   /**
@@ -26,7 +37,11 @@ namespace fabomatic
     mqtt_user = config.mqtt_user;
     mqtt_password = config.mqtt_password;
 
-#if (PINS_WOKWI)
+#if (WIFI_SIMULATION)
+    // No radio (e.g. QEMU): the mock MQTT broker is reached over the loopback interface
+    channel = -1;
+    broker_hostname = "127.0.0.1";
+#elif (PINS_WOKWI)
     channel = 6;
     broker_hostname = "localhost";
 #else
@@ -284,6 +299,15 @@ namespace fabomatic
    */
   bool FabBackend::connectWiFi()
   {
+#if (WIFI_SIMULATION)
+    // There is no WiFi to associate to: only the TCP/IP stack is needed for the loopback interface
+    if (!simulated_link_up)
+    {
+      simulated_link_up = Network.begin();
+      ESP_LOGI(TAG, "FabServer::connectWiFi() : WiFi is simulated, TCP/IP stack started=%d", simulated_link_up.load());
+    }
+    return simulated_link_up;
+#else
     static constexpr auto NB_TRIES = 15;
     static constexpr auto DELAY_MS = 250ms;
 
@@ -307,6 +331,21 @@ namespace fabomatic
       }
     }
     return WiFi.status() == WL_CONNECTED;
+#endif
+  }
+
+  /**
+   * @brief Indicates if the IP link is usable.
+   *
+   * @return true if WiFi is connected. With WIFI_SIMULATION there is no radio and the link is always up.
+   */
+  bool FabBackend::linkUp()
+  {
+#if (WIFI_SIMULATION)
+    return simulated_link_up;
+#else
+    return WiFi.status() == WL_CONNECTED;
+#endif
   }
 
   /**
@@ -316,12 +355,10 @@ namespace fabomatic
    */
   bool FabBackend::connect()
   {
-    const auto status = WiFi.status();
-
-    ESP_LOGD(TAG, "FabServer::connect() called, Wifi status=%d", status);
+    ESP_LOGD(TAG, "FabServer::connect() called, link up=%d", linkUp());
 
     // Check if WiFi network is available, and if not, try to connect
-    if (status != WL_CONNECTED)
+    if (!linkUp())
     {
       mqtt_connected = false;
 
@@ -335,7 +372,7 @@ namespace fabomatic
     }
 
     // Check if WiFi is available but MQTT client is not
-    if (WiFi.status() == WL_CONNECTED &&
+    if (linkUp() &&
         !client.connected())
     {
       IPAddress ip;

@@ -1,6 +1,7 @@
 #if (MQTT_SIMULATION)
 
 #include "mock/MockMQTTBroker.hpp"
+#include "FabBackend.hpp"
 #include "Logging.hpp"
 #include "conf.hpp"
 #include "secrets.hpp"
@@ -22,16 +23,23 @@ namespace fabomatic
   auto MockMQTTBroker::start() -> void
   {
     // Wait for the Wi-Fi to connect
-    while (WiFi.status() != WL_CONNECTED)
+    while (!FabBackend::linkUp())
     {
-      ESP_LOGD(TAG2, "MQTT BROKER: WiFi status changed to %d", WiFi.status());
+      ESP_LOGD(TAG2, "MQTT BROKER: network link is down");
       is_running = false;
       return;
     }
     // Initialize the broker if it's not running
     if (!is_running)
     {
-      is_running = init(conf::mqtt::PORT_NUMBER, true);
+#if (WIFI_SIMULATION)
+      // The broker library checks WiFi.isConnected() itself: without a radio it would report
+      // a lost connection on every update and never accept a client
+      constexpr auto check_wifi = false;
+#else
+      constexpr auto check_wifi = true;
+#endif
+      is_running = init(conf::mqtt::PORT_NUMBER, check_wifi);
       ESP_LOGI(TAG2, "MQTT BROKER: started with result %d", is_running);
     }
   }

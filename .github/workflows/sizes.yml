@@ -58,7 +58,10 @@ jobs:
         run: cp .pio/build/${{ matrix.variant }}/firmware.map ../firmware.map.previous
       # Now compares both MAP files with esp_idf_size
       - name: Compare MAP files
-        run: python -m esp_idf_size --format=text --diff=../firmware.map.previous ../firmware.map.latest -o size_report.txt
+        # The table goes to size_report.txt, the "Total image size" line goes to the console (stderr): keep both
+        run: |
+          python -m esp_idf_size --format=text --diff=../firmware.map.previous ../firmware.map.latest -o size_report.txt > size_summary.txt 2>&1
+          cat size_summary.txt
       # Detailed report
       - name: Compare MAP files
         run: python -m esp_idf_size --archives --format=text --diff=../firmware.map.previous ../firmware.map.latest -o size_report_details.txt        
@@ -69,6 +72,7 @@ jobs:
           name: ${{ matrix.variant }}_size_report
           path: |
             size_report.txt
+            size_summary.txt
             size_report_details.txt
           retention-days: 90
       # If this comes from a pull request, comment the size changes
@@ -101,11 +105,19 @@ jobs:
               const truncatedReport = report.length > 63*1024 ?
                   report.substring(0, 63*1024) + '... (truncated)' :
                   report;
+              // "Total image size" line printed by esp_idf_size on stdout
+              const summary = fs.existsSync('size_summary.txt') ? fs.readFileSync('size_summary.txt', 'utf8') : '';
+              const totalLine = summary.split('\n').find(line => line.startsWith('Total image size')) || '';
+              // In diff mode esp_idf_size only lists the rows that changed: no table row means identical sizes
+              const hasChanges = report.split('\n').some(line => line.startsWith('│'));
+              const details = hasChanges ?
+                  '```\n' + truncatedReport + '\n```' :
+                  'No size change: both builds have identical memory usage.';
               github.rest.issues.createComment({
                 issue_number: context.issue.number,
                 owner: context.repo.owner,
                 repo: context.repo.repo,
-                body: '## Firmware size changes for ${{ matrix.variant }}\n\nCommit CURRENT ${{ github.event.pull_request.head.sha }} vs REFERENCE ${{ github.event.pull_request.base.sha }}\n```\n' + truncatedReport + '\n```'
+                body: '## Firmware size changes for ${{ matrix.variant }}\n\nCommit CURRENT ${{ github.event.pull_request.head.sha }} vs REFERENCE ${{ github.event.pull_request.base.sha }}\n\n' + (totalLine ? totalLine.trim() + '\n\n' : '') + details
               });
             }
        
