@@ -81,6 +81,17 @@ jobs:
           path: FW-${{ matrix.variant }}-${{ inputs.version }}.zip
           retention-days: 90
 
+  # A failed build must not leave the tag behind, or the release cannot be run again
+  cleanup:
+    needs: [tag, build]
+    if: ${{ failure() && needs.tag.result == 'success' }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Delete the tag of the failed release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X DELETE "repos/${{ github.repository }}/git/refs/tags/${{ inputs.version }}"
+
   release:
     needs: build
     runs-on: ubuntu-latest
