@@ -1,1 +1,17 @@
 *.html linguist-detectable=false
+
+# Text files are stored with LF line endings, whatever the tool or OS used to edit them
+* text=auto eol=lf
+
+# Hardware project files and pictures: never converted or diffed as text
+*.pdf binary
+*.zip binary
+*.png binary
+*.jpg binary
+*.gif binary
+*.xlsx binary
+*.stl binary
+*.f3d binary
+*.FCStd binary
+*.epro binary
+*.eprj binary
