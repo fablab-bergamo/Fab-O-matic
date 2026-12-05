@@ -2,18 +2,18 @@ name: C++ Linter check
 
 on:
   workflow_dispatch:
+  pull_request:
   push:
     tags:
       - '*' # Push events to all tags
 
 concurrency:
-  group: ${{ github.workflow }}-${{ github.ref }}
+  group: ${{ github.workflow }}-${{ github.head_ref || github.ref }}
   cancel-in-progress: true
 
 jobs:
   linter:
     runs-on: ubuntu-latest
-    continue-on-error: true
     strategy:
       matrix:
         variant:
@@ -34,11 +34,13 @@ jobs:
         run: pip install --upgrade platformio
       - name: Use secrets.hpp.example as base for the build
         run: cp conf/secrets.hpp.example conf/secrets.hpp
-        # save the output of the linter to a file
-        # and upload it as an artifact
+        # The output is shown in the job log and uploaded as an artifact.
+        # 'shell: bash' enables pipefail, so a high severity defect fails the job despite the pipe.
       - name: Check PlatformIO Project with linter
-        run: pio check --environment ${{ matrix.variant }} --fail-on-defect=high > ${{ matrix.variant }}-pio-check.txt
+        shell: bash
+        run: pio check --environment ${{ matrix.variant }} --fail-on-defect=high | tee ${{ matrix.variant }}-pio-check.txt
       - name: Upload linter output
+        if: always()
         uses: actions/upload-artifact@v7
         with:
           name: PIO Check output
