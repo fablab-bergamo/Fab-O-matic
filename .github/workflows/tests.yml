@@ -2,14 +2,17 @@ name: Test suite based on Wokwi CLI
 
 on:
   workflow_dispatch:
+  # Wokwi CI minutes are limited: run on pull requests only (not on every push),
+  # and only when something that ends up in the test firmware changes.
   pull_request:
-  push:
     paths:
     - 'src/**'
     - 'conf/**'
     - 'include/**'
     - 'test/**'
     - 'platformio.ini'
+    - 'wokwi.toml'
+    - 'diagram.json'
     - '.github/workflows/tests.yml'
 concurrency:
   group: ${{ github.head_ref || github.ref_name }} 
