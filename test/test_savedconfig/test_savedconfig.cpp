@@ -149,6 +149,36 @@ namespace fabomatic::tests
     // Online scenario with cache is testing in MQTT testcase with the broker.
   }
 
+  /// @brief Writes a JSON text at the start of the flash area, as another firmware version would do
+  bool write_raw_config(const std::string &json_text)
+  {
+    if (json_text.size() > SavedConfig::MAX_JSON_SIZE || !EEPROM.begin(SavedConfig::MAX_JSON_SIZE + 1))
+    {
+      return false;
+    }
+    for (size_t i = 0; i < json_text.size(); i++)
+    {
+      EEPROM.writeChar(i, json_text[i]);
+    }
+    EEPROM.writeChar(json_text.size(), '\0');
+    return EEPROM.commit();
+  }
+
+  /// @brief Returns the configuration as JSON text, with another layout version number
+  std::string config_with_magic(const SavedConfig &config, int magic)
+  {
+    JsonDocument doc;
+    std::string json_text;
+    const std::string current = config.toString();
+    if (deserializeJson(doc, current) != DeserializationError::Ok)
+    {
+      return json_text;
+    }
+    doc["magic_number"] = magic;
+    serializeJson(doc, json_text);
+    return json_text;
+  }
+
   void test_magic_number()
   {
     auto result1 = SavedConfig::LoadFromEEPROM();
@@ -159,15 +189,25 @@ namespace fabomatic::tests
     TEST_ASSERT_TRUE_MESSAGE(loaded.SaveToEEPROM(), "Loaded config save failed");
     TEST_ASSERT_EQUAL_MESSAGE(original_magic, loaded.magic_number, "Magic number overwritten by application");
 
-    // Force abnormal case after FW update
-    TEST_ASSERT_TRUE(EEPROM.begin(sizeof(SavedConfig)));
-    loaded.magic_number = SavedConfig::MAGIC_NUMBER - 1;
-    EEPROM.put(0, &loaded);
-    TEST_ASSERT_TRUE(EEPROM.commit());
+    loaded.ssid = "MAGIC_TEST";
 
-    // Now check the loaded version is null due to version mismatch
+    // Settings saved by an older firmware are kept after a firmware update
+    const auto older_json = config_with_magic(loaded, SavedConfig::MAGIC_NUMBER - 1);
+    TEST_ASSERT_FALSE_MESSAGE(older_json.empty(), "Cannot build the older config");
+    TEST_ASSERT_TRUE_MESSAGE(write_raw_config(older_json), "Cannot write the older config");
     auto result2 = SavedConfig::LoadFromEEPROM();
-    TEST_ASSERT_FALSE_MESSAGE(result2.has_value(), "Loaded config is not empty");
+    TEST_ASSERT_TRUE_MESSAGE(result2.has_value(), "Config saved by an older version is discarded");
+    TEST_ASSERT_EQUAL_STRING_MESSAGE("MAGIC_TEST", result2.value().ssid.c_str(), "Config saved by an older version is damaged");
+
+    // Settings saved by a newer firmware cannot be trusted after a downgrade
+    const auto newer_json = config_with_magic(loaded, SavedConfig::MAGIC_NUMBER + 1);
+    TEST_ASSERT_FALSE_MESSAGE(newer_json.empty(), "Cannot build the newer config");
+    TEST_ASSERT_TRUE_MESSAGE(write_raw_config(newer_json), "Cannot write the newer config");
+    auto result3 = SavedConfig::LoadFromEEPROM();
+    TEST_ASSERT_FALSE_MESSAGE(result3.has_value(), "Config saved by a newer version is loaded");
+
+    // Leave a valid configuration for the next tests
+    TEST_ASSERT_TRUE_MESSAGE(loaded.SaveToEEPROM(), "Restoring the config failed");
   }
 
   bool test_deserialization(Buffer &buff)
