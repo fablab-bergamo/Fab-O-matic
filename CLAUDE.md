@@ -13,12 +13,15 @@ First build requires `conf/secrets.hpp` — copy it from `conf/secrets.hpp.examp
 ```shell
 pio run -e wokwi                  # build (wokwi env needs no hardware; simulation flags on)
 pio run -e hardware-rev0-en_US    # build a release hardware image
-pio test -e wokwi --without-testing --without-uploading -f test_logic   # build one test image
+pio test -e qemu --without-testing --without-uploading -f test_logic    # build one test image
+python tools/qemu_test.py --log test_logic.log                          # run it in QEMU (needs qemu-system-xtensa, see below)
 pio test --environment esp32-s3 -f test_logic --verbose                 # run one test on attached hardware
 pio check --environment wokwi --fail-on-defect=high                     # clang-tidy lint (as CI runs it)
 ```
 
-Tests (Unity framework, in `test/test_*`) cannot run on the host: they execute either on real hardware over USB, or in the Wokwi ESP32 emulator. CI (tests.yml) builds each test image with `pio test -e wokwi --without-testing --without-uploading -f <test_name>` and runs it with wokwi-cli (requires a Wokwi token). Test suites: test_mqtt, test_logic, test_savedconfig, test_tasks, test_chrono.
+Tests (Unity framework, in `test/test_*`) cannot run on the host: they execute either on real hardware over USB, or in Espressif's QEMU fork (`qemu-system-xtensa` from https://github.com/espressif/qemu/releases, Linux and Windows builds; point `QEMU_ESP32` at the executable or put it in PATH). CI (`tests_qemu.yml`) builds each test image with `pio test -e qemu --without-testing --without-uploading -f <test_name>` and runs it with `tools/qemu_test.py`, which assembles the flash image, reads the serial output and checks the Unity summary. Test suites: test_mqtt, test_logic, test_savedconfig, test_tasks, test_chrono. The Wokwi CI workflow was removed because of the CI-minute limits of the free Wokwi license; the `wokwi` environment remains for the interactive demo.
+
+QEMU limits that shape the `qemu` environment: no WiFi (starting WiFi crashes the firmware, hence `WIFI_SIMULATION`), no RMT peripheral (a NeoPixel write blocks forever, hence the plain LED in `PINS_QEMU`), plain ESP32 only (no S2; the S3 console goes over USB).
 
 Releases are semver-tagged (currently up to `1.0.1`); the `release.yml` workflow (manual `workflow_dispatch`) tags, builds `hardware-rev0-it_IT`/`hardware-rev0-en_US`/`wokwi`, and publishes a GitHub release with the firmware zips. Other CI: `build.yml` (matrix build + firmware artifact upload on every PR), `linter.yml` (clang-tidy via `pio check` on tag push), `sizes.yml`/`tags_sizes.yml` (firmware size diff vs. previous commit/tag, posted as a PR comment), `docs.yml` (Doxygen → GitHub Pages on release).
 
@@ -26,11 +29,12 @@ Releases are semver-tagged (currently up to `1.0.1`); the `release.yml` workflow
 
 Each environment selects GPIO pins via a `PINS_xx` define (mapped in `conf/pins.hpp`) and language via `FABOMATIC_LANG_xx_xx`. Key environments:
 
-- `wokwi` — emulator/demo/tests; sets `MQTT_SIMULATION=true` and `RFID_SIMULATION=true`
+- `wokwi` — Wokwi emulator demo (ESP32-S2); sets `MQTT_SIMULATION=true` and `RFID_SIMULATION=true`
+- `qemu` — test images for QEMU (plain ESP32); same mocks plus `WIFI_SIMULATION=true` and the `PINS_QEMU` pin table
 - `hardware-rev0-it_IT` / `hardware-rev0-en_US` — release builds for real PCBs (ESP32-S3)
 - `esp32-devboard`, `wrover-kit-it_IT` — prototyping/debugging boards
 
-When `RFID_SIMULATION` is set, `RFIDWrapper<MockMrfc522>` replaces the real driver and fakes card taps from the whitelist; when `MQTT_SIMULATION` is set, a `MockMQTTBroker` runs in a separate thread on the ESP32. The tests rely on these mocks.
+When `RFID_SIMULATION` is set, `RFIDWrapper<MockMrfc522>` replaces the real driver and fakes card taps from the whitelist; when `MQTT_SIMULATION` is set, a `MockMQTTBroker` runs in a separate thread on the ESP32. When `WIFI_SIMULATION` is set, `FabBackend` does not associate to WiFi: it only starts the TCP/IP stack and reaches the mock broker on `127.0.0.1`; `FabBackend::linkUp()` is the link check to use instead of `WiFi.status()`. The tests rely on these mocks.
 
 ## Architecture
 

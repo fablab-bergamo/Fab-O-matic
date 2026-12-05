@@ -50,6 +50,17 @@ namespace fabomatic
     };
   }
 
+  /// @brief Returns configuration for the QEMU ESP32 emulator: same wiring as the ESP32 dev board,
+  ///        but a plain LED because driving a NeoPixel blocks forever in the emulator.
+  /// @return pins_config
+  constexpr auto configure_pins_qemu() -> const pins_config
+  {
+    auto config = configure_pins_esp32();
+    config.led.is_neopixel = false;
+    config.led.neopixel_config = 0;
+    return config;
+  }
+
   /// @brief Returns configuration for Wokwi ESP32S2 environment
   /// @return pins_config
   constexpr auto configure_pins_wokwi() -> const pins_config
@@ -231,6 +242,9 @@ namespace fabomatic
 #endif
 #ifdef PINS_WOKWI
     return configure_pins_wokwi();
+#endif
+#ifdef PINS_QEMU
+    return configure_pins_qemu();
 #endif
 #ifdef PINS_ESP32S3
     return configure_pins_esp32s3();

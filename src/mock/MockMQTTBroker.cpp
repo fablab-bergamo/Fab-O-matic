@@ -32,7 +32,14 @@ namespace fabomatic
     // Initialize the broker if it's not running
     if (!is_running)
     {
-      is_running = init(conf::mqtt::PORT_NUMBER, true);
+#if (WIFI_SIMULATION)
+      // The broker library checks WiFi.isConnected() itself: without a radio it would report
+      // a lost connection on every update and never accept a client
+      constexpr auto check_wifi = false;
+#else
+      constexpr auto check_wifi = true;
+#endif
+      is_running = init(conf::mqtt::PORT_NUMBER, check_wifi);
       ESP_LOGI(TAG2, "MQTT BROKER: started with result %d", is_running);
     }
   }

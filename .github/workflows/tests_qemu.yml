@@ -1,7 +1,8 @@
 name: Test suite based on QEMU
 
-# Runs the test suites that do not need WiFi in Espressif's QEMU fork.
-# Unlike Wokwi this needs no token and has no usage quota.
+# Runs the test suites in Espressif's QEMU fork (no token, no usage quota).
+# QEMU has no WiFi: the 'qemu' environment simulates the link (WIFI_SIMULATION) and
+# the firmware talks to its own mock MQTT broker over the loopback interface.
 on:
   workflow_dispatch:
   pull_request:
@@ -24,9 +25,11 @@ jobs:
       fail-fast: false
       matrix:
         tests:
-          - test_chrono
-          - test_tasks
+          - test_mqtt
+          - test_logic
           - test_savedconfig
+          - test_tasks
+          - test_chrono
     steps:
       - uses: actions/checkout@v7
         with:
