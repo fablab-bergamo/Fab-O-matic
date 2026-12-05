@@ -127,6 +127,11 @@ namespace fabomatic::tests
 
     TEST_ASSERT_TRUE_MESSAGE(server.hasBufferedMsg(), "There are pending messages");
     TEST_ASSERT_TRUE_MESSAGE(server.saveBuffer(), "Saving pending messages works");
+
+    // A full buffer must not damage the saved configuration
+    const auto saved = SavedConfig::LoadFromEEPROM();
+    TEST_ASSERT_TRUE_MESSAGE(saved.has_value(), "Saved configuration cannot be read back");
+    TEST_ASSERT_TRUE_MESSAGE(saved.value().message_buffer.count() > 0, "No message has been persisted");
   }
 
   void test_check_transmission()

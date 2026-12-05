@@ -35,7 +35,13 @@ namespace fabomatic
     [[nodiscard]] static auto fromJsonDocument(const std::string &json_text) -> std::optional<SavedConfig>;
 
   public:
-    static constexpr auto MAGIC_NUMBER = 0x51; // Increment when changing the struct
+    /// @brief Version of the persisted layout: increment when changing the persisted fields.
+    /// @note Settings saved by an older version are still loaded (fields they lack keep their
+    ///       default value); only settings saved by a newer version are discarded.
+    static constexpr auto MAGIC_NUMBER = 0x51;
+
+    /// @brief Largest JSON text which fits in the flash area (one byte is kept for the terminator)
+    static constexpr size_t MAX_JSON_SIZE = JSON_DOC_SIZE - 1;
 
     // Magic number to check if the EEPROM is initialized
     mutable uint8_t magic_number{0};
@@ -77,8 +83,12 @@ namespace fabomatic
     SavedConfig() = default;
 
     /// @brief Saves the configuration to EEPROM
-    /// @return true if successful
+    /// @return true if successful, false if the write failed or the configuration exceeds
+    ///         MAX_JSON_SIZE (nothing is written then, the previous contents stay valid)
     auto SaveToEEPROM() const -> bool;
+
+    /// @brief Size of the configuration once serialized as JSON text, to compare with MAX_JSON_SIZE
+    [[nodiscard]] auto jsonSize() const -> size_t;
 
     /// @brief Sets the machine ID (converting to string)
     auto setMachineID(MachineID id) -> void;
@@ -89,7 +99,7 @@ namespace fabomatic
     /// @brief Returns a json-prettified fragment for logging
     [[nodiscard]] auto toString() const -> std::string;
 
-    /// @brief Loads the configuration from EEPROM if available and matching revision number
+    /// @brief Loads the configuration from EEPROM if available and not saved by a newer revision
     /// @return std::nullopt if not valid, SavedConfig otherwise
     [[nodiscard]] static auto LoadFromEEPROM() -> std::optional<SavedConfig>;
 

@@ -727,10 +727,23 @@ namespace fabomatic
     auto sc = SavedConfig::LoadFromEEPROM().value_or(SavedConfig::DefaultConfig());
     sc.message_buffer = buffer;
 
+    // The flash area is limited: persist the most recent messages if they do not all fit.
+    // The buffer in memory is left untouched.
+    auto not_persisted = 0;
+    while (sc.message_buffer.count() > 0 && sc.jsonSize() > SavedConfig::MAX_JSON_SIZE)
+    {
+      [[maybe_unused]] const auto oldest = sc.message_buffer.getMessage();
+      not_persisted++;
+    }
+    if (not_persisted > 0)
+    {
+      ESP_LOGW(TAG, "Buffered messages exceed the flash area, the %d oldest are not persisted", not_persisted);
+    }
+
     if (sc.SaveToEEPROM())
     {
       buffer.setChanged(false);
-      ESP_LOGI(TAG, "Saved %d buffered messages", buffer.count());
+      ESP_LOGI(TAG, "Saved %d buffered messages", sc.message_buffer.count());
       return true;
     }
 

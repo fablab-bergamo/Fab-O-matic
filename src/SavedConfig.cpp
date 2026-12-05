@@ -182,6 +182,14 @@ namespace fabomatic
     }
 
     const auto &doc = toJsonDocument();
+
+    // A truncated JSON text cannot be read back: the whole configuration would be lost at next boot
+    if (const auto needed = measureJson(doc); needed > MAX_JSON_SIZE)
+    {
+      ESP_LOGE(TAG, "SavedConfig::SaveToEEPROM() : configuration is too large (%zu > %zu bytes), not saved", needed, MAX_JSON_SIZE);
+      return false;
+    }
+
     serializeJson(doc, SavedConfig::json_buffer);
 
     json_buffer.resize(JSON_DOC_SIZE); // Ensure the buffer is the correct size as serialize may have resized it
@@ -206,6 +214,11 @@ namespace fabomatic
 
     ESP_LOGE(TAG, "EEPROM commit failure");
     return false;
+  }
+
+  auto SavedConfig::jsonSize() const -> size_t
+  {
+    return measureJson(toJsonDocument());
   }
 
   auto SavedConfig::toString() const -> std::string

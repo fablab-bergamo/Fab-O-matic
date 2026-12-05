@@ -303,6 +303,35 @@ namespace fabomatic::tests
     TEST_ASSERT_TRUE_MESSAGE(test_deserialization(buff), "JSON works for full buffer");
     TEST_ASSERT_TRUE_MESSAGE(buff.hasChanged(), "Buffer has pending changes");
   }
+
+  /// @brief A configuration which does not fit in the flash area must be refused, not truncated
+  void test_oversized_config()
+  {
+    if constexpr (!conf::debug::ENABLE_BUFFERING)
+      return;
+
+    auto config = SavedConfig::DefaultConfig();
+    config.ssid = "OVERSIZED_TEST";
+    TEST_ASSERT_TRUE_MESSAGE(config.SaveToEEPROM(), "Config without messages is saved");
+    TEST_ASSERT_TRUE_MESSAGE(config.jsonSize() <= SavedConfig::MAX_JSON_SIZE, "Config without messages fits");
+
+    // Fill the buffer with messages too long to fit all together
+    const std::string long_message(200, 'x');
+    for (auto msg_num = 0; msg_num < Buffer::MAX_MESSAGES; msg_num++)
+    {
+      const BufferedMsg bmsg{long_message, "machine/1", true};
+      config.message_buffer.push_back(bmsg);
+    }
+
+    TEST_ASSERT_TRUE_MESSAGE(config.jsonSize() > SavedConfig::MAX_JSON_SIZE, "Config with a full buffer is oversized");
+    TEST_ASSERT_FALSE_MESSAGE(config.SaveToEEPROM(), "Oversized config must not be saved");
+
+    // The previous contents must still be readable
+    const auto reloaded = SavedConfig::LoadFromEEPROM();
+    TEST_ASSERT_TRUE_MESSAGE(reloaded.has_value(), "Previous config is lost");
+    TEST_ASSERT_EQUAL_STRING_MESSAGE("OVERSIZED_TEST", reloaded.value().ssid.c_str(), "Previous config is damaged");
+    TEST_ASSERT_EQUAL_MESSAGE(0, reloaded.value().message_buffer.count(), "Previous config has no messages");
+  }
 } // namespace fabomatic::tests
 
 void tearDown(void)
@@ -328,6 +357,7 @@ void setup()
   RUN_TEST(fabomatic::tests::test_magic_number);
   RUN_TEST(fabomatic::tests::test_rfid_cache);
   RUN_TEST(fabomatic::tests::test_buffered_msg);
+  RUN_TEST(fabomatic::tests::test_oversized_config);
 
   if (original.has_value())
   {
