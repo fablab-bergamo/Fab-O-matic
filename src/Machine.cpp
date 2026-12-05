@@ -66,6 +66,9 @@ namespace fabomatic
       active = true;
       current_user = user;
       power(true);
+      // Switching on may have failed (MQTT switch unreachable): the power-off countdown of the
+      // previous session must not expire while this user is working.
+      logoff_timestamp = std::nullopt;
       usage_start_timestamp = fabomatic::Tasks::arduinoNow();
       return true;
     }
