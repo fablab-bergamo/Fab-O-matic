@@ -236,6 +236,7 @@ namespace fabomatic
       changeStatus(Status::NotAllowed);
       beepFail();
       Tasks::delay(conf::lcd::SHORT_MESSAGE_DELAY);
+      return false;
     }
 
     return true;
@@ -642,8 +643,9 @@ namespace fabomatic
   auto BoardLogic::getHostname() const -> std::string
   {
     // Hostname is BOARD + machine_id (which shall be unique) e.g. BOARD1
-    return conf::default_config::hostname.data() +
-           std::to_string(conf::default_config::machine_id.id);
+    // The machine id may have been set in the configuration portal: use it when available
+    const auto machine_id = machine.isConfigured() ? machine.getMachineId() : conf::default_config::machine_id;
+    return std::string{conf::default_config::hostname} + std::to_string(machine_id.id);
   }
 
   auto BoardLogic::processBackendRequests() -> void
@@ -668,7 +670,14 @@ namespace fabomatic
       }
       if (req->request_type == "stop")
       {
-        logout();
+        if (!machine.isFree())
+        {
+          logout();
+        }
+        else
+        {
+          ESP_LOGW(TAG, "Ignoring stop request from backend: machine is not in use");
+        }
       }
     }
   }

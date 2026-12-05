@@ -108,12 +108,7 @@ namespace fabomatic
 
     ESP_LOGE(TAG, "MQTT Client: failure to send query %s", query.payload().data());
 
-    // Do not send twice if response did not arrive
-    if (query.buffered() && !published)
-    {
-      const auto &msg = BufferedMsg{query.payload(), topic, query.waitForReply()};
-      buffer.push_back(msg);
-    }
+    // Buffering the query for a later replay is left to the caller, so that it is queued only once
 
     if (published)
     {
@@ -697,12 +692,10 @@ namespace fabomatic
         {
           ESP_LOGW(TAG, "Retransmitting buffered message failed!");
 
-          // If it has been published but not answered, do not try again
-          if (result == PublishResult::PublishedWithoutAnswer)
-          {
-            const auto &bmsg = BufferedMsg{msg.mqtt_message, msg.mqtt_topic, msg.wait_for_answer};
-            buffer.push_front(bmsg);
-          }
+          // Not sent, or sent but not acknowledged by the backend: keep it first in the queue
+          // for the next attempt. Replayed messages carry the "replay" flag.
+          const auto &bmsg = BufferedMsg{msg.mqtt_message, msg.mqtt_topic, msg.wait_for_answer};
+          buffer.push_front(bmsg);
           break;
         }
       }
@@ -734,10 +727,23 @@ namespace fabomatic
     auto sc = SavedConfig::LoadFromEEPROM().value_or(SavedConfig::DefaultConfig());
     sc.message_buffer = buffer;
 
+    // The flash area is limited: persist the most recent messages if they do not all fit.
+    // The buffer in memory is left untouched.
+    auto not_persisted = 0;
+    while (sc.message_buffer.count() > 0 && sc.jsonSize() > SavedConfig::MAX_JSON_SIZE)
+    {
+      [[maybe_unused]] const auto oldest = sc.message_buffer.getMessage();
+      not_persisted++;
+    }
+    if (not_persisted > 0)
+    {
+      ESP_LOGW(TAG, "Buffered messages exceed the flash area, the %d oldest are not persisted", not_persisted);
+    }
+
     if (sc.SaveToEEPROM())
     {
       buffer.setChanged(false);
-      ESP_LOGI(TAG, "Saved %d buffered messages", buffer.count());
+      ESP_LOGI(TAG, "Saved %d buffered messages", sc.message_buffer.count());
       return true;
     }
 
