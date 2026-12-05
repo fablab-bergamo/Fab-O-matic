@@ -108,12 +108,7 @@ namespace fabomatic
 
     ESP_LOGE(TAG, "MQTT Client: failure to send query %s", query.payload().data());
 
-    // Do not send twice if response did not arrive
-    if (query.buffered() && !published)
-    {
-      const auto &msg = BufferedMsg{query.payload(), topic, query.waitForReply()};
-      buffer.push_back(msg);
-    }
+    // Buffering the query for a later replay is left to the caller, so that it is queued only once
 
     if (published)
     {
@@ -697,12 +692,10 @@ namespace fabomatic
         {
           ESP_LOGW(TAG, "Retransmitting buffered message failed!");
 
-          // If it has been published but not answered, do not try again
-          if (result == PublishResult::PublishedWithoutAnswer)
-          {
-            const auto &bmsg = BufferedMsg{msg.mqtt_message, msg.mqtt_topic, msg.wait_for_answer};
-            buffer.push_front(bmsg);
-          }
+          // Not sent, or sent but not acknowledged by the backend: keep it first in the queue
+          // for the next attempt. Replayed messages carry the "replay" flag.
+          const auto &bmsg = BufferedMsg{msg.mqtt_message, msg.mqtt_topic, msg.wait_for_answer};
+          buffer.push_front(bmsg);
           break;
         }
       }
