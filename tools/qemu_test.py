@@ -7,8 +7,8 @@ The image must have been built first, without running it:
     python tools/qemu_test.py --log test_chrono.log
 
 QEMU (https://github.com/espressif/qemu/releases, qemu-system-xtensa) emulates the
-ESP32 CPU, flash, UART and timers, but not WiFi: only test suites that do not need
-the network can run here.
+ESP32 CPU, flash, UART and timers, but not WiFi: the 'qemu' environment simulates the
+link (WIFI_SIMULATION) and the firmware reaches its mock MQTT broker over loopback.
 
 Exit codes: 0 all tests passed, 1 a test failed or the firmware crashed,
 2 timeout without a Unity summary, 3 setup problem (missing file, QEMU not started).

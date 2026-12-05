@@ -39,16 +39,16 @@ Documentation : [![Build docs with Doxygen](https://github.com/fablab-bergamo/Fa
 
 ## Firmware environment
 
-* Language: C++20 with ArduinoFramework for ESP32
+* Language: C++23 with ArduinoFramework for ESP32
 * IDE: VSCode + Platform.io extension
-* To build on the first time, rename <code>conf/secrets.hpp.example</code> to <code>conf/secrets.hpp</code>.
+* To build on the first time, copy <code>conf/secrets.hpp.example</code> to <code>conf/secrets.hpp</code>.
 
 ## Run a demo in the browser
 
 * Download latest Wokwi firmare from Github Actions / Releases
 * Extract the BIN file from the release ZIP
 * Open WOKWI Circuit [link](https://wokwi.com/projects/363448917434192897)
-* In Wokwi v code editor, press F1 > Upload firmware ... and pick the <code>esp32-wokwi.bin</code> file
+* In Wokwi v code editor, press F1 > Upload firmware ... and pick the <code>firmware.bin</code> file
 
 ![image](https://github.com/fablab-bergamo/rfid-arduino/assets/6236243/5c41092e-f8bf-451a-95ec-8dc6d7e07824)
 
@@ -61,13 +61,13 @@ Documentation : [![Build docs with Doxygen](https://github.com/fablab-bergamo/Fa
 * A set a test scripts based on Platformio+Unity is included in the project.
 * There are three ways to run the tests:
 
-1. Use real hardware (esp32s3, esp32 wroverkit) connected over USB with Platform.io command
+1. Use real hardware connected over USB with Platform.io command. The environment must enable the simulation flags the tests rely on: <code>wokwi</code> (ESP32-S2 board) and <code>qemu</code> (plain ESP32 board) do.
 
 ```shell
-pio test --environment esp32-s3 --verbose
+pio test --environment qemu --verbose
 ```
 
-This is the method I am using whenever online tests fail (to narrow the run use <code>-f test_which_failed</code>)
+To narrow the run use <code>-f test_which_failed</code>.
 
 2. Use Espressif's QEMU with test images built by Platform.io. It is free and needs no account. Download <code>qemu-system-xtensa</code> from the [Espressif QEMU releases](https://github.com/espressif/qemu/releases) (Linux and Windows builds), then:
 
@@ -85,7 +85,7 @@ The Github action "tests_qemu.yml" uses this mechanism. QEMU has no WiFi and no 
 * See <code>conf/conf.hpp</code> to configure LCD dimensions, timeouts, debug logs and some behaviours (e.g. time before to power off the machine). Default configuration should be fine. Some default configuration settings may be overriden by the backend (like grace period or auto-logout delay).
 * See <code>conf/secrets.hpp</code> to configure network SSID/Password credentials, MQTT credentials and whitelisted RFID tags. You must copy secrets.hpp.example as secrets.hpp for the first compilation.
 
-* A configuration portal based on WiFiManager allows to configure WiFi credentials, MQTT Broker address and Shelly topic. This makes editing <code>conf/secrets.hpp</code> required only for MQTT Broker credentials settings. To open the configuration portal, the CONFIG button must be pressed for a few seconds when the system is running.
+* A configuration portal based on WiFiManager allows to configure WiFi credentials, MQTT Broker address and Shelly topic. This makes editing <code>conf/secrets.hpp</code> required only for MQTT Broker credentials settings. To open the configuration portal, press the CONFIG button when the system is running. Beware that this first restores the factory defaults: the saved settings, the cached RFID cards and the events waiting to be sent to the backend are erased.
 
 > To add white-listed RFID cards, edit the tuples list <code>whitelist</code>. These RFID tags will be authorized when backend cannot be contacted.
 
@@ -98,7 +98,7 @@ The Github action "tests_qemu.yml" uses this mechanism. QEMU has no WiFi and no 
       };
 ```
 
-* During boot, the board is dumping all the default settings, reported below
+* During boot, the board is dumping all the default settings. An example is reported below, the values depend on the build.
 
 ```
 Machine defaults:
@@ -122,7 +122,7 @@ LCD config
 General settings:
         DEFAULT_AUTO_LOGOFF_DELAY: 12h
         BEEP_PERIOD: 120s
-        DEFAULT_GRACE_PERIOD: 5min
+        DEFAULT_GRACE_PERIOD: 90s
         DELAY_BETWEEN_BEEPS: 30s
         MAINTENANCE_BLOCK: 1
         LONG_TAP_DURATION: 10s
@@ -148,7 +148,7 @@ Tasks settings:
 MQTT settings:
         topic: machine
         response_topic: /reply
-        MAX_TRIES: 2
+        MAX_TRIES: 1
         TIMEOUT_REPLY_SERVER: 2000ms
         PORT_NUMBER: 1883
 Hardware settings:
@@ -211,19 +211,22 @@ This is a facultative but very helpful setup to shorten the development workflow
 
 ```
 wget https://raw.githubusercontent.com/espressif/arduino-esp32/master/tools/espota.py
-./espota.py -i <board_ip> -d -r -f firmware.bin
+./espota.py -i <board_ip> -a <ota_password> -d -r -f firmware.bin
 ```
 
-* Edit platform.io configuration file for the build with the following under the right environmnet
+The OTA password is <code>ota_password</code> in <code>conf/secrets.hpp</code>, as compiled in the firmware running on the board. Change the default value before deploying.
+
+* Edit platform.io configuration file for the build with the following under the right environment. The mDNS name is <code>BOARD</code> followed by the machine ID, e.g. <code>BOARD1.local</code>.
 
 ```ini
 upload_protocol = espota
 upload_port = IP_ADDRESS_HERE or mDNS_NAME.local
+upload_flags = --auth=OTA_PASSWORD_HERE
 ```
 
 * Set serial port to AUTO in VSCODE
 * Build & Deploy from VSCode. Upload takes 1-2 minutes. Board will reboot automatically when the machine is idle.
-* Some key settings are persisted (provided SavedConfig.hpp version field "magic_number" remains the same):
+* Some key settings are persisted in flash. They are kept across firmware updates, including when the SavedConfig.hpp version field "magic_number" increases; they are discarded only when downgrading to a firmware with a lower "magic_number".
 
 ```json
 {
@@ -236,8 +239,12 @@ upload_port = IP_ADDRESS_HERE or mDNS_NAME.local
   "mqtt_password": "password",
   "mqtt_switch_topic": "",
   "machine_id": "1",
-  "magic_number": 80,
-  "cached_cards": []
+  "magic_number": 81,
+  "cached_cards": [],
+  "message_buffer": {
+    "VERSION": 1,
+    "messages": []
+  }
 }
 ```
 
@@ -252,12 +259,12 @@ upload_port = IP_ADDRESS_HERE or mDNS_NAME.local
 
 | Name | Description | Pins definition | Part of releases? |
 |--|--|--|--|
-| esp32-s3 | Release build for size statistics | PINS_ESP32S3 | No |
 | hardware-base | Base config, debug build on ESP32-S3, for hardware projects | PINS_HARDWARE_REV0 | No |
 | hardware-rev0-it_IT | Italian language for HW rev 0.x and 1.x | *as per hardware-base* | Yes |
 | hardware-rev0-en_US | English language for HW rev 0.x and 1.x | *as per hardware-base* | Yes |
 | esp32-devboard | Used by prototype with ESP32 module on breadboard | PINS_ESP32 | No |
-| wokwi | English version for demo and unit tests | PINS_WOKWI | Yes |
+| wokwi | English version for the Wokwi demo (ESP32-S2, simulated RFID and MQTT) | PINS_WOKWI | Yes |
+| qemu | Test images for QEMU (ESP32, simulated RFID, MQTT and WiFi) | PINS_QEMU | No |
 | wrover-kit-it_IT | Version for testing with the official ESP-WROVER-KIT V4.1 with ESP32S3 | PINS_ESP32_WROVERKIT | No |
 
 * See <code>conf/pins.hpp</code> to set the GPIO pins for LCD parallel interface, relay, buzzer and RFID reader SPI interface for each model.
