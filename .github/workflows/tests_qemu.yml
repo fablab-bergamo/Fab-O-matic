@@ -1,0 +1,73 @@
+name: Test suite based on QEMU
+
+# Runs the test suites that do not need WiFi in Espressif's QEMU fork.
+# Unlike Wokwi this needs no token and has no usage quota.
+on:
+  workflow_dispatch:
+  pull_request:
+  push:
+    branches:
+      - main
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.head_ref || github.ref_name }}
+  cancel-in-progress: true
+
+env:
+  QEMU_RELEASE: esp-develop-9.2.2-20261109
+  QEMU_ARCHIVE: qemu-xtensa-softmmu-esp_develop_9.2.2_20261109-x86_64-linux-gnu.tar.xz
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        tests:
+          - test_chrono
+          - test_tasks
+          - test_savedconfig
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-tags: true
+          fetch-depth: 0
+      - uses: actions/cache@v6
+        with:
+          path: |
+            ~/.cache/pip
+            ~/.platformio/.cache
+            .pio/build_cache
+            ~/.platformio/packages
+          key: ${{ runner.os }}-tests-qemu
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.11'
+      - name: Install PlatformIO Core
+        run: pip install --upgrade platformio
+      - name: Install QEMU for ESP32
+        run: |
+          # Shared libraries QEMU links against; names vary between Ubuntu releases
+          sudo apt-get update
+          for pkg in libgcrypt20 libglib2.0-0 libpixman-1-0 libsdl2-2.0-0 libslirp0; do
+            sudo apt-get install -y --no-install-recommends "$pkg" || echo "::warning::could not install $pkg"
+          done
+          curl -sSfL -o qemu.tar.xz "https://github.com/espressif/qemu/releases/download/${QEMU_RELEASE}/${QEMU_ARCHIVE}"
+          mkdir -p "$HOME/qemu-esp32"
+          tar -xf qemu.tar.xz -C "$HOME/qemu-esp32"
+          rm qemu.tar.xz
+          echo "QEMU_ESP32=$HOME/qemu-esp32/qemu/bin/qemu-system-xtensa" >> "$GITHUB_ENV"
+          "$HOME/qemu-esp32/qemu/bin/qemu-system-xtensa" --version
+      - name: Use secrets.hpp.example as base for the build
+        run: cp conf/secrets.hpp.example conf/secrets.hpp
+      - name: Build ${{ matrix.tests }}
+        run: pio test -e qemu --without-testing --without-uploading -f ${{ matrix.tests }}
+      - name: Run ${{ matrix.tests }} with QEMU
+        run: python tools/qemu_test.py --env qemu --timeout 240 --log ${{ matrix.tests }}.log
+      - name: Upload test results
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: qemu_${{ matrix.tests }}
+          path: ${{ matrix.tests }}.log
+          retention-days: 15
