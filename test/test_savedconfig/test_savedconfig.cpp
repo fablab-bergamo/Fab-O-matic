@@ -372,6 +372,52 @@ namespace fabomatic::tests
     TEST_ASSERT_EQUAL_STRING_MESSAGE("OVERSIZED_TEST", reloaded.value().ssid.c_str(), "Previous config is damaged");
     TEST_ASSERT_EQUAL_MESSAGE(0, reloaded.value().message_buffer.count(), "Previous config has no messages");
   }
+
+  /// @brief When the buffered messages do not all fit in the flash area, the most recent ones are persisted
+  void test_buffer_trimmed_on_save()
+  {
+    if constexpr (!conf::debug::ENABLE_BUFFERING)
+      return;
+
+    auto config = SavedConfig::DefaultConfig();
+    TEST_ASSERT_TRUE_MESSAGE(config.SaveToEEPROM(), "Config without messages is saved");
+
+    // Hand over to the backend a full buffer, too long to be saved entirely
+    const std::string long_message(200, 'x');
+    for (auto msg_num = 0; msg_num < Buffer::MAX_MESSAGES; msg_num++)
+    {
+      const BufferedMsg bmsg{long_message, "machine/1", true};
+      config.message_buffer.push_back(bmsg);
+    }
+    TEST_ASSERT_TRUE_MESSAGE(config.jsonSize() > SavedConfig::MAX_JSON_SIZE, "Config with a full buffer is oversized");
+
+    FabBackend server;
+    server.configure(config);
+
+    // The backend is not connected: this event is queued as the most recent message
+    const auto uid = std::get<0>(secrets::cards::whitelist[0]);
+    const auto response = server.startUse(uid);
+    TEST_ASSERT_FALSE_MESSAGE(response->request_ok, "Request should have failed");
+
+    TEST_ASSERT_TRUE_MESSAGE(server.saveBuffer(), "Saving an oversized buffer failed");
+    TEST_ASSERT_TRUE_MESSAGE(server.hasBufferedMsg(), "Messages in memory are lost");
+
+    const auto reloaded = SavedConfig::LoadFromEEPROM();
+    TEST_ASSERT_TRUE_MESSAGE(reloaded.has_value(), "Saved config cannot be read back");
+    TEST_ASSERT_TRUE_MESSAGE(reloaded.value().jsonSize() <= SavedConfig::MAX_JSON_SIZE, "Saved config is oversized");
+
+    auto persisted = reloaded.value().message_buffer;
+    TEST_ASSERT_TRUE_MESSAGE(persisted.count() > 0, "No message has been persisted");
+    TEST_ASSERT_TRUE_MESSAGE(persisted.count() < Buffer::MAX_MESSAGES, "Buffer has not been trimmed");
+
+    // The oldest messages are the ones left out
+    std::string newest;
+    while (persisted.count() > 0)
+    {
+      newest = persisted.getMessage().mqtt_message;
+    }
+    TEST_ASSERT_TRUE_MESSAGE(newest.find("startuse") != std::string::npos, "Most recent message has not been persisted");
+  }
 } // namespace fabomatic::tests
 
 void tearDown(void)
@@ -398,6 +444,7 @@ void setup()
   RUN_TEST(fabomatic::tests::test_rfid_cache);
   RUN_TEST(fabomatic::tests::test_buffered_msg);
   RUN_TEST(fabomatic::tests::test_oversized_config);
+  RUN_TEST(fabomatic::tests::test_buffer_trimmed_on_save);
 
   if (original.has_value())
   {
