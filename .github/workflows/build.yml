@@ -3,10 +3,6 @@ name: Build firmware images
 on:
   workflow_dispatch:
   pull_request:
-  workflow_run:
-    workflows: [Test suite based on Wokwi CLI]
-    types:
-      - completed
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
@@ -15,8 +11,9 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    continue-on-error: true
     strategy:
+      # Build every variant even if one fails, and report the failure
+      fail-fast: false
       matrix:
         variant:
           - hardware-rev0-it_IT
