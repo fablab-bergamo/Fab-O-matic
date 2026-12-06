@@ -17,6 +17,7 @@
 #include "pins.hpp"
 #include "language/lang.hpp"
 #include "OTA.hpp"
+#include "Diag.hpp"
 
 #ifndef GIT_VERSION
 #define GIT_VERSION "unknown"
@@ -497,6 +498,7 @@ void setup()
   }
 
   fabomatic::setupOTA();
+  fabomatic::Diag::begin(hw_init);
 
   if (!hw_init)
   {
@@ -530,5 +532,6 @@ void loop()
 {
   fabomatic::Board::scheduler.execute();
   ArduinoOTA.handle();
+  fabomatic::Diag::handle();
 }
 #endif // PIO_UNIT_TESTING

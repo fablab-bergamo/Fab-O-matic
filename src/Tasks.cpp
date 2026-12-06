@@ -8,6 +8,7 @@
 #include <sstream>
 
 #include "Logging.hpp"
+#include "Diag.hpp"
 
 namespace fabomatic::Tasks
 {
@@ -266,6 +267,7 @@ namespace fabomatic::Tasks
   auto delay(const milliseconds duration) -> void
   {
     ArduinoOTA.handle();
+    Diag::handle();
 
     if (duration < 50ms)
     {
@@ -278,6 +280,7 @@ namespace fabomatic::Tasks
     {
       ::delay(50);
       ArduinoOTA.handle();
+      Diag::handle();
     } while (arduinoNow() - start < duration);
   }
 } // namespace fabomatic::Tasks

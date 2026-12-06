@@ -99,6 +99,10 @@ namespace fabomatic
     /// @brief True if important MQTT messages should be saved when network is down and replayed.
     inline constexpr bool ENABLE_BUFFERING{true};
 
+    /// @brief TCP port where the board sends its status as text to whoever connects (see Diag.hpp).
+    /// Read-only and without authentication, like the rest of the local network. Set to 0 to disable.
+    inline constexpr uint16_t DIAG_PORT{23};
+
   } // namespace conf::debug
 
   /// @brief Configuration for buzzer
