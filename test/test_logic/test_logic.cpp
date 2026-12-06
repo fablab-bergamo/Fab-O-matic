@@ -339,7 +339,9 @@ namespace fabomatic::tests
     }
 
     // A request for another board is ignored, as is a machine which does not exist
-    TEST_ASSERT_FALSE_MESSAGE(logic.assignMachine("000000000000", MachineID{5}), "Board took the machine of another board");
+    // The serial number of another board: QEMU has no MAC address, the serial is all zeros there
+    const std::string other_serial{serial == "000000000000" ? "ffffffffffff" : "000000000000"};
+    TEST_ASSERT_FALSE_MESSAGE(logic.assignMachine(other_serial, MachineID{5}), "Board took the machine of another board");
     TEST_ASSERT_FALSE_MESSAGE(logic.assignMachine(serial, MachineID{}), "Board accepted machine 0");
     TEST_ASSERT_FALSE_MESSAGE(logic.getRebootRequest(), "Restart requested without a new machine");
 

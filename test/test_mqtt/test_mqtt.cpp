@@ -573,6 +573,8 @@ namespace fabomatic::tests
     using BackendRequest = MQTTInterface::BackendRequest;
     const std::string serial{esp32::esp_serial_str()};
     const auto original_id = logic.getMachine().getMachineId();
+    // A serial number which is not the one of this board (all zeros in QEMU, which has no MAC address)
+    const std::string other_serial{serial == "000000000000" ? "ffffffffffff" : "000000000000"};
 
     const auto parse = [](const std::string &payload)
     {
@@ -599,7 +601,10 @@ namespace fabomatic::tests
     const std::string topic = ss_topic.str();
 
     // Another board is given a machine: nothing happens here
-    ss_other << "{\"request_type\":\"assign\",\"serial\":\"000000000000\",\"machine_id\":" << original_id.id + 1 << "}";
+    // setUp() configured the board again, which closed its connection: requests need a connected board
+    TEST_ASSERT_TRUE_MESSAGE(logic.getServer().connect(), "Board cannot connect to the broker");
+
+    ss_other << "{\"request_type\":\"assign\",\"serial\":\"" << other_serial << "\",\"machine_id\":" << original_id.id + 1 << "}";
     broker.publish(topic, ss_other.str());
     busyWait(3s, logic.getServer());
     TEST_ASSERT_FALSE_MESSAGE(logic.getRebootRequest(), "Board reacted to the assignment of another board");
