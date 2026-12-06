@@ -194,9 +194,22 @@ namespace fabomatic::MQTTInterface
   class BackendRequest
   {
   public:
+    /// @brief Request type giving a machine to a board
+    static constexpr auto ASSIGN = "assign";
+
     card::uid_t requester;
     std::string request_type;
+    /// @brief Serial number of the board the request is for (assign requests only)
+    std::string serial{""};
+    /// @brief Machine given to the board (assign requests only)
+    MachineID machine_id{};
+
     BackendRequest(const card::uid_t &uid, const std::string &request) : requester{uid}, request_type(request) {};
+    BackendRequest(const std::string &board_serial, MachineID new_machine)
+        : requester{card::INVALID}, request_type(ASSIGN), serial(board_serial), machine_id(new_machine) {};
+
+    /// @brief Decodes a request. Start and stop requests carry the card "uid"; an assign request carries
+    ///        the "serial" of the board it is for and its "machine_id" (1-65535).
     [[nodiscard]] static auto fromJson(const JsonDocument &doc) -> std::optional<std::unique_ptr<BackendRequest>>;
   };
 } // namespace fabomatic::MQTTInterface

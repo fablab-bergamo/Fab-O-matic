@@ -37,7 +37,8 @@ namespace fabomatic
   public:
     /// @brief Version of the persisted layout: increment when changing the persisted fields.
     /// @note Settings saved by an older version are still loaded (fields they lack keep their
-    ///       default value); only settings saved by a newer version are discarded.
+    ///       default value); settings saved by a newer version are replaced by the defaults,
+    ///       except the machine ID which is always kept.
     static constexpr auto MAGIC_NUMBER = 0x52;
 
     /// @brief Largest JSON text which fits in the flash area (one byte is kept for the terminator)
@@ -107,11 +108,17 @@ namespace fabomatic
     /// @return true if the name is saved
     [[nodiscard]] static auto SaveMachineName(const std::string &name) -> bool;
 
+    /// @brief Persists the machine ID in the saved configuration, leaving the other settings untouched
+    /// @details The saved machine name is dropped when the ID changes: it belongs to the previous machine.
+    /// @return true if the ID is saved
+    [[nodiscard]] static auto SaveMachineID(MachineID id) -> bool;
+
     /// @brief Returns a json-prettified fragment for logging
     [[nodiscard]] auto toString() const -> std::string;
 
-    /// @brief Loads the configuration from EEPROM if available and not saved by a newer revision
-    /// @return std::nullopt if not valid, SavedConfig otherwise
+    /// @brief Loads the configuration from EEPROM
+    /// @return std::nullopt if unreadable, SavedConfig otherwise. Settings saved by a newer revision
+    ///         come back as the default configuration with the saved machine ID.
     [[nodiscard]] static auto LoadFromEEPROM() -> std::optional<SavedConfig>;
 
     /// @brief Returns the default configuration built from conf.hpp and secrets.hpp

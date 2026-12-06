@@ -43,6 +43,18 @@ namespace fabomatic
     return config.SaveToEEPROM();
   }
 
+  auto SavedConfig::SaveMachineID(MachineID id) -> bool
+  {
+    auto config = LoadFromEEPROM().value_or(DefaultConfig());
+    if (config.getMachineID().id != id.id)
+    {
+      // The saved name belongs to the previous machine
+      config.machine_name.clear();
+    }
+    config.setMachineID(id);
+    return config.SaveToEEPROM();
+  }
+
   auto SavedConfig::DefaultConfig() -> SavedConfig
   {
     SavedConfig config;
@@ -97,8 +109,14 @@ namespace fabomatic
     }
     if (reply.value().magic_number > MAGIC_NUMBER)
     {
-      ESP_LOGW(TAG, "Found different more recent settings version in EEPROM (%d vs. %d), ignoring.", reply.value().magic_number, MAGIC_NUMBER);
-      return std::nullopt;
+      ESP_LOGW(TAG, "Found different more recent settings version in EEPROM (%d vs. %d), using defaults but keeping the machine ID.", reply.value().magic_number, MAGIC_NUMBER);
+      // Which machine the board drives does not depend on the firmware: a downgrade must not change it
+      auto defaults = DefaultConfig();
+      if (const auto saved_id = reply.value().getMachineID(); saved_id.isAssigned())
+      {
+        defaults.setMachineID(saved_id);
+      }
+      return defaults;
     }
     return reply.value();
   }

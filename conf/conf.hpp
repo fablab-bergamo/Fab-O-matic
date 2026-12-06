@@ -17,8 +17,15 @@ namespace fabomatic
   /// @brief Machine-related default settings
   namespace conf::default_config
   {
-    /// @brief Default MachineID for backend. Can be overriden through WiFi Portal config
+    /// @brief Default MachineID for backend: 0 means "not configured".
+    /// @details A board is given its machine once, through the WiFi portal or by the backend (System page),
+    ///          and keeps it in flash across firmware updates. Until then it keeps the machine locked.
+    ///          Simulated builds (Wokwi, QEMU) have no backend to configure them: they are machine 1.
+#if defined(MQTT_SIMULATION) && (MQTT_SIMULATION)
     inline constexpr MachineID machine_id{1};
+#else
+    inline constexpr MachineID machine_id{MachineID::NOT_ASSIGNED};
+#endif
 
     /// @brief Default machine name for LCD. Will be overriden with Backend config data
     inline constexpr std::string_view machine_name{"MACHINE1"};

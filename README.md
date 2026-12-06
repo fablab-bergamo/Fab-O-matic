@@ -205,6 +205,16 @@ This is a facultative but very helpful setup to shorten the development workflow
 
 ![image](https://github.com/fablab-bergamo/rfid-arduino/assets/6236243/55f926b5-eec8-49d9-b217-628e07f7e3b8)
 
+## Machine of a board
+
+Which machine a board drives is a setting of the board, saved in flash, not of the firmware image: the same `firmware.bin` goes on every board of the same hardware.
+
+* A board which has never been configured has machine ID 0. It shows "Not configured" and its serial number on the LCD and keeps the machine locked for every card, including the whitelist.
+* Give it its machine either from the backend (System page, "Boards to configure": the board must be online), or in the "Machine ID" field of the WiFi configuration portal.
+* The machine ID is then kept across firmware updates, including a downgrade which discards the other saved settings, and the board works with it when the backend is offline. A factory reset clears it.
+* The backend request is `{"request_type":"assign","serial":"<serial>","machine_id":N}` on `machine/<current id>/request`; only the board with that serial applies it, then restarts. It is no more protected than the other MQTT requests: whoever can publish on the broker can send it.
+* Simulated builds (Wokwi, QEMU) are machine 1.
+
 ## Firmware OTA procedure
 
 * Command-line instructions with ESPOTA tool:

@@ -51,6 +51,10 @@ When `RFID_SIMULATION` is set, `RFIDWrapper<MockMrfc522>` replaces the real driv
 - **Whitelist**: `tools/update_whitelist.py <users file>` imports active admins / Fab Staff from the backend user table into `conf/secrets.hpp` and adjusts `LEN` (the array size in `include/WhiteList.hpp` follows it).
 - **Network security model**: MQTT to the backend is plaintext (`WiFiClient`, port 1883, username/password only — no TLS), so it is only as safe as the local network it runs on; the WiFiManager config portal (factory-defaults button) also opens an unprotected AP. ArduinoOTA (`src/OTA.cpp`) requires the password in `secrets::credentials::ota_password` (`conf/secrets.hpp`) since it can otherwise be used to push arbitrary firmware from anyone on the same Wi-Fi. The diagnostic port (`src/Diag.cpp`, TCP `conf::debug::DIAG_PORT`, default 23) sends a read-only status text to whoever connects, without authentication: it must never carry credentials or card numbers. It is serviced wherever ArduinoOTA is (`loop()` and `Tasks::delay()`), so it also answers in the hardware-failure loop of `setup()`. Flag before changing OTA/MQTT auth so the intended threat model is confirmed.
 
+## Machine ID
+
+`conf::default_config::machine_id` is 0 (`MachineID::NOT_ASSIGNED`) on hardware builds and 1 on simulated builds. A board with ID 0 stays in `Status::NotConfigured` and refuses every login (`BoardLogic::isAssigned()`). The ID is set by the WiFi portal or by an `assign` backend request (`BoardLogic::assignMachine`, `SavedConfig::SaveMachineID`) and must survive every path which replaces the saved settings by defaults (see `SavedConfig::LoadFromEEPROM`). `conf::debug::LOAD_EEPROM_DEFAULTS` still wipes it at every boot: never ship it enabled.
+
 ## Gotchas
 
 - `.gitattributes` stores text files with LF and declares the hardware files (PDF, ZIP, pictures, CAD) binary. When adding a new kind of binary file under `hardware/`, add its extension there. If `git status` ever shows dozens of modified files, it is a line-ending problem: `git diff --stat --ignore-cr-at-eol` shows the real changes.

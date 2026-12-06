@@ -566,6 +566,58 @@ namespace fabomatic::tests
     // Stop request has been processed
     TEST_ASSERT_EQUAL_UINT16_MESSAGE(BoardLogic::Status::MachineFree, logic.getStatus(), "Status not MachineFree (2)");
   }
+
+  /// @brief The backend gives a machine to a board with a request addressed by serial number
+  void test_backend_assign()
+  {
+    using BackendRequest = MQTTInterface::BackendRequest;
+    const std::string serial{esp32::esp_serial_str()};
+    const auto original_id = logic.getMachine().getMachineId();
+
+    const auto parse = [](const std::string &payload)
+    {
+      JsonDocument doc;
+      TEST_ASSERT_TRUE_MESSAGE(deserializeJson(doc, payload) == DeserializationError::Ok, "Invalid test payload");
+      return BackendRequest::fromJson(doc);
+    };
+
+    auto request = parse("{\"request_type\":\"assign\",\"serial\":\"dcda0c7cdde8\",\"machine_id\":12}");
+    TEST_ASSERT_TRUE_MESSAGE(request.has_value(), "Assign request not decoded");
+    TEST_ASSERT_EQUAL_STRING_MESSAGE("assign", request.value()->request_type.c_str(), "Wrong request type");
+    TEST_ASSERT_EQUAL_STRING_MESSAGE("dcda0c7cdde8", request.value()->serial.c_str(), "Wrong serial");
+    TEST_ASSERT_EQUAL_UINT16_MESSAGE(12, request.value()->machine_id.id, "Wrong machine ID");
+
+    TEST_ASSERT_FALSE_MESSAGE(parse("{\"request_type\":\"assign\",\"machine_id\":12}").has_value(), "Assign without serial accepted");
+    TEST_ASSERT_FALSE_MESSAGE(parse("{\"request_type\":\"assign\",\"serial\":\"dcda0c7cdde8\"}").has_value(), "Assign without machine accepted");
+    TEST_ASSERT_FALSE_MESSAGE(parse("{\"request_type\":\"assign\",\"serial\":\"dcda0c7cdde8\",\"machine_id\":0}").has_value(), "Machine 0 accepted");
+    TEST_ASSERT_FALSE_MESSAGE(parse("{\"request_type\":\"assign\",\"serial\":\"dcda0c7cdde8\",\"machine_id\":70000}").has_value(), "Machine 70000 accepted");
+    TEST_ASSERT_FALSE_MESSAGE(parse("{\"request_type\":\"assign\",\"uid\":\"AABBCCDD\"}").has_value(), "Assign with a card accepted");
+    TEST_ASSERT_TRUE_MESSAGE(parse("{\"request_type\":\"stop\",\"uid\":\"AABBCCDD\"}").has_value(), "Stop request not decoded anymore");
+
+    std::stringstream ss_topic{}, ss_other{}, ss_mine{};
+    ss_topic << conf::mqtt::topic << "/" << original_id.id << conf::mqtt::request_topic;
+    const std::string topic = ss_topic.str();
+
+    // Another board is given a machine: nothing happens here
+    ss_other << "{\"request_type\":\"assign\",\"serial\":\"000000000000\",\"machine_id\":" << original_id.id + 1 << "}";
+    broker.publish(topic, ss_other.str());
+    busyWait(3s, logic.getServer());
+    TEST_ASSERT_FALSE_MESSAGE(logic.getRebootRequest(), "Board reacted to the assignment of another board");
+
+    // This board is given another machine: saved, and applied by a restart
+    ss_mine << "{\"request_type\":\"assign\",\"serial\":\"" << serial << "\",\"machine_id\":" << original_id.id + 1 << "}";
+    broker.publish(topic, ss_mine.str());
+    busyWait(3s, logic.getServer());
+    TEST_ASSERT_TRUE_MESSAGE(logic.getRebootRequest(), "No restart requested after the assignment");
+    logic.setRebootRequest(false);
+
+    auto saved = SavedConfig::LoadFromEEPROM();
+    TEST_ASSERT_TRUE_MESSAGE(saved.has_value(), "No saved config after the assignment");
+    TEST_ASSERT_EQUAL_UINT16_MESSAGE(original_id.id + 1, saved.value().getMachineID().id, "Machine ID not saved");
+
+    // Back to the machine of the tests
+    TEST_ASSERT_TRUE_MESSAGE(SavedConfig::SaveMachineID(original_id), "Restoring the machine ID failed");
+  }
 } // namespace fabomatic::Tests
 
 void tearDown(void) {};
@@ -591,6 +643,7 @@ void setup()
   RUN_TEST(fabomatic::tests::test_fabserver_calls);
   RUN_TEST(fabomatic::tests::test_normal_use);
   RUN_TEST(fabomatic::tests::test_backend_commands);
+  RUN_TEST(fabomatic::tests::test_backend_assign);
   RUN_TEST(fabomatic::tests::test_degraded_use);
   RUN_TEST(fabomatic::tests::test_stop_broker);
 

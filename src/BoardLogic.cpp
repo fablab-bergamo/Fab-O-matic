@@ -7,6 +7,7 @@
 #include "AuthProvider.hpp"
 #include "BaseRfidWrapper.hpp"
 #include "BoardLogic.hpp"
+#include "Espressif.hpp"
 #include "FabBackend.hpp"
 #include "Logging.hpp"
 #include "Machine.hpp"
@@ -44,6 +45,11 @@ namespace fabomatic
 
     if (server.connect())
     {
+      if (!isAssigned())
+      {
+        // No machine to ask about: the board announces itself (alive message) and waits for its machine
+        return;
+      }
       // Check the configured machine data from the server
       const auto result = server.checkMachine();
       if (result->request_ok)
@@ -164,6 +170,15 @@ namespace fabomatic
   /// @return true if the user is now logged on to the machine
   bool BoardLogic::authorize(card::uid_t uid)
   {
+    if (!isAssigned())
+    {
+      // Nobody can tell what this board drives: the machine stays locked for everybody
+      ESP_LOGW(TAG, "Board has no machine ID, login refused for %s", card::uid_str(uid).c_str());
+      changeStatus(Status::NotConfigured);
+      beepFail();
+      return false;
+    }
+
     changeStatus(Status::Verifying);
     FabUser user;
 
@@ -427,6 +442,12 @@ namespace fabomatic
       lcd.setRow(0, strings::S_OTA_ERROR);
       lcd.setRow(1, "");
       break;
+    case Status::NotConfigured:
+      // The serial number tells the boards apart in the backend, where the machine is given
+      buffer << strings::S_SERIAL_PREFIX << esp32::esp_serial_str();
+      lcd.setRow(0, strings::S_NOT_CONFIGURED);
+      lcd.setRow(1, buffer.str());
+      break;
     }
     BoardInfo bi = {server.isOnline(), machine.getPowerState(), machine.isShutdownImminent(), !server.isResponsive()};
     lcd.update(bi, false);
@@ -501,7 +522,7 @@ namespace fabomatic
 
     if (server.isOnline())
     {
-      if (!machine.isAllowed() || machine.isMaintenanceNeeded())
+      if (!isAssigned() || !machine.isAllowed() || machine.isMaintenanceNeeded())
       {
         led.setColor(64, 0, 0); // Red
       }
@@ -562,7 +583,11 @@ namespace fabomatic
       return;
     }
 
-    if (machine.isFree())
+    if (!isAssigned())
+    {
+      changeStatus(Status::NotConfigured);
+    }
+    else if (machine.isFree())
     {
       changeStatus(Status::MachineFree);
     }
@@ -655,7 +680,53 @@ namespace fabomatic
     // Hostname is BOARD + machine_id (which shall be unique) e.g. BOARD1
     // The machine id may have been set in the configuration portal: use it when available
     const auto machine_id = machine.isConfigured() ? machine.getMachineId() : conf::default_config::machine_id;
+    if (!machine_id.isAssigned())
+    {
+      // Several boards may be waiting for their machine: the serial number keeps the names unique
+      return std::string{conf::default_config::hostname} + "-" + std::string{esp32::esp_serial_str()};
+    }
     return std::string{conf::default_config::hostname} + std::to_string(machine_id.id);
+  }
+
+  auto BoardLogic::isAssigned() const -> bool
+  {
+    return machine.isConfigured() && machine.getMachineId().isAssigned();
+  }
+
+  auto BoardLogic::assignMachine(const std::string &serial, MachineID new_id) -> bool
+  {
+    // All the boards without a machine listen to the same topic: the serial number tells who is concerned
+    if (serial != esp32::esp_serial_str())
+    {
+      ESP_LOGD(TAG, "Assign request for board %s ignored", serial.c_str());
+      return false;
+    }
+    if (!new_id.isAssigned())
+    {
+      ESP_LOGW(TAG, "Assign request without a valid machine ID ignored");
+      return false;
+    }
+    if (new_id.id == machine.getMachineId().id)
+    {
+      ESP_LOGI(TAG, "Board is already assigned to machine %u", new_id.id);
+      return true;
+    }
+    if (!machine.isFree())
+    {
+      ESP_LOGW(TAG, "Assign request ignored: machine is in use");
+      return false;
+    }
+    if (!SavedConfig::SaveMachineID(new_id))
+    {
+      ESP_LOGE(TAG, "Failed to save the machine ID %u", new_id.id);
+      beepFail();
+      return false;
+    }
+    ESP_LOGI(TAG, "Board assigned to machine %u, restarting", new_id.id);
+    beepOk();
+    // Topics and hostname depend on the machine ID: the board restarts on its new configuration
+    setRebootRequest(true);
+    return true;
   }
 
   auto BoardLogic::processBackendRequests() -> void
@@ -667,6 +738,11 @@ namespace fabomatic
       const auto &req = result->get();
       ESP_LOGI(TAG, "Processing backend request : %s from %s", req->request_type.c_str(), card::uid_str(req->requester).c_str());
 
+      if (req->request_type == MQTTInterface::BackendRequest::ASSIGN)
+      {
+        assignMachine(req->serial, req->machine_id);
+        return;
+      }
       if (req->request_type == "start")
       {
         if (!machine.isFree())

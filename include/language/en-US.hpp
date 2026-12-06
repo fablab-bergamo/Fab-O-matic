@@ -47,6 +47,8 @@ namespace fabomatic::strings::en_US
   inline constexpr auto S_HW_ERROR = "HW error";
   inline constexpr auto S_PORTAL_ERROR = "Portal error";
   inline constexpr auto S_OTA_ERROR = "OTA error";
+  inline constexpr auto S_NOT_CONFIGURED = "Not configured";
+  inline constexpr auto S_SERIAL_PREFIX = "SN:";
 
   inline constexpr auto S_PORTAL_SUCCESS = "WiFi conf. OK";
   inline constexpr auto S_OPEN_PORTAL = "Open portal";

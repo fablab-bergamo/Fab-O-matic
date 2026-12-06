@@ -199,12 +199,25 @@ namespace fabomatic::tests
     TEST_ASSERT_TRUE_MESSAGE(result2.has_value(), "Config saved by an older version is discarded");
     TEST_ASSERT_EQUAL_STRING_MESSAGE("MAGIC_TEST", result2.value().ssid.c_str(), "Config saved by an older version is damaged");
 
-    // Settings saved by a newer firmware cannot be trusted after a downgrade
-    const auto newer_json = config_with_magic(loaded, SavedConfig::MAGIC_NUMBER + 1);
+    // Settings saved by a newer firmware cannot be trusted after a downgrade: the defaults replace them,
+    // but the board still drives the same machine
+    auto newer = loaded;
+    newer.setMachineID(MachineID{42});
+    const auto newer_json = config_with_magic(newer, SavedConfig::MAGIC_NUMBER + 1);
     TEST_ASSERT_FALSE_MESSAGE(newer_json.empty(), "Cannot build the newer config");
     TEST_ASSERT_TRUE_MESSAGE(write_raw_config(newer_json), "Cannot write the newer config");
     auto result3 = SavedConfig::LoadFromEEPROM();
-    TEST_ASSERT_FALSE_MESSAGE(result3.has_value(), "Config saved by a newer version is loaded");
+    TEST_ASSERT_TRUE_MESSAGE(result3.has_value(), "No config after a downgrade");
+    TEST_ASSERT_TRUE_MESSAGE(result3.value().ssid != "MAGIC_TEST", "Config saved by a newer version is loaded");
+    TEST_ASSERT_EQUAL_MESSAGE(SavedConfig::MAGIC_NUMBER, result3.value().magic_number, "Defaults do not have the current layout");
+    TEST_ASSERT_EQUAL_UINT16_MESSAGE(42, result3.value().getMachineID().id, "Machine ID lost after a downgrade");
+
+    // ...unless the newer settings hold no machine: the default one applies then
+    newer.machine_id = "abc";
+    TEST_ASSERT_TRUE_MESSAGE(write_raw_config(config_with_magic(newer, SavedConfig::MAGIC_NUMBER + 1)), "Cannot write the newer config");
+    auto result4 = SavedConfig::LoadFromEEPROM();
+    TEST_ASSERT_TRUE_MESSAGE(result4.has_value(), "No config after a downgrade without machine");
+    TEST_ASSERT_EQUAL_UINT16_MESSAGE(conf::default_config::machine_id.id, result4.value().getMachineID().id, "Default machine ID not used");
 
     // Leave a valid configuration for the next tests
     TEST_ASSERT_TRUE_MESSAGE(loaded.SaveToEEPROM(), "Restoring the config failed");
@@ -244,6 +257,35 @@ namespace fabomatic::tests
 
     // The compile-time defaults carry no name
     TEST_ASSERT_TRUE_MESSAGE(SavedConfig::DefaultConfig().machine_name.empty(), "Default config has a machine name");
+
+    // Leave the configuration as it was
+    TEST_ASSERT_TRUE_MESSAGE(initial.SaveToEEPROM(), "Restoring the config failed");
+  }
+
+  void test_machine_id()
+  {
+    auto result1 = SavedConfig::LoadFromEEPROM();
+    TEST_ASSERT_TRUE_MESSAGE(result1.has_value(), "Loaded config is empty");
+    const auto initial = result1.value();
+
+    TEST_ASSERT_FALSE_MESSAGE(MachineID{}.isAssigned(), "Machine 0 is a machine");
+    TEST_ASSERT_TRUE_MESSAGE(MachineID{7}.isAssigned(), "Machine 7 is not a machine");
+
+    // The ID is saved without touching the other settings
+    TEST_ASSERT_TRUE_MESSAGE(SavedConfig::SaveMachineName("LASER 1"), "Machine name save failed");
+    TEST_ASSERT_TRUE_MESSAGE(SavedConfig::SaveMachineID(initial.getMachineID()), "Same machine ID save failed");
+    auto result2 = SavedConfig::LoadFromEEPROM();
+    TEST_ASSERT_TRUE_MESSAGE(result2.has_value(), "Config is not loaded");
+    TEST_ASSERT_EQUAL_STRING_MESSAGE("LASER 1", result2.value().machine_name.c_str(), "Machine name lost without a change of machine");
+
+    // The name of the previous machine is not shown for the new one
+    TEST_ASSERT_TRUE_MESSAGE(SavedConfig::SaveMachineID(MachineID{4321}), "Machine ID save failed");
+    auto result3 = SavedConfig::LoadFromEEPROM();
+    TEST_ASSERT_TRUE_MESSAGE(result3.has_value(), "Config with a new machine ID is not loaded");
+    TEST_ASSERT_EQUAL_UINT16_MESSAGE(4321, result3.value().getMachineID().id, "Machine ID is not kept");
+    TEST_ASSERT_EQUAL_STRING_MESSAGE("", result3.value().machine_name.c_str(), "Name of the previous machine is kept");
+    TEST_ASSERT_TRUE_MESSAGE(initial.ssid == result3.value().ssid, "SSID changed with the machine ID");
+    TEST_ASSERT_TRUE_MESSAGE(initial.mqtt_server == result3.value().mqtt_server, "Broker changed with the machine ID");
 
     // Leave the configuration as it was
     TEST_ASSERT_TRUE_MESSAGE(initial.SaveToEEPROM(), "Restoring the config failed");
@@ -481,6 +523,7 @@ void setup()
   RUN_TEST(fabomatic::tests::test_changes);
   RUN_TEST(fabomatic::tests::test_magic_number);
   RUN_TEST(fabomatic::tests::test_machine_name);
+  RUN_TEST(fabomatic::tests::test_machine_id);
   RUN_TEST(fabomatic::tests::test_rfid_cache);
   RUN_TEST(fabomatic::tests::test_buffered_msg);
   RUN_TEST(fabomatic::tests::test_oversized_config);

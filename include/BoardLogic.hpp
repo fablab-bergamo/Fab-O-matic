@@ -48,6 +48,7 @@ namespace fabomatic
       OTAStarting,
       FactoryDefaults,
       OTAError,
+      NotConfigured,
     };
 
     BoardLogic() = default;
@@ -79,6 +80,12 @@ namespace fabomatic
     [[nodiscard]] auto getMachine() const -> const Machine &;
     [[nodiscard]] auto authorize(const card::uid_t uid) -> bool;
     [[nodiscard]] auto getHostname() const -> std::string;
+    /// @brief True if the board has been given a machine. Without one it keeps the machine locked.
+    [[nodiscard]] auto isAssigned() const -> bool;
+    /// @brief Gives a machine to this board: saved in flash, effective after the restart it requests.
+    /// @param serial serial number of the board the request is for: other boards ignore it
+    /// @return true if the board accepted the machine
+    auto assignMachine(const std::string &serial, MachineID new_id) -> bool;
     auto processBackendRequests() -> void;
 
     // copy reference
