@@ -79,6 +79,17 @@ namespace fabomatic
     return config;
   }
 
+  auto SavedConfig::DefaultConfigKeepingMachineID() -> SavedConfig
+  {
+    auto defaults = DefaultConfig();
+    // LoadFromEEPROM() gives the saved ID back even when the other settings come from a newer layout
+    if (const auto saved = LoadFromEEPROM(); saved.has_value() && saved.value().getMachineID().isAssigned())
+    {
+      defaults.setMachineID(saved.value().getMachineID());
+    }
+    return defaults;
+  }
+
   auto SavedConfig::LoadFromEEPROM() -> std::optional<SavedConfig>
   {
     std::lock_guard<std::mutex> lock(SavedConfig::buffer_mutex);

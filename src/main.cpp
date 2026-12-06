@@ -453,7 +453,8 @@ void setup()
 
   if constexpr (fabomatic::conf::debug::LOAD_EEPROM_DEFAULTS)
   {
-    const auto &defaults = fabomatic::SavedConfig::DefaultConfig();
+    // The machine given to the board is kept: without it the board would ask the backend again at every boot
+    const auto &defaults = fabomatic::SavedConfig::DefaultConfigKeepingMachineID();
     ESP_LOGW(TAG, "Forcing EEPROM defaults : %s", defaults.toString().c_str());
     defaults.SaveToEEPROM();
   }
