@@ -53,7 +53,9 @@ namespace fabomatic
     ss_topic_name << conf::mqtt::topic << "/" << config.machine_id;
     topic = ss_topic_name.str();
 
-    ss_client_name << "BOARD" << random(0, 1000);
+    // One client per machine: the broker log then tells which machine connected.
+    // The broker disconnects the previous client when a second one uses the same name.
+    ss_client_name << conf::default_config::hostname << config.getMachineID().id;
     mqtt_client_name = ss_client_name.str();
 
     if (client.connected()) // Topic or IP may also have changed
