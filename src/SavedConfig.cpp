@@ -25,6 +25,24 @@ namespace fabomatic
     return MachineID(std::atoi(machine_id.c_str()));
   }
 
+  auto SavedConfig::setMachineName(const std::string &name) -> void
+  {
+    auto len = std::min<size_t>(name.size(), conf::common::STR_MAX_LENGTH);
+    // Do not cut a multi-byte UTF-8 character in the middle
+    while (len > 0 && len < name.size() && (static_cast<uint8_t>(name[len]) & 0xC0) == 0x80)
+    {
+      len--;
+    }
+    machine_name = name.substr(0, len);
+  }
+
+  auto SavedConfig::SaveMachineName(const std::string &name) -> bool
+  {
+    auto config = LoadFromEEPROM().value_or(DefaultConfig());
+    config.setMachineName(name);
+    return config.SaveToEEPROM();
+  }
+
   auto SavedConfig::DefaultConfig() -> SavedConfig
   {
     SavedConfig config;
@@ -98,6 +116,7 @@ namespace fabomatic
     doc["mqtt_password"] = mqtt_password;
     doc["mqtt_switch_topic"] = mqtt_switch_topic;
     doc["machine_id"] = machine_id;
+    doc["machine_name"] = machine_name;
     doc["magic_number"] = magic_number;
     auto json_elem = doc.createNestedArray("cached_cards");
     for (auto idx = 0; idx < cachedRfid.size(); idx++)
@@ -139,6 +158,12 @@ namespace fabomatic
     config.mqtt_switch_topic = doc["mqtt_switch_topic"].as<std::string>();
     config.machine_id = doc["machine_id"].as<std::string>();
     config.magic_number = doc["magic_number"];
+
+    // Added in layout 0x52: settings saved by an older firmware have no name
+    if (doc["machine_name"].is<const char *>())
+    {
+      config.setMachineName(doc["machine_name"].as<std::string>());
+    }
 
     auto idx = 0;
     for (const auto &elem : doc["cached_cards"].as<JsonArray>())

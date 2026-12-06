@@ -504,6 +504,11 @@ namespace fabomatic::tests
       ESP_LOGD(TAG3, "Task %s: %lu runs, %llu ms total runtime, %llu ms avg tardiness", t.getId().c_str(), t.getRunCounter(), t.getTotalRuntime().count(), t.getAvgTardiness().count());
       TEST_ASSERT_GREATER_OR_EQUAL_MESSAGE(1, t.getRunCounter(), "Task did not run");
     }
+    // The name given by the backend is persisted, to survive a reboot or a firmware update
+    const auto saved = SavedConfig::LoadFromEEPROM();
+    TEST_ASSERT_TRUE_MESSAGE(saved.has_value(), "Config not available after normal use");
+    TEST_ASSERT_EQUAL_STRING_MESSAGE("ENDER_1", saved.value().machine_name.c_str(), "Machine name from the backend is not saved");
+
     // Remove the HW Watchdog
     esp32::removeWatchdog();
   }
@@ -514,6 +519,9 @@ namespace fabomatic::tests
     delay(millis_delay);
     auto card1 = get_test_uid(2);
     auto card2 = get_test_uid(1);
+
+    // The board was configured again by setUp(): it starts with the saved name, not the default one
+    TEST_ASSERT_EQUAL_STRING_MESSAGE("ENDER_1", logic.getMachine().getMachineName().c_str(), "Saved machine name is not used at startup");
 
     TEST_ASSERT_EQUAL_UINT16_MESSAGE(BoardLogic::Status::MachineFree, logic.getStatus(), "Status not MachineFree (0)");
 

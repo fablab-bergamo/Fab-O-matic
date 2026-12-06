@@ -54,6 +54,14 @@ namespace fabomatic
           machine.setAllowed(result->allowed);
           machine.setAutologoffDelay(std::chrono::minutes(result->logoff));
           machine.setGracePeriod(std::chrono::minutes(result->grace));
+          // Keep the name across reboots and firmware updates; flash is written only when it changes
+          if (!result->name.empty() && machine.getMachineName() != result->name)
+          {
+            if (!SavedConfig::SaveMachineName(result->name))
+            {
+              ESP_LOGE(TAG, "Failed to save the machine name");
+            }
+          }
           machine.setMachineName(result->name);
           machine.setMaintenanceInfo(result->description);
           MachineType mt = static_cast<MachineType>(result->type);
@@ -469,9 +477,11 @@ namespace fabomatic
     server.configure(config.value());
 
     MachineID mid = config.value().getMachineID();
+    // Last name given by the backend, if any: the default name is only for a board which never reached it
+    const auto &saved_name = config.value().machine_name;
     MachineConfig machine_conf(mid,
                                conf::default_config::machine_type,
-                               std::string{conf::default_config::machine_name},
+                               saved_name.empty() ? std::string{conf::default_config::machine_name} : saved_name,
                                pins.relay,
                                std::string{config.value().mqtt_switch_topic},
                                conf::machine::DEFAULT_AUTO_LOGOFF_DELAY,
