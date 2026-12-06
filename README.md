@@ -299,4 +299,5 @@ upload_flags = --auth=OTA_PASSWORD_HERE
 |0.8.x | May 2024 | Added localization with English & Italian language builds, sizes reports for firmware |
 |0.9.x | June 2024 | Added buffering of important events when network is down. Espressif Arduino Core 3.0 testing. |
 |1.0.x | November 2024 | Release after 7 months of testing in FabLab Bergamo. Moved to PIO Tasmota Arduino |
+|1.1.x | December 2026 | Provisioning from the backend (a new board gets its machine from the System page), diagnostic status port over TCP, library and platform upgrades. Deployed in FabLab Bergamo with backend 1.1.x |
 
