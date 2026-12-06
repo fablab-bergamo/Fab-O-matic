@@ -21,7 +21,9 @@ namespace fabomatic
     std::unique_ptr<MFRC522DriverPinSimple> rfid_simple_driver;
     std::unique_ptr<MFRC522DriverSPI> spi_rfid_driver;
     std::unique_ptr<MFRC522> mfrc522;
+    bool hardware_ready{false};
     auto hardReset() -> void;
+    auto beginHardware() -> void;
 
   public:
     struct UidDriver

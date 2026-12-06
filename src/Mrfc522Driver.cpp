@@ -12,16 +12,28 @@ namespace fabomatic
 {
   Mrfc522Driver::Mrfc522Driver()
   {
+    // No hardware access here: the driver is a member of a global object, built before
+    // FreeRTOS runs, where delay() never returns. See beginHardware().
+    rfid_simple_driver = std::make_unique<MFRC522DriverPinSimple>(pins.mfrc522.sda_pin);
+    spi_rfid_driver = std::make_unique<MFRC522DriverSPI>(*rfid_simple_driver, SPI);
+    mfrc522 = std::make_unique<MFRC522>(*spi_rfid_driver);
+  };
+
+  /// @brief Resets the chip and configures the SPI bus, on first use only
+  auto Mrfc522Driver::beginHardware() -> void
+  {
+    if (hardware_ready)
+    {
+      return;
+    }
+    hardware_ready = true;
+
     hardReset();
 
     // Configure SPI bus
     SPI.end();
     SPI.begin(pins.mfrc522.sck_pin, pins.mfrc522.miso_pin, pins.mfrc522.mosi_pin, pins.mfrc522.sda_pin);
-
-    rfid_simple_driver = std::make_unique<MFRC522DriverPinSimple>(pins.mfrc522.sda_pin);
-    spi_rfid_driver = std::make_unique<MFRC522DriverSPI>(*rfid_simple_driver, SPI);
-    mfrc522 = std::make_unique<MFRC522>(*spi_rfid_driver);
-  };
+  }
 
   auto Mrfc522Driver::hardReset() -> void
   {
@@ -45,12 +57,14 @@ namespace fabomatic
 
   void Mrfc522Driver::reset()
   {
+    beginHardware();
     hardReset();
     mfrc522->PCD_Reset();
   }
 
   bool Mrfc522Driver::PCD_Init()
   {
+    beginHardware();
     return mfrc522->PCD_Init();
   }
 
