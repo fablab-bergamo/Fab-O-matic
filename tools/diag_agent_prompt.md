@@ -53,7 +53,8 @@ restarts in a loop, and only the serial console shows why).
   9 MachineInUse, 10 Offline, 11 NotAllowed, 12 Verifying, 13 MaintenanceNeeded,
   14 MaintenanceQuery, 15 MaintenanceDone, 16 Error, 17 ErrorHardware, 18 PortalFailed,
   19 PortalSuccess, 20 PortalStarting, 21 Booting, 22 ShuttingDown, 23 OTAStarting,
-  24 FactoryDefaults, 25 OTAError.
+  24 FactoryDefaults, 25 OTAError, 26 NotConfigured (the board has no machine ID yet: it
+  refuses every login until the portal or an `assign` request from the backend gives it one).
 - `wifi_status` (3 is connected), `wifi_ssid`, `wifi_ip`, `wifi_rssi` (dBm; below about -80
   the link is unreliable).
 - `mqtt_online`: 1 when the board is connected to the broker and the backend answers.

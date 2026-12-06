@@ -1,5 +1,6 @@
 #include "FabBackend.hpp"
 #include "secrets.hpp"
+#include "Espressif.hpp"
 #include "Logging.hpp"
 #include "SavedConfig.hpp"
 #include "Tasks.hpp"
@@ -54,8 +55,16 @@ namespace fabomatic
     topic = ss_topic_name.str();
 
     // One client per machine: the broker log then tells which machine connected.
-    // The broker disconnects the previous client when a second one uses the same name.
-    ss_client_name << conf::default_config::hostname << config.getMachineID().id;
+    // The broker disconnects the previous client when a second one uses the same name, so the
+    // boards waiting for their machine (same ID 0) are told apart by their serial number.
+    if (const auto mid = config.getMachineID(); mid.isAssigned())
+    {
+      ss_client_name << conf::default_config::hostname << mid.id;
+    }
+    else
+    {
+      ss_client_name << conf::default_config::hostname << "-" << esp32::esp_serial_str();
+    }
     mqtt_client_name = ss_client_name.str();
 
     if (client.connected()) // Topic or IP may also have changed
