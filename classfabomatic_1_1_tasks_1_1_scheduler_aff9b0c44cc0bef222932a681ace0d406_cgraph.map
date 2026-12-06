@@ -1,8 +1,10 @@
 <map id="fabomatic::Tasks::Scheduler::execute" name="fabomatic::Tasks::Scheduler::execute">
-<area shape="rect" id="Node000001" title="Execute all tasks that are ready to run." alt="" coords="5,22,190,63"/>
-<area shape="rect" id="Node000002" href="$namespacefabomatic_1_1_tasks.xhtml#a5c20f560f5934822d39ba116a16f3ab6" title="Wait for a delay, allowing OTA updates." alt="" coords="238,29,394,55"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="190,40,222,40,222,45,190,45"/>
-<area shape="poly" id="edge3_Node000002_Node000002" title=" " alt="" coords="280,31,272,21,277,11,291,5,316,3,343,5,356,12,354,17,341,10,316,8,293,10,280,15,278,20,284,27"/>
-<area shape="rect" id="Node000003" href="$namespacefabomatic_1_1_tasks.xhtml#adc67d1313c6695d813feb935eafdaf60" title=" " alt="" coords="442,29,637,55"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="395,40,426,40,426,45,395,45"/>
+<area shape="rect" id="Node000001" title="Execute all tasks that are ready to run." alt="" coords="5,23,190,64"/>
+<area shape="rect" id="Node000002" href="$namespacefabomatic_1_1_tasks.xhtml#a5c20f560f5934822d39ba116a16f3ab6" title="Wait for a delay, allowing OTA updates." alt="" coords="238,31,394,56"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="190,41,222,41,222,46,190,46"/>
+<area shape="poly" id="edge3_Node000002_Node000002" title=" " alt="" coords="280,32,272,22,277,12,291,6,316,4,343,7,356,14,354,18,341,12,316,9,293,11,280,16,278,21,284,29"/>
+<area shape="rect" id="Node000003" href="$namespacefabomatic_1_1_tasks.xhtml#adc67d1313c6695d813feb935eafdaf60" title=" " alt="" coords="442,5,637,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="394,32,426,28,427,34,395,37"/>
+<area shape="rect" id="Node000004" href="$namespacefabomatic_1_1_diag.xhtml#ada47125dc26ca07ee1fc848740dd0a7d" title="Answers a waiting client, if any. Does nothing before begin(). Never blocks." alt="" coords="463,55,617,80"/>
+<area shape="poly" id="edge4_Node000002_Node000004" title=" " alt="" coords="395,49,447,55,447,60,394,55"/>
 </map>

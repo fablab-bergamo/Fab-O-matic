@@ -1,8 +1,10 @@
 <map id="fabomatic::Machine::power_mqtt" name="fabomatic::Machine::power_mqtt">
-<area shape="rect" id="Node000001" title="sets the machine power to on (true) or off (false)" alt="" coords="5,22,139,63"/>
-<area shape="rect" id="Node000002" href="$namespacefabomatic_1_1_tasks.xhtml#a5c20f560f5934822d39ba116a16f3ab6" title="Wait for a delay, allowing OTA updates." alt="" coords="187,29,343,55"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="139,40,171,40,171,45,139,45"/>
-<area shape="poly" id="edge3_Node000002_Node000002" title=" " alt="" coords="232,30,226,21,230,11,243,5,265,3,289,5,301,12,298,17,287,10,265,8,245,10,234,15,231,20,237,27"/>
-<area shape="rect" id="Node000003" href="$namespacefabomatic_1_1_tasks.xhtml#adc67d1313c6695d813feb935eafdaf60" title=" " alt="" coords="391,29,586,55"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="344,40,375,40,375,45,344,45"/>
+<area shape="rect" id="Node000001" title="sets the machine power to on (true) or off (false)" alt="" coords="5,23,139,64"/>
+<area shape="rect" id="Node000002" href="$namespacefabomatic_1_1_tasks.xhtml#a5c20f560f5934822d39ba116a16f3ab6" title="Wait for a delay, allowing OTA updates." alt="" coords="187,31,343,56"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="139,41,171,41,171,46,139,46"/>
+<area shape="poly" id="edge3_Node000002_Node000002" title=" " alt="" coords="232,32,226,22,230,12,243,6,265,4,289,7,301,14,298,18,287,12,265,9,245,11,234,16,231,21,237,29"/>
+<area shape="rect" id="Node000003" href="$namespacefabomatic_1_1_tasks.xhtml#adc67d1313c6695d813feb935eafdaf60" title=" " alt="" coords="391,5,586,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="343,32,375,28,376,34,344,37"/>
+<area shape="rect" id="Node000004" href="$namespacefabomatic_1_1_diag.xhtml#ada47125dc26ca07ee1fc848740dd0a7d" title="Answers a waiting client, if any. Does nothing before begin(). Never blocks." alt="" coords="412,55,566,80"/>
+<area shape="poly" id="edge4_Node000002_Node000004" title=" " alt="" coords="344,49,396,55,396,60,343,55"/>
 </map>

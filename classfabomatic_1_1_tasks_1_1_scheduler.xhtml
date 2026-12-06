@@ -22,7 +22,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="fablab.jpg"/></td>
   <td id="projectalign">
-   <div id="projectname">Fab-O-Matic<span id="projectnumber">&#160;0.9</span>
+   <div id="projectname">Fab-O-Matic<span id="projectnumber">&#160;1.0</span>
    </div>
    <div id="projectbrief">RFID-based ESP32 project to control equipment in a FabLab environment</div>
   </td>
@@ -96,8 +96,8 @@ Collaboration diagram for fabomatic::Tasks::Scheduler:</div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:a3d64034d0f6fb8adad5be789b9069af0" id="r_a3d64034d0f6fb8adad5be789b9069af0"><td class="memItemLeft" align="right" valign="top">constexpr&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classfabomatic_1_1_tasks_1_1_scheduler.xhtml#a3d64034d0f6fb8adad5be789b9069af0">Scheduler</a> ()</td></tr>
-<tr class="separator:a3d64034d0f6fb8adad5be789b9069af0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4c32178ea00d45a510caeb9990efad79" id="r_a4c32178ea00d45a510caeb9990efad79"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classfabomatic_1_1_tasks_1_1_scheduler.xhtml#a4c32178ea00d45a510caeb9990efad79">Scheduler</a> ()=default</td></tr>
+<tr class="separator:a4c32178ea00d45a510caeb9990efad79"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a36f6c3f66951bd53e6873459bed0b76e" id="r_a36f6c3f66951bd53e6873459bed0b76e"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classfabomatic_1_1_tasks_1_1_scheduler.xhtml#a36f6c3f66951bd53e6873459bed0b76e">addTask</a> (<a class="el" href="classfabomatic_1_1_tasks_1_1_task.xhtml">Task</a> &amp;task) -&gt; void</td></tr>
 <tr class="separator:a36f6c3f66951bd53e6873459bed0b76e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:afd558ef77dc2922dca6f3e332fd147c4" id="r_afd558ef77dc2922dca6f3e332fd147c4"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classfabomatic_1_1_tasks_1_1_scheduler.xhtml#afd558ef77dc2922dca6f3e332fd147c4">removeTask</a> (const <a class="el" href="classfabomatic_1_1_tasks_1_1_task.xhtml">Task</a> &amp;task) -&gt; void</td></tr>
@@ -128,10 +128,10 @@ Private Attributes</h2></td></tr>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>The schedule is in charge of running tasks in the right order based on their requested intervals. </p>
 
-<p class="definition">Definition at line <a class="el" href="_tasks_8hpp_source.xhtml#l00115">115</a> of file <a class="el" href="_tasks_8hpp_source.xhtml">Tasks.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_tasks_8hpp_source.xhtml#l00114">114</a> of file <a class="el" href="_tasks_8hpp_source.xhtml">Tasks.hpp</a>.</p>
 </div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
-<a id="a3d64034d0f6fb8adad5be789b9069af0" name="a3d64034d0f6fb8adad5be789b9069af0"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a3d64034d0f6fb8adad5be789b9069af0">&#9670;&#160;</a></span>Scheduler()</h2>
+<a id="a4c32178ea00d45a510caeb9990efad79" name="a4c32178ea00d45a510caeb9990efad79"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4c32178ea00d45a510caeb9990efad79">&#9670;&#160;</a></span>Scheduler()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -140,7 +140,7 @@ Private Attributes</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">constexpr fabomatic::Tasks::Scheduler::Scheduler </td>
+          <td class="memname">fabomatic::Tasks::Scheduler::Scheduler </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
@@ -148,14 +148,11 @@ Private Attributes</h2></td></tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">constexpr</span></span>  </td>
+<span class="mlabels"><span class="mlabel">default</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_tasks_8hpp_source.xhtml#l00118">118</a> of file <a class="el" href="_tasks_8hpp_source.xhtml">Tasks.hpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  118</span>{};</div>
-</div><!-- fragment -->
 </div>
 </div>
 <h2 class="groupheader">Member Function Documentation</h2>
@@ -175,13 +172,13 @@ Private Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_tasks_8cpp_source.xhtml#l00018">18</a> of file <a class="el" href="_tasks_8cpp_source.xhtml">Tasks.cpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   19</span>  {</div>
-<div class="line"><span class="lineno">   20</span>    <a class="code hl_variable" href="classfabomatic_1_1_tasks_1_1_scheduler.xhtml#a043c88e634de4f46d380b22baf202273">tasks</a>.push_back(task);</div>
-<div class="line"><span class="lineno">   21</span>  }</div>
-<div class="ttc" id="aclassfabomatic_1_1_tasks_1_1_scheduler_xhtml_a043c88e634de4f46d380b22baf202273"><div class="ttname"><a href="classfabomatic_1_1_tasks_1_1_scheduler.xhtml#a043c88e634de4f46d380b22baf202273">fabomatic::Tasks::Scheduler::tasks</a></div><div class="ttdeci">std::vector&lt; std::reference_wrapper&lt; Task &gt; &gt; tasks</div><div class="ttdef"><b>Definition</b> <a href="_tasks_8hpp_source.xhtml#l00136">Tasks.hpp:136</a></div></div>
+<p class="definition">Definition at line <a class="el" href="_tasks_8cpp_source.xhtml#l00019">19</a> of file <a class="el" href="_tasks_8cpp_source.xhtml">Tasks.cpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   20</span>  {</div>
+<div class="line"><span class="lineno">   21</span>    <a class="code hl_variable" href="classfabomatic_1_1_tasks_1_1_scheduler.xhtml#a043c88e634de4f46d380b22baf202273">tasks</a>.push_back(task);</div>
+<div class="line"><span class="lineno">   22</span>  }</div>
+<div class="ttc" id="aclassfabomatic_1_1_tasks_1_1_scheduler_xhtml_a043c88e634de4f46d380b22baf202273"><div class="ttname"><a href="classfabomatic_1_1_tasks_1_1_scheduler.xhtml#a043c88e634de4f46d380b22baf202273">fabomatic::Tasks::Scheduler::tasks</a></div><div class="ttdeci">std::vector&lt; std::reference_wrapper&lt; Task &gt; &gt; tasks</div><div class="ttdef"><b>Definition</b> <a href="_tasks_8hpp_source.xhtml#l00135">Tasks.hpp:135</a></div></div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="_tasks_8cpp_source.xhtml#l00123">fabomatic::Tasks::Task::Task()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_tasks_8cpp_source.xhtml#l00124">fabomatic::Tasks::Task::Task()</a>.</p>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
@@ -208,43 +205,43 @@ Here is the caller graph for this function:</div>
 <p>Execute all tasks that are ready to run. </p>
 <p><a class="el" href="namespacefabomatic_1_1_tasks.xhtml" title="This namespace contains the classes that implement a cooperative task scheduler.">Tasks</a> will be ordered by next_run time ascending, then run sequentially </p>
 
-<p class="definition">Definition at line <a class="el" href="_tasks_8cpp_source.xhtml#l00084">84</a> of file <a class="el" href="_tasks_8cpp_source.xhtml">Tasks.cpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   85</span>  {</div>
-<div class="line"><span class="lineno">   86</span>    std::sort(<a class="code hl_variable" href="classfabomatic_1_1_tasks_1_1_scheduler.xhtml#a043c88e634de4f46d380b22baf202273">tasks</a>.begin(), <a class="code hl_variable" href="classfabomatic_1_1_tasks_1_1_scheduler.xhtml#a043c88e634de4f46d380b22baf202273">tasks</a>.end(), [](<span class="keyword">const</span> <span class="keyword">auto</span> &amp;x, <span class="keyword">const</span> <span class="keyword">auto</span> &amp;y)</div>
-<div class="line"><span class="lineno">   87</span>              { return x.get().getNextRun() &lt; y.get().getNextRun(); });</div>
-<div class="line"><span class="lineno">   88</span> </div>
-<div class="line"><span class="lineno">   89</span>    <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keyword">auto</span> &amp;t : <a class="code hl_variable" href="classfabomatic_1_1_tasks_1_1_scheduler.xhtml#a043c88e634de4f46d380b22baf202273">tasks</a>)</div>
-<div class="line"><span class="lineno">   90</span>    {</div>
-<div class="line"><span class="lineno">   91</span>      t.get().run();</div>
-<div class="line"><span class="lineno">   92</span>    }</div>
-<div class="line"><span class="lineno">   93</span> </div>
-<div class="line"><span class="lineno">   94</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="namespacefabomatic_1_1conf_1_1debug.xhtml#a8308799abba9b76406a8653548369967">conf::debug::ENABLE_TASK_LOGS</a> &amp;&amp; millis() % 1024 == 0)</div>
-<div class="line"><span class="lineno">   95</span>    {</div>
-<div class="line"><span class="lineno">   96</span>      <a class="code hl_function" href="classfabomatic_1_1_tasks_1_1_scheduler.xhtml#a0619cf06b6427ba332296ffcceffcb8c">printStats</a>();</div>
-<div class="line"><span class="lineno">   97</span>    }</div>
-<div class="line"><span class="lineno">   98</span><span class="preprocessor">#if (PINS_WOKWI)</span></div>
-<div class="line"><span class="lineno">   99</span>    <span class="keywordflow">else</span></div>
-<div class="line"><span class="lineno">  100</span>    {</div>
-<div class="line"><span class="lineno">  101</span>      <a class="code hl_function" href="namespacefabomatic_1_1_tasks.xhtml#a5c20f560f5934822d39ba116a16f3ab6">::delay</a>(5); <span class="comment">// Wokwi simulation is sometimes slow and this helps to catch-up</span></div>
-<div class="line"><span class="lineno">  102</span>    }</div>
-<div class="line"><span class="lineno">  103</span><span class="preprocessor">#endif</span></div>
-<div class="line"><span class="lineno">  104</span>  }</div>
-<div class="ttc" id="aclassfabomatic_1_1_tasks_1_1_scheduler_xhtml_a0619cf06b6427ba332296ffcceffcb8c"><div class="ttname"><a href="classfabomatic_1_1_tasks_1_1_scheduler.xhtml#a0619cf06b6427ba332296ffcceffcb8c">fabomatic::Tasks::Scheduler::printStats</a></div><div class="ttdeci">auto printStats() const -&gt; void</div><div class="ttdef"><b>Definition</b> <a href="_tasks_8cpp_source.xhtml#l00039">Tasks.cpp:39</a></div></div>
-<div class="ttc" id="anamespacefabomatic_1_1_tasks_xhtml_a5c20f560f5934822d39ba116a16f3ab6"><div class="ttname"><a href="namespacefabomatic_1_1_tasks.xhtml#a5c20f560f5934822d39ba116a16f3ab6">fabomatic::Tasks::delay</a></div><div class="ttdeci">auto delay(const milliseconds duration) -&gt; void</div><div class="ttdoc">Wait for a delay, allowing OTA updates.</div><div class="ttdef"><b>Definition</b> <a href="_tasks_8cpp_source.xhtml#l00266">Tasks.cpp:266</a></div></div>
-<div class="ttc" id="anamespacefabomatic_1_1conf_1_1debug_xhtml_a8308799abba9b76406a8653548369967"><div class="ttname"><a href="namespacefabomatic_1_1conf_1_1debug.xhtml#a8308799abba9b76406a8653548369967">fabomatic::conf::debug::ENABLE_TASK_LOGS</a></div><div class="ttdeci">constexpr bool ENABLE_TASK_LOGS</div><div class="ttdoc">True to add many logs regarding tasks scheduling and statistics.</div><div class="ttdef"><b>Definition</b> <a href="conf_8hpp_source.xhtml#l00085">conf.hpp:85</a></div></div>
+<p class="definition">Definition at line <a class="el" href="_tasks_8cpp_source.xhtml#l00085">85</a> of file <a class="el" href="_tasks_8cpp_source.xhtml">Tasks.cpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   86</span>  {</div>
+<div class="line"><span class="lineno">   87</span>    std::sort(<a class="code hl_variable" href="classfabomatic_1_1_tasks_1_1_scheduler.xhtml#a043c88e634de4f46d380b22baf202273">tasks</a>.begin(), <a class="code hl_variable" href="classfabomatic_1_1_tasks_1_1_scheduler.xhtml#a043c88e634de4f46d380b22baf202273">tasks</a>.end(), [](<span class="keyword">const</span> <span class="keyword">auto</span> &amp;x, <span class="keyword">const</span> <span class="keyword">auto</span> &amp;y)</div>
+<div class="line"><span class="lineno">   88</span>              { return x.get().getNextRun() &lt; y.get().getNextRun(); });</div>
+<div class="line"><span class="lineno">   89</span> </div>
+<div class="line"><span class="lineno">   90</span>    <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keyword">auto</span> &amp;t : <a class="code hl_variable" href="classfabomatic_1_1_tasks_1_1_scheduler.xhtml#a043c88e634de4f46d380b22baf202273">tasks</a>)</div>
+<div class="line"><span class="lineno">   91</span>    {</div>
+<div class="line"><span class="lineno">   92</span>      t.get().run();</div>
+<div class="line"><span class="lineno">   93</span>    }</div>
+<div class="line"><span class="lineno">   94</span> </div>
+<div class="line"><span class="lineno">   95</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="namespacefabomatic_1_1conf_1_1debug.xhtml#a8308799abba9b76406a8653548369967">conf::debug::ENABLE_TASK_LOGS</a> &amp;&amp; millis() % 1024 == 0)</div>
+<div class="line"><span class="lineno">   96</span>    {</div>
+<div class="line"><span class="lineno">   97</span>      <a class="code hl_function" href="classfabomatic_1_1_tasks_1_1_scheduler.xhtml#a0619cf06b6427ba332296ffcceffcb8c">printStats</a>();</div>
+<div class="line"><span class="lineno">   98</span>    }</div>
+<div class="line"><span class="lineno">   99</span><span class="preprocessor">#if (PINS_WOKWI)</span></div>
+<div class="line"><span class="lineno">  100</span>    <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno">  101</span>    {</div>
+<div class="line"><span class="lineno">  102</span>      <a class="code hl_function" href="namespacefabomatic_1_1_tasks.xhtml#a5c20f560f5934822d39ba116a16f3ab6">::delay</a>(5); <span class="comment">// Wokwi simulation is sometimes slow and this helps to catch-up</span></div>
+<div class="line"><span class="lineno">  103</span>    }</div>
+<div class="line"><span class="lineno">  104</span><span class="preprocessor">#endif</span></div>
+<div class="line"><span class="lineno">  105</span>  }</div>
+<div class="ttc" id="aclassfabomatic_1_1_tasks_1_1_scheduler_xhtml_a0619cf06b6427ba332296ffcceffcb8c"><div class="ttname"><a href="classfabomatic_1_1_tasks_1_1_scheduler.xhtml#a0619cf06b6427ba332296ffcceffcb8c">fabomatic::Tasks::Scheduler::printStats</a></div><div class="ttdeci">auto printStats() const -&gt; void</div><div class="ttdef"><b>Definition</b> <a href="_tasks_8cpp_source.xhtml#l00040">Tasks.cpp:40</a></div></div>
+<div class="ttc" id="anamespacefabomatic_1_1_tasks_xhtml_a5c20f560f5934822d39ba116a16f3ab6"><div class="ttname"><a href="namespacefabomatic_1_1_tasks.xhtml#a5c20f560f5934822d39ba116a16f3ab6">fabomatic::Tasks::delay</a></div><div class="ttdeci">auto delay(const milliseconds duration) -&gt; void</div><div class="ttdoc">Wait for a delay, allowing OTA updates.</div><div class="ttdef"><b>Definition</b> <a href="_tasks_8cpp_source.xhtml#l00267">Tasks.cpp:267</a></div></div>
+<div class="ttc" id="anamespacefabomatic_1_1conf_1_1debug_xhtml_a8308799abba9b76406a8653548369967"><div class="ttname"><a href="namespacefabomatic_1_1conf_1_1debug.xhtml#a8308799abba9b76406a8653548369967">fabomatic::conf::debug::ENABLE_TASK_LOGS</a></div><div class="ttdeci">constexpr bool ENABLE_TASK_LOGS</div><div class="ttdoc">True to add many logs regarding tasks scheduling and statistics.</div><div class="ttdef"><b>Definition</b> <a href="conf_8hpp_source.xhtml#l00096">conf.hpp:96</a></div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="_tasks_8cpp_source.xhtml#l00266">fabomatic::Tasks::delay()</a>, and <a class="el" href="conf_8hpp_source.xhtml#l00085">fabomatic::conf::debug::ENABLE_TASK_LOGS</a>.</p>
+<p class="reference">References <a class="el" href="_tasks_8cpp_source.xhtml#l00267">fabomatic::Tasks::delay()</a>, and <a class="el" href="conf_8hpp_source.xhtml#l00096">fabomatic::conf::debug::ENABLE_TASK_LOGS</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="test__mqtt_8cpp_source.xhtml#l00040">fabomatic::tests::busyWait()</a>, <a class="el" href="main_8cpp_source.xhtml#l00529">loop()</a>, and <a class="el" href="test__mqtt_8cpp_source.xhtml#l00485">fabomatic::tests::test_normal_use()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="test__mqtt_8cpp_source.xhtml#l00040">fabomatic::tests::busyWait()</a>, <a class="el" href="main_8cpp_source.xhtml#l00531">loop()</a>, and <a class="el" href="test__mqtt_8cpp_source.xhtml#l00490">fabomatic::tests::test_normal_use()</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classfabomatic_1_1_tasks_1_1_scheduler_aff9b0c44cc0bef222932a681ace0d406_cgraph.svg" width="643" height="68"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classfabomatic_1_1_tasks_1_1_scheduler_aff9b0c44cc0bef222932a681ace0d406_cgraph.svg" width="643" height="86"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" frameborder="0" src="classfabomatic_1_1_tasks_1_1_scheduler_aff9b0c44cc0bef222932a681ace0d406_icgraph.svg" width="100%" height="437"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" frameborder="0" src="classfabomatic_1_1_tasks_1_1_scheduler_aff9b0c44cc0bef222932a681ace0d406_icgraph.svg" width="100%" height="474"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>
@@ -266,18 +263,18 @@ Here is the caller graph for this function:</div>
 
 <p>Get a copy vector of task pointers. </p>
 
-<p class="definition">Definition at line <a class="el" href="_tasks_8cpp_source.xhtml#l00111">111</a> of file <a class="el" href="_tasks_8cpp_source.xhtml">Tasks.cpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  112</span>  {</div>
-<div class="line"><span class="lineno">  113</span>    <span class="keywordflow">return</span> {<a class="code hl_variable" href="classfabomatic_1_1_tasks_1_1_scheduler.xhtml#a043c88e634de4f46d380b22baf202273">tasks</a>};</div>
-<div class="line"><span class="lineno">  114</span>  }</div>
+<p class="definition">Definition at line <a class="el" href="_tasks_8cpp_source.xhtml#l00112">112</a> of file <a class="el" href="_tasks_8cpp_source.xhtml">Tasks.cpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  113</span>  {</div>
+<div class="line"><span class="lineno">  114</span>    <span class="keywordflow">return</span> {<a class="code hl_variable" href="classfabomatic_1_1_tasks_1_1_scheduler.xhtml#a043c88e634de4f46d380b22baf202273">tasks</a>};</div>
+<div class="line"><span class="lineno">  115</span>  }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="_tasks_8hpp_source.xhtml#l00136">tasks</a>.</p>
+<p class="reference">References <a class="el" href="_tasks_8hpp_source.xhtml#l00135">tasks</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="test__mqtt_8cpp_source.xhtml#l00485">fabomatic::tests::test_normal_use()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_diag_8cpp_source.xhtml#l00035">fabomatic::Diag::anonymous_namespace{Diag.cpp}::report()</a>, and <a class="el" href="test__mqtt_8cpp_source.xhtml#l00490">fabomatic::tests::test_normal_use()</a>.</p>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classfabomatic_1_1_tasks_1_1_scheduler_ae901e3dad5251398494fbdd7ffc2cbeb_icgraph.svg" width="486" height="52"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classfabomatic_1_1_tasks_1_1_scheduler_ae901e3dad5251398494fbdd7ffc2cbeb_icgraph.svg" width="540" height="142"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
@@ -305,54 +302,54 @@ Here is the caller graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_tasks_8cpp_source.xhtml#l00039">39</a> of file <a class="el" href="_tasks_8cpp_source.xhtml">Tasks.cpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   40</span>  {</div>
-<div class="line"><span class="lineno">   41</span>    <a class="code hl_typedef" href="namespacefabomatic_1_1_tasks.xhtml#adce365a8c09b42bfd5381ecf6eef8cad">milliseconds</a> avg_delay = 0ms;</div>
-<div class="line"><span class="lineno">   42</span>    <span class="keyword">auto</span> nb_runs = 0;</div>
-<div class="line"><span class="lineno">   43</span> </div>
-<div class="line"><span class="lineno">   44</span>    <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keyword">auto</span> &amp;taskref : <a class="code hl_variable" href="classfabomatic_1_1_tasks_1_1_scheduler.xhtml#a043c88e634de4f46d380b22baf202273">tasks</a>)</div>
-<div class="line"><span class="lineno">   45</span>    {</div>
-<div class="line"><span class="lineno">   46</span>      <span class="keyword">const</span> <span class="keyword">auto</span> task = taskref.get();</div>
-<div class="line"><span class="lineno">   47</span>      avg_delay += task.getAvgTardiness() * task.getRunCounter();</div>
-<div class="line"><span class="lineno">   48</span>      nb_runs += task.getRunCounter();</div>
-<div class="line"><span class="lineno">   49</span>    }</div>
-<div class="line"><span class="lineno">   50</span>    <span class="keywordflow">if</span> (nb_runs &gt; 0)</div>
-<div class="line"><span class="lineno">   51</span>    {</div>
-<div class="line"><span class="lineno">   52</span>      avg_delay /= nb_runs;</div>
-<div class="line"><span class="lineno">   53</span>    }</div>
-<div class="line"><span class="lineno">   54</span> </div>
-<div class="line"><span class="lineno">   55</span>    ESP_LOGD(<a class="code hl_variable" href="_logging_8hpp.xhtml#a4ef5b5f197804a60836ab1e8907d8301">TAG</a>, <span class="stringliteral">&quot;Scheduler::execute complete: %d tasks total, %d runs, avg delay/run: %llu ms\r\n&quot;</span>, <a class="code hl_variable" href="classfabomatic_1_1_tasks_1_1_scheduler.xhtml#a043c88e634de4f46d380b22baf202273">tasks</a>.size(), nb_runs, avg_delay.count());</div>
-<div class="line"><span class="lineno">   56</span> </div>
-<div class="line"><span class="lineno">   57</span>    <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keyword">auto</span> &amp;taskref : <a class="code hl_variable" href="classfabomatic_1_1_tasks_1_1_scheduler.xhtml#a043c88e634de4f46d380b22baf202273">tasks</a>)</div>
-<div class="line"><span class="lineno">   58</span>    {</div>
-<div class="line"><span class="lineno">   59</span>      <span class="keyword">const</span> <span class="keyword">auto</span> task = taskref.get();</div>
-<div class="line"><span class="lineno">   60</span>      <span class="keywordflow">if</span> (task.isActive())</div>
-<div class="line"><span class="lineno">   61</span>      {</div>
-<div class="line"><span class="lineno">   62</span>        <span class="keywordflow">if</span> (task.getRunCounter() &gt; 0)</div>
-<div class="line"><span class="lineno">   63</span>        {</div>
-<div class="line"><span class="lineno">   64</span>          ESP_LOGD(<a class="code hl_variable" href="_logging_8hpp.xhtml#a4ef5b5f197804a60836ab1e8907d8301">TAG</a>, <span class="stringliteral">&quot;\t Task: %s, %lu runs, avg tardiness/run: %llu ms, period %llu ms, delay %llu ms, average task duration %llu ms\r\n&quot;</span>,</div>
-<div class="line"><span class="lineno">   65</span>                   task.getId().c_str(), task.getRunCounter(),</div>
-<div class="line"><span class="lineno">   66</span>                   task.getAvgTardiness().count(), task.getPeriod().count(),</div>
-<div class="line"><span class="lineno">   67</span>                   task.getDelay().count(),</div>
-<div class="line"><span class="lineno">   68</span>                   task.getTotalRuntime().count() / task.getRunCounter());</div>
-<div class="line"><span class="lineno">   69</span>        }</div>
-<div class="line"><span class="lineno">   70</span>        <span class="keywordflow">else</span></div>
-<div class="line"><span class="lineno">   71</span>        {</div>
-<div class="line"><span class="lineno">   72</span>          ESP_LOGD(<a class="code hl_variable" href="_logging_8hpp.xhtml#a4ef5b5f197804a60836ab1e8907d8301">TAG</a>, <span class="stringliteral">&quot;\t Task: %s, never ran, period %llu ms, delay %llu ms\r\n&quot;</span>,</div>
-<div class="line"><span class="lineno">   73</span>                   task.getId().c_str(), task.getPeriod().count(),</div>
-<div class="line"><span class="lineno">   74</span>                   task.getDelay().count());</div>
-<div class="line"><span class="lineno">   75</span>        }</div>
-<div class="line"><span class="lineno">   76</span>      }</div>
-<div class="line"><span class="lineno">   77</span>      <span class="keywordflow">else</span></div>
-<div class="line"><span class="lineno">   78</span>      {</div>
-<div class="line"><span class="lineno">   79</span>        ESP_LOGD(<a class="code hl_variable" href="_logging_8hpp.xhtml#a4ef5b5f197804a60836ab1e8907d8301">TAG</a>, <span class="stringliteral">&quot;\t Task: %s, inactive\r\n&quot;</span>, task.getId().c_str());</div>
-<div class="line"><span class="lineno">   80</span>      }</div>
-<div class="line"><span class="lineno">   81</span>    }</div>
-<div class="line"><span class="lineno">   82</span>  }</div>
+<p class="definition">Definition at line <a class="el" href="_tasks_8cpp_source.xhtml#l00040">40</a> of file <a class="el" href="_tasks_8cpp_source.xhtml">Tasks.cpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   41</span>  {</div>
+<div class="line"><span class="lineno">   42</span>    <a class="code hl_typedef" href="namespacefabomatic_1_1_tasks.xhtml#adce365a8c09b42bfd5381ecf6eef8cad">milliseconds</a> avg_delay = 0ms;</div>
+<div class="line"><span class="lineno">   43</span>    <span class="keyword">auto</span> nb_runs = 0;</div>
+<div class="line"><span class="lineno">   44</span> </div>
+<div class="line"><span class="lineno">   45</span>    <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keyword">auto</span> &amp;taskref : <a class="code hl_variable" href="classfabomatic_1_1_tasks_1_1_scheduler.xhtml#a043c88e634de4f46d380b22baf202273">tasks</a>)</div>
+<div class="line"><span class="lineno">   46</span>    {</div>
+<div class="line"><span class="lineno">   47</span>      <span class="keyword">const</span> <span class="keyword">auto</span> task = taskref.get();</div>
+<div class="line"><span class="lineno">   48</span>      avg_delay += task.getAvgTardiness() * task.getRunCounter();</div>
+<div class="line"><span class="lineno">   49</span>      nb_runs += task.getRunCounter();</div>
+<div class="line"><span class="lineno">   50</span>    }</div>
+<div class="line"><span class="lineno">   51</span>    <span class="keywordflow">if</span> (nb_runs &gt; 0)</div>
+<div class="line"><span class="lineno">   52</span>    {</div>
+<div class="line"><span class="lineno">   53</span>      avg_delay /= nb_runs;</div>
+<div class="line"><span class="lineno">   54</span>    }</div>
+<div class="line"><span class="lineno">   55</span> </div>
+<div class="line"><span class="lineno">   56</span>    ESP_LOGD(<a class="code hl_variable" href="_logging_8hpp.xhtml#a4ef5b5f197804a60836ab1e8907d8301">TAG</a>, <span class="stringliteral">&quot;Scheduler::execute complete: %d tasks total, %d runs, avg delay/run: %llu ms\r\n&quot;</span>, <a class="code hl_variable" href="classfabomatic_1_1_tasks_1_1_scheduler.xhtml#a043c88e634de4f46d380b22baf202273">tasks</a>.size(), nb_runs, avg_delay.count());</div>
+<div class="line"><span class="lineno">   57</span> </div>
+<div class="line"><span class="lineno">   58</span>    <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keyword">auto</span> &amp;taskref : <a class="code hl_variable" href="classfabomatic_1_1_tasks_1_1_scheduler.xhtml#a043c88e634de4f46d380b22baf202273">tasks</a>)</div>
+<div class="line"><span class="lineno">   59</span>    {</div>
+<div class="line"><span class="lineno">   60</span>      <span class="keyword">const</span> <span class="keyword">auto</span> task = taskref.get();</div>
+<div class="line"><span class="lineno">   61</span>      <span class="keywordflow">if</span> (task.isActive())</div>
+<div class="line"><span class="lineno">   62</span>      {</div>
+<div class="line"><span class="lineno">   63</span>        <span class="keywordflow">if</span> (task.getRunCounter() &gt; 0)</div>
+<div class="line"><span class="lineno">   64</span>        {</div>
+<div class="line"><span class="lineno">   65</span>          ESP_LOGD(<a class="code hl_variable" href="_logging_8hpp.xhtml#a4ef5b5f197804a60836ab1e8907d8301">TAG</a>, <span class="stringliteral">&quot;\t Task: %s, %lu runs, avg tardiness/run: %llu ms, period %llu ms, delay %llu ms, average task duration %llu ms\r\n&quot;</span>,</div>
+<div class="line"><span class="lineno">   66</span>                   task.getId().c_str(), task.getRunCounter(),</div>
+<div class="line"><span class="lineno">   67</span>                   task.getAvgTardiness().count(), task.getPeriod().count(),</div>
+<div class="line"><span class="lineno">   68</span>                   task.getDelay().count(),</div>
+<div class="line"><span class="lineno">   69</span>                   task.getTotalRuntime().count() / task.getRunCounter());</div>
+<div class="line"><span class="lineno">   70</span>        }</div>
+<div class="line"><span class="lineno">   71</span>        <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno">   72</span>        {</div>
+<div class="line"><span class="lineno">   73</span>          ESP_LOGD(<a class="code hl_variable" href="_logging_8hpp.xhtml#a4ef5b5f197804a60836ab1e8907d8301">TAG</a>, <span class="stringliteral">&quot;\t Task: %s, never ran, period %llu ms, delay %llu ms\r\n&quot;</span>,</div>
+<div class="line"><span class="lineno">   74</span>                   task.getId().c_str(), task.getPeriod().count(),</div>
+<div class="line"><span class="lineno">   75</span>                   task.getDelay().count());</div>
+<div class="line"><span class="lineno">   76</span>        }</div>
+<div class="line"><span class="lineno">   77</span>      }</div>
+<div class="line"><span class="lineno">   78</span>      <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno">   79</span>      {</div>
+<div class="line"><span class="lineno">   80</span>        ESP_LOGD(<a class="code hl_variable" href="_logging_8hpp.xhtml#a4ef5b5f197804a60836ab1e8907d8301">TAG</a>, <span class="stringliteral">&quot;\t Task: %s, inactive\r\n&quot;</span>, task.getId().c_str());</div>
+<div class="line"><span class="lineno">   81</span>      }</div>
+<div class="line"><span class="lineno">   82</span>    }</div>
+<div class="line"><span class="lineno">   83</span>  }</div>
 <div class="ttc" id="a_logging_8hpp_xhtml_a4ef5b5f197804a60836ab1e8907d8301"><div class="ttname"><a href="_logging_8hpp.xhtml#a4ef5b5f197804a60836ab1e8907d8301">TAG</a></div><div class="ttdeci">static const char *const TAG</div><div class="ttdef"><b>Definition</b> <a href="_logging_8hpp_source.xhtml#l00009">Logging.hpp:9</a></div></div>
-<div class="ttc" id="anamespacefabomatic_1_1_tasks_xhtml_adce365a8c09b42bfd5381ecf6eef8cad"><div class="ttname"><a href="namespacefabomatic_1_1_tasks.xhtml#adce365a8c09b42bfd5381ecf6eef8cad">fabomatic::Tasks::milliseconds</a></div><div class="ttdeci">std::chrono::milliseconds milliseconds</div><div class="ttdef"><b>Definition</b> <a href="_tasks_8cpp_source.xhtml#l00014">Tasks.cpp:14</a></div></div>
+<div class="ttc" id="anamespacefabomatic_1_1_tasks_xhtml_adce365a8c09b42bfd5381ecf6eef8cad"><div class="ttname"><a href="namespacefabomatic_1_1_tasks.xhtml#adce365a8c09b42bfd5381ecf6eef8cad">fabomatic::Tasks::milliseconds</a></div><div class="ttdeci">std::chrono::milliseconds milliseconds</div><div class="ttdef"><b>Definition</b> <a href="_tasks_8cpp_source.xhtml#l00015">Tasks.cpp:15</a></div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="_logging_8hpp_source.xhtml#l00009">TAG</a>, and <a class="el" href="_tasks_8hpp_source.xhtml#l00136">tasks</a>.</p>
+<p class="reference">References <a class="el" href="_logging_8hpp_source.xhtml#l00009">TAG</a>, and <a class="el" href="_tasks_8hpp_source.xhtml#l00135">tasks</a>.</p>
 
 </div>
 </div>
@@ -372,13 +369,13 @@ Here is the caller graph for this function:</div>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_tasks_8cpp_source.xhtml#l00023">23</a> of file <a class="el" href="_tasks_8cpp_source.xhtml">Tasks.cpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   24</span>  {</div>
-<div class="line"><span class="lineno">   25</span>    <a class="code hl_variable" href="classfabomatic_1_1_tasks_1_1_scheduler.xhtml#a043c88e634de4f46d380b22baf202273">tasks</a>.erase(std::remove_if(<a class="code hl_variable" href="classfabomatic_1_1_tasks_1_1_scheduler.xhtml#a043c88e634de4f46d380b22baf202273">tasks</a>.begin(), <a class="code hl_variable" href="classfabomatic_1_1_tasks_1_1_scheduler.xhtml#a043c88e634de4f46d380b22baf202273">tasks</a>.end(),</div>
-<div class="line"><span class="lineno">   26</span>                               [&amp;task](<span class="keyword">const</span> <span class="keyword">auto</span> &amp;t)</div>
-<div class="line"><span class="lineno">   27</span>                               { return t.get().getId() == task.getId(); }),</div>
-<div class="line"><span class="lineno">   28</span>                <a class="code hl_variable" href="classfabomatic_1_1_tasks_1_1_scheduler.xhtml#a043c88e634de4f46d380b22baf202273">tasks</a>.end());</div>
-<div class="line"><span class="lineno">   29</span>  }</div>
+<p class="definition">Definition at line <a class="el" href="_tasks_8cpp_source.xhtml#l00024">24</a> of file <a class="el" href="_tasks_8cpp_source.xhtml">Tasks.cpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   25</span>  {</div>
+<div class="line"><span class="lineno">   26</span>    <a class="code hl_variable" href="classfabomatic_1_1_tasks_1_1_scheduler.xhtml#a043c88e634de4f46d380b22baf202273">tasks</a>.erase(std::remove_if(<a class="code hl_variable" href="classfabomatic_1_1_tasks_1_1_scheduler.xhtml#a043c88e634de4f46d380b22baf202273">tasks</a>.begin(), <a class="code hl_variable" href="classfabomatic_1_1_tasks_1_1_scheduler.xhtml#a043c88e634de4f46d380b22baf202273">tasks</a>.end(),</div>
+<div class="line"><span class="lineno">   27</span>                               [&amp;task](<span class="keyword">const</span> <span class="keyword">auto</span> &amp;t)</div>
+<div class="line"><span class="lineno">   28</span>                               { return t.get().getId() == task.getId(); }),</div>
+<div class="line"><span class="lineno">   29</span>                <a class="code hl_variable" href="classfabomatic_1_1_tasks_1_1_scheduler.xhtml#a043c88e634de4f46d380b22baf202273">tasks</a>.end());</div>
+<div class="line"><span class="lineno">   30</span>  }</div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="test__tasks_8cpp_source.xhtml#l00028">fabomatic::tests::delete_tasks()</a>.</p>
 <div class="dynheader">
@@ -406,14 +403,14 @@ Here is the caller graph for this function:</div>
 
 <p>Gets the number of tasks in the scheduler. </p>
 
-<p class="definition">Definition at line <a class="el" href="_tasks_8cpp_source.xhtml#l00106">106</a> of file <a class="el" href="_tasks_8cpp_source.xhtml">Tasks.cpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  107</span>  {</div>
-<div class="line"><span class="lineno">  108</span>    <span class="keywordflow">return</span> <a class="code hl_variable" href="classfabomatic_1_1_tasks_1_1_scheduler.xhtml#a043c88e634de4f46d380b22baf202273">tasks</a>.size();</div>
-<div class="line"><span class="lineno">  109</span>  }</div>
+<p class="definition">Definition at line <a class="el" href="_tasks_8cpp_source.xhtml#l00107">107</a> of file <a class="el" href="_tasks_8cpp_source.xhtml">Tasks.cpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  108</span>  {</div>
+<div class="line"><span class="lineno">  109</span>    <span class="keywordflow">return</span> <a class="code hl_variable" href="classfabomatic_1_1_tasks_1_1_scheduler.xhtml#a043c88e634de4f46d380b22baf202273">tasks</a>.size();</div>
+<div class="line"><span class="lineno">  110</span>  }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="_tasks_8hpp_source.xhtml#l00136">tasks</a>.</p>
+<p class="reference">References <a class="el" href="_tasks_8hpp_source.xhtml#l00135">tasks</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="test__tasks_8cpp_source.xhtml#l00084">fabomatic::tests::test_execute_runs_all_tasks()</a>, <a class="el" href="test__mqtt_8cpp_source.xhtml#l00485">fabomatic::tests::test_normal_use()</a>, and <a class="el" href="test__tasks_8cpp_source.xhtml#l00101">fabomatic::tests::test_stop_start_tasks()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="test__tasks_8cpp_source.xhtml#l00084">fabomatic::tests::test_execute_runs_all_tasks()</a>, <a class="el" href="test__mqtt_8cpp_source.xhtml#l00490">fabomatic::tests::test_normal_use()</a>, and <a class="el" href="test__tasks_8cpp_source.xhtml#l00101">fabomatic::tests::test_stop_start_tasks()</a>.</p>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
@@ -439,22 +436,17 @@ Here is the caller graph for this function:</div>
 
 <p>Recompute all the next run times for all the tasks. </p>
 
-<p class="definition">Definition at line <a class="el" href="_tasks_8cpp_source.xhtml#l00031">31</a> of file <a class="el" href="_tasks_8cpp_source.xhtml">Tasks.cpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   32</span>  {</div>
-<div class="line"><span class="lineno">   33</span>    <span class="keywordflow">for</span> (<span class="keyword">auto</span> &amp;task : <a class="code hl_variable" href="classfabomatic_1_1_tasks_1_1_scheduler.xhtml#a043c88e634de4f46d380b22baf202273">tasks</a>)</div>
-<div class="line"><span class="lineno">   34</span>    {</div>
-<div class="line"><span class="lineno">   35</span>      task.get().updateSchedule();</div>
-<div class="line"><span class="lineno">   36</span>    }</div>
-<div class="line"><span class="lineno">   37</span>  }</div>
+<p class="definition">Definition at line <a class="el" href="_tasks_8cpp_source.xhtml#l00032">32</a> of file <a class="el" href="_tasks_8cpp_source.xhtml">Tasks.cpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   33</span>  {</div>
+<div class="line"><span class="lineno">   34</span>    <span class="keywordflow">for</span> (<span class="keyword">auto</span> &amp;task : <a class="code hl_variable" href="classfabomatic_1_1_tasks_1_1_scheduler.xhtml#a043c88e634de4f46d380b22baf202273">tasks</a>)</div>
+<div class="line"><span class="lineno">   35</span>    {</div>
+<div class="line"><span class="lineno">   36</span>      task.get().updateSchedule();</div>
+<div class="line"><span class="lineno">   37</span>    }</div>
+<div class="line"><span class="lineno">   38</span>  }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="_tasks_8hpp_source.xhtml#l00136">tasks</a>, and <a class="el" href="_tasks_8cpp_source.xhtml#l00194">fabomatic::Tasks::Task::updateSchedule()</a>.</p>
+<p class="reference">References <a class="el" href="_tasks_8hpp_source.xhtml#l00135">tasks</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="main_8cpp_source.xhtml#l00433">setup()</a>, <a class="el" href="test__tasks_8cpp_source.xhtml#l00084">fabomatic::tests::test_execute_runs_all_tasks()</a>, and <a class="el" href="test__mqtt_8cpp_source.xhtml#l00485">fabomatic::tests::test_normal_use()</a>.</p>
-<div class="dynheader">
-Here is the call graph for this function:</div>
-<div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" frameborder="0" src="classfabomatic_1_1_tasks_1_1_scheduler_a2acce29901dbfd56a0f49beb277e3e76_cgraph.svg" width="100%" height="361"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
-</div>
+<p class="reference">Referenced by <a class="el" href="main_8cpp_source.xhtml#l00434">setup()</a>, <a class="el" href="test__tasks_8cpp_source.xhtml#l00084">fabomatic::tests::test_execute_runs_all_tasks()</a>, and <a class="el" href="test__mqtt_8cpp_source.xhtml#l00490">fabomatic::tests::test_normal_use()</a>.</p>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
@@ -484,9 +476,9 @@ Here is the caller graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_tasks_8hpp_source.xhtml#l00136">136</a> of file <a class="el" href="_tasks_8hpp_source.xhtml">Tasks.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_tasks_8hpp_source.xhtml#l00135">135</a> of file <a class="el" href="_tasks_8hpp_source.xhtml">Tasks.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="_tasks_8cpp_source.xhtml#l00111">getTasks()</a>, <a class="el" href="_tasks_8cpp_source.xhtml#l00039">printStats()</a>, <a class="el" href="_tasks_8cpp_source.xhtml#l00106">taskCount()</a>, and <a class="el" href="_tasks_8cpp_source.xhtml#l00031">updateSchedules()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_tasks_8cpp_source.xhtml#l00112">getTasks()</a>, <a class="el" href="_tasks_8cpp_source.xhtml#l00040">printStats()</a>, <a class="el" href="_tasks_8cpp_source.xhtml#l00107">taskCount()</a>, and <a class="el" href="_tasks_8cpp_source.xhtml#l00032">updateSchedules()</a>.</p>
 
 </div>
 </div>
@@ -497,7 +489,7 @@ Here is the caller graph for this function:</div>
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Thu Feb 27 2025 22:22:29 for Fab-O-Matic by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
+Generated on Sun Dec 6 2026 14:24:44 for Fab-O-Matic by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
 </small></address>
 </body>
 </html>

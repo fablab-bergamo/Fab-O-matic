@@ -22,7 +22,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="fablab.jpg"/></td>
   <td id="projectalign">
-   <div id="projectname">Fab-O-Matic<span id="projectnumber">&#160;0.9</span>
+   <div id="projectname">Fab-O-Matic<span id="projectnumber">&#160;1.0</span>
    </div>
    <div id="projectbrief">RFID-based ESP32 project to control equipment in a FabLab environment</div>
   </td>
@@ -93,32 +93,35 @@ $(document).ready(function() { init_codefold(0); });
 <div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span> </div>
 <div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="preprocessor">#include &quot;<a class="code" href="_fab_user_8hpp.xhtml">FabUser.hpp</a>&quot;</span></div>
 <div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="preprocessor">#include &quot;<a class="code" href="conf_8hpp.xhtml">conf.hpp</a>&quot;</span></div>
-<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span> </div>
-<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespacefabomatic.xhtml">fabomatic</a></div>
-<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span>{</div>
-<div class="foldopen" id="foldopen00014" data-start="{" data-end="}">
-<div class="line"><a id="l00014" name="l00014"></a><span class="lineno"><a class="line" href="namespacefabomatic_1_1conf_1_1cards.xhtml">   14</a></span>  <span class="keyword">namespace </span>conf::cards</div>
-<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span>  {</div>
-<div class="line"><a id="l00016" name="l00016"></a><span class="lineno"><a class="line" href="namespacefabomatic_1_1conf_1_1cards.xhtml#a5401dcd8f6389e447f42a7658fb1d485">   16</a></span>    <span class="keyword">inline</span> <span class="keyword">constexpr</span> <span class="keyword">auto</span> <a class="code hl_variable" href="namespacefabomatic_1_1conf_1_1cards.xhtml#a5401dcd8f6389e447f42a7658fb1d485">LEN</a> = 10U; <span class="comment">/* Number of whitelisted cards */</span></div>
-<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span>  } <span class="comment">// namespace conf::cards</span></div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="preprocessor">#include &quot;<a class="code" href="secrets_8hpp.xhtml">secrets.hpp</a>&quot;</span></div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span> </div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespacefabomatic.xhtml">fabomatic</a></div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span>{</div>
+<div class="foldopen" id="foldopen00015" data-start="{" data-end="}">
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno"><a class="line" href="namespacefabomatic_1_1conf_1_1cards.xhtml">   15</a></span>  <span class="keyword">namespace </span>conf::cards</div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>  {</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno"><a class="line" href="namespacefabomatic_1_1conf_1_1cards.xhtml#a5401dcd8f6389e447f42a7658fb1d485">   17</a></span>    <span class="keyword">inline</span> <span class="keyword">constexpr</span> <span class="keyword">auto</span> <a class="code hl_variable" href="namespacefabomatic_1_1conf_1_1cards.xhtml#a5401dcd8f6389e447f42a7658fb1d485">LEN</a> = <a class="code hl_variable" href="namespacefabomatic_1_1secrets_1_1cards.xhtml#a811745e47e501e23e108d2b4497bf878">secrets::cards::LEN</a>; <span class="comment">/* Number of whitelisted cards, set in secrets.hpp */</span></div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span>  } <span class="comment">// namespace conf::cards</span></div>
 </div>
-<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span> </div>
-<div class="line"><a id="l00019" name="l00019"></a><span class="lineno"><a class="line" href="namespacefabomatic.xhtml#a23bf7a1d8cf94adbb1df8f8edd882501">   19</a></span>  <span class="keyword">using </span><a class="code hl_typedef" href="namespacefabomatic.xhtml#a23bf7a1d8cf94adbb1df8f8edd882501">WhiteListEntry</a> = std::tuple&lt;card::uid_t, FabUser::UserLevel, std::string_view&gt;;</div>
-<div class="line"><a id="l00020" name="l00020"></a><span class="lineno"><a class="line" href="namespacefabomatic.xhtml#a626fe6fe3dcf9b459c45e9f769f7b8e7">   20</a></span>  <span class="keyword">using </span><a class="code hl_typedef" href="namespacefabomatic.xhtml#a626fe6fe3dcf9b459c45e9f769f7b8e7">WhiteList</a> = std::array&lt;WhiteListEntry, conf::cards::LEN&gt;;</div>
-<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span> </div>
-<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>} <span class="comment">// namespace fabomatic</span></div>
-<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span> </div>
-<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span><span class="preprocessor">#endif </span><span class="comment">// WHITELIST_HPP</span></div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span> </div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno"><a class="line" href="namespacefabomatic.xhtml#a23bf7a1d8cf94adbb1df8f8edd882501">   20</a></span>  <span class="keyword">using </span><a class="code hl_typedef" href="namespacefabomatic.xhtml#a23bf7a1d8cf94adbb1df8f8edd882501">WhiteListEntry</a> = std::tuple&lt;card::uid_t, FabUser::UserLevel, std::string_view&gt;;</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno"><a class="line" href="namespacefabomatic.xhtml#a626fe6fe3dcf9b459c45e9f769f7b8e7">   21</a></span>  <span class="keyword">using </span><a class="code hl_typedef" href="namespacefabomatic.xhtml#a626fe6fe3dcf9b459c45e9f769f7b8e7">WhiteList</a> = std::array&lt;WhiteListEntry, conf::cards::LEN&gt;;</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span> </div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>} <span class="comment">// namespace fabomatic</span></div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span> </div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span><span class="preprocessor">#endif </span><span class="comment">// WHITELIST_HPP</span></div>
 <div class="ttc" id="a_fab_user_8hpp_xhtml"><div class="ttname"><a href="_fab_user_8hpp.xhtml">FabUser.hpp</a></div></div>
 <div class="ttc" id="aconf_8hpp_xhtml"><div class="ttname"><a href="conf_8hpp.xhtml">conf.hpp</a></div></div>
-<div class="ttc" id="anamespacefabomatic_1_1conf_1_1cards_xhtml_a5401dcd8f6389e447f42a7658fb1d485"><div class="ttname"><a href="namespacefabomatic_1_1conf_1_1cards.xhtml#a5401dcd8f6389e447f42a7658fb1d485">fabomatic::conf::cards::LEN</a></div><div class="ttdeci">constexpr auto LEN</div><div class="ttdef"><b>Definition</b> <a href="_white_list_8hpp_source.xhtml#l00016">WhiteList.hpp:16</a></div></div>
+<div class="ttc" id="anamespacefabomatic_1_1conf_1_1cards_xhtml_a5401dcd8f6389e447f42a7658fb1d485"><div class="ttname"><a href="namespacefabomatic_1_1conf_1_1cards.xhtml#a5401dcd8f6389e447f42a7658fb1d485">fabomatic::conf::cards::LEN</a></div><div class="ttdeci">constexpr auto LEN</div><div class="ttdef"><b>Definition</b> <a href="_white_list_8hpp_source.xhtml#l00017">WhiteList.hpp:17</a></div></div>
+<div class="ttc" id="anamespacefabomatic_1_1secrets_1_1cards_xhtml_a811745e47e501e23e108d2b4497bf878"><div class="ttname"><a href="namespacefabomatic_1_1secrets_1_1cards.xhtml#a811745e47e501e23e108d2b4497bf878">fabomatic::secrets::cards::LEN</a></div><div class="ttdeci">constexpr uint8_t LEN</div><div class="ttdoc">Number of whitelisted card in the array below.</div><div class="ttdef"><b>Definition</b> <a href="secrets_8hpp_source.xhtml#l00015">secrets.hpp:15</a></div></div>
 <div class="ttc" id="anamespacefabomatic_xhtml"><div class="ttname"><a href="namespacefabomatic.xhtml">fabomatic</a></div><div class="ttdef"><b>Definition</b> <a href="_auth_provider_8cpp_source.xhtml#l00010">AuthProvider.cpp:11</a></div></div>
-<div class="ttc" id="anamespacefabomatic_xhtml_a23bf7a1d8cf94adbb1df8f8edd882501"><div class="ttname"><a href="namespacefabomatic.xhtml#a23bf7a1d8cf94adbb1df8f8edd882501">fabomatic::WhiteListEntry</a></div><div class="ttdeci">std::tuple&lt; card::uid_t, FabUser::UserLevel, std::string_view &gt; WhiteListEntry</div><div class="ttdef"><b>Definition</b> <a href="_white_list_8hpp_source.xhtml#l00019">WhiteList.hpp:19</a></div></div>
-<div class="ttc" id="anamespacefabomatic_xhtml_a626fe6fe3dcf9b459c45e9f769f7b8e7"><div class="ttname"><a href="namespacefabomatic.xhtml#a626fe6fe3dcf9b459c45e9f769f7b8e7">fabomatic::WhiteList</a></div><div class="ttdeci">std::array&lt; WhiteListEntry, conf::cards::LEN &gt; WhiteList</div><div class="ttdef"><b>Definition</b> <a href="_white_list_8hpp_source.xhtml#l00020">WhiteList.hpp:20</a></div></div>
+<div class="ttc" id="anamespacefabomatic_xhtml_a23bf7a1d8cf94adbb1df8f8edd882501"><div class="ttname"><a href="namespacefabomatic.xhtml#a23bf7a1d8cf94adbb1df8f8edd882501">fabomatic::WhiteListEntry</a></div><div class="ttdeci">std::tuple&lt; card::uid_t, FabUser::UserLevel, std::string_view &gt; WhiteListEntry</div><div class="ttdef"><b>Definition</b> <a href="_white_list_8hpp_source.xhtml#l00020">WhiteList.hpp:20</a></div></div>
+<div class="ttc" id="anamespacefabomatic_xhtml_a626fe6fe3dcf9b459c45e9f769f7b8e7"><div class="ttname"><a href="namespacefabomatic.xhtml#a626fe6fe3dcf9b459c45e9f769f7b8e7">fabomatic::WhiteList</a></div><div class="ttdeci">std::array&lt; WhiteListEntry, conf::cards::LEN &gt; WhiteList</div><div class="ttdef"><b>Definition</b> <a href="_white_list_8hpp_source.xhtml#l00021">WhiteList.hpp:21</a></div></div>
+<div class="ttc" id="asecrets_8hpp_xhtml"><div class="ttname"><a href="secrets_8hpp.xhtml">secrets.hpp</a></div></div>
 </div><!-- fragment --></div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Thu Feb 27 2025 22:22:28 for Fab-O-Matic by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
+Generated on Sun Dec 6 2026 14:24:44 for Fab-O-Matic by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
 </small></address>
 </body>
 </html>

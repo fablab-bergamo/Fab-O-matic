@@ -22,7 +22,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="fablab.jpg"/></td>
   <td id="projectalign">
-   <div id="projectname">Fab-O-Matic<span id="projectnumber">&#160;0.9</span>
+   <div id="projectname">Fab-O-Matic<span id="projectnumber">&#160;1.0</span>
    </div>
    <div id="projectbrief">RFID-based ESP32 project to control equipment in a FabLab environment</div>
   </td>
@@ -107,7 +107,7 @@ Variables</h2></td></tr>
 <tr class="memitem:ac26a2c6d2866b19ee035b735bdfaff54" id="r_ac26a2c6d2866b19ee035b735bdfaff54"><td class="memItemLeft" align="right" valign="top">constexpr auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacefabomatic_1_1conf_1_1mqtt.xhtml#ac26a2c6d2866b19ee035b735bdfaff54">PORT_NUMBER</a> {1883}</td></tr>
 <tr class="memdesc:ac26a2c6d2866b19ee035b735bdfaff54"><td class="mdescLeft">&#160;</td><td class="mdescRight">MQTT port for broker.  <br /></td></tr>
 <tr class="separator:ac26a2c6d2866b19ee035b735bdfaff54"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a013c2e367c124dfcb56f76bd4a9ad1de" id="r_a013c2e367c124dfcb56f76bd4a9ad1de"><td class="memItemLeft" align="right" valign="top">constexpr std::string_view&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacefabomatic_1_1conf_1_1mqtt.xhtml#a013c2e367c124dfcb56f76bd4a9ad1de">mqtt_server</a> {&quot;fabpi2.local&quot;}</td></tr>
+<tr class="memitem:a013c2e367c124dfcb56f76bd4a9ad1de" id="r_a013c2e367c124dfcb56f76bd4a9ad1de"><td class="memItemLeft" align="right" valign="top">constexpr std::string_view&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacefabomatic_1_1conf_1_1mqtt.xhtml#a013c2e367c124dfcb56f76bd4a9ad1de">mqtt_server</a> {&quot;FabPi2.local&quot;}</td></tr>
 <tr class="memdesc:a013c2e367c124dfcb56f76bd4a9ad1de"><td class="mdescLeft">&#160;</td><td class="mdescRight">Name of the default server for Backend. Will be resolved through mDNS.  <br /></td></tr>
 <tr class="separator:a013c2e367c124dfcb56f76bd4a9ad1de"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a27d3131c4e18f30225c9499cadb75ff4" id="r_a27d3131c4e18f30225c9499cadb75ff4"><td class="memItemLeft" align="right" valign="top">constexpr std::string_view&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacefabomatic_1_1conf_1_1mqtt.xhtml#a27d3131c4e18f30225c9499cadb75ff4">mqtt_switch_topic</a> {&quot;&quot;}</td></tr>
@@ -145,10 +145,10 @@ Variables</h2></td></tr>
 
 <p>Once backend is unresponsive, wait at least this period before to try again. </p>
 
-<p class="definition">Definition at line <a class="el" href="conf_8hpp_source.xhtml#l00157">157</a> of file <a class="el" href="conf_8hpp_source.xhtml">conf.hpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  157</span>{45s};</div>
+<p class="definition">Definition at line <a class="el" href="conf_8hpp_source.xhtml#l00172">172</a> of file <a class="el" href="conf_8hpp_source.xhtml">conf.hpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  172</span>{45s};</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="_fab_backend_8cpp_source.xhtml#l00740">fabomatic::FabBackend::shouldFailFast()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_fab_backend_8cpp_source.xhtml#l00794">fabomatic::FabBackend::shouldFailFast()</a>.</p>
 
 </div>
 </div>
@@ -174,10 +174,10 @@ Variables</h2></td></tr>
 
 <p>Number of tries to get a reply from the backend. </p>
 
-<p class="definition">Definition at line <a class="el" href="conf_8hpp_source.xhtml#l00151">151</a> of file <a class="el" href="conf_8hpp_source.xhtml">conf.hpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  151</span>{1};</div>
+<p class="definition">Definition at line <a class="el" href="conf_8hpp_source.xhtml#l00166">166</a> of file <a class="el" href="conf_8hpp_source.xhtml">conf.hpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  166</span>{1};</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="_machine_8cpp_source.xhtml#l00162">fabomatic::Machine::power_mqtt()</a>, and <a class="el" href="_fab_backend_8cpp_source.xhtml#l00061">fabomatic::FabBackend::publishWithReply()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_machine_8cpp_source.xhtml#l00165">fabomatic::Machine::power_mqtt()</a>, and <a class="el" href="_fab_backend_8cpp_source.xhtml#l00087">fabomatic::FabBackend::publishWithReply()</a>.</p>
 
 </div>
 </div>
@@ -191,7 +191,7 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">constexpr std::string_view fabomatic::conf::mqtt::mqtt_server {&quot;fabpi2.local&quot;}</td>
+          <td class="memname">constexpr std::string_view fabomatic::conf::mqtt::mqtt_server {&quot;FabPi2.local&quot;}</td>
         </tr>
       </table>
   </td>
@@ -203,10 +203,10 @@ Variables</h2></td></tr>
 
 <p>Name of the default server for Backend. Will be resolved through mDNS. </p>
 
-<p class="definition">Definition at line <a class="el" href="conf_8hpp_source.xhtml#l00163">163</a> of file <a class="el" href="conf_8hpp_source.xhtml">conf.hpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  163</span>{<span class="stringliteral">&quot;fabpi2.local&quot;</span>};</div>
+<p class="definition">Definition at line <a class="el" href="conf_8hpp_source.xhtml#l00178">178</a> of file <a class="el" href="conf_8hpp_source.xhtml">conf.hpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  178</span>{<span class="stringliteral">&quot;FabPi2.local&quot;</span>};</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="_saved_config_8cpp_source.xhtml#l00028">fabomatic::SavedConfig::DefaultConfig()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_saved_config_8cpp_source.xhtml#l00058">fabomatic::SavedConfig::DefaultConfig()</a>.</p>
 
 </div>
 </div>
@@ -232,9 +232,11 @@ Variables</h2></td></tr>
 
 <p>What value shall be written on the topic to switch off the Shelly device. </p>
 
-<p class="definition">Definition at line <a class="el" href="conf_8hpp_source.xhtml#l00172">172</a> of file <a class="el" href="conf_8hpp_source.xhtml">conf.hpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  172</span>{<span class="stringliteral">&quot;off&quot;</span>};</div>
+<p class="definition">Definition at line <a class="el" href="conf_8hpp_source.xhtml#l00187">187</a> of file <a class="el" href="conf_8hpp_source.xhtml">conf.hpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  187</span>{<span class="stringliteral">&quot;off&quot;</span>};</div>
 </div><!-- fragment -->
+<p class="reference">Referenced by <a class="el" href="_machine_8cpp_source.xhtml#l00165">fabomatic::Machine::power_mqtt()</a>.</p>
+
 </div>
 </div>
 <a id="af01bd772b77a7090372a617d96aad5fd" name="af01bd772b77a7090372a617d96aad5fd"></a>
@@ -259,10 +261,10 @@ Variables</h2></td></tr>
 
 <p>What value shall be written on the topic to switch on the Shelly device. </p>
 
-<p class="definition">Definition at line <a class="el" href="conf_8hpp_source.xhtml#l00169">169</a> of file <a class="el" href="conf_8hpp_source.xhtml">conf.hpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  169</span>{<span class="stringliteral">&quot;on&quot;</span>};</div>
+<p class="definition">Definition at line <a class="el" href="conf_8hpp_source.xhtml#l00184">184</a> of file <a class="el" href="conf_8hpp_source.xhtml">conf.hpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  184</span>{<span class="stringliteral">&quot;on&quot;</span>};</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="_machine_8cpp_source.xhtml#l00162">fabomatic::Machine::power_mqtt()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_machine_8cpp_source.xhtml#l00165">fabomatic::Machine::power_mqtt()</a>.</p>
 
 </div>
 </div>
@@ -288,10 +290,10 @@ Variables</h2></td></tr>
 
 <p>In case Shelly is used, name of the topic on MQTT Broker. </p>
 
-<p class="definition">Definition at line <a class="el" href="conf_8hpp_source.xhtml#l00166">166</a> of file <a class="el" href="conf_8hpp_source.xhtml">conf.hpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  166</span>{<span class="stringliteral">&quot;&quot;</span>};</div>
+<p class="definition">Definition at line <a class="el" href="conf_8hpp_source.xhtml#l00181">181</a> of file <a class="el" href="conf_8hpp_source.xhtml">conf.hpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  181</span>{<span class="stringliteral">&quot;&quot;</span>};</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="_saved_config_8cpp_source.xhtml#l00028">fabomatic::SavedConfig::DefaultConfig()</a>, and <a class="el" href="test__logic_8cpp_source.xhtml#l00035">fabomatic::tests::test_machine_defaults()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_saved_config_8cpp_source.xhtml#l00058">fabomatic::SavedConfig::DefaultConfig()</a>, and <a class="el" href="test__logic_8cpp_source.xhtml#l00036">fabomatic::tests::test_machine_defaults()</a>.</p>
 
 </div>
 </div>
@@ -317,10 +319,10 @@ Variables</h2></td></tr>
 
 <p>MQTT port for broker. </p>
 
-<p class="definition">Definition at line <a class="el" href="conf_8hpp_source.xhtml#l00160">160</a> of file <a class="el" href="conf_8hpp_source.xhtml">conf.hpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  160</span>{1883};</div>
+<p class="definition">Definition at line <a class="el" href="conf_8hpp_source.xhtml#l00175">175</a> of file <a class="el" href="conf_8hpp_source.xhtml">conf.hpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  175</span>{1883};</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="_fab_backend_8cpp_source.xhtml#l00317">fabomatic::FabBackend::connect()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_fab_backend_8cpp_source.xhtml#l00362">fabomatic::FabBackend::connect()</a>.</p>
 
 </div>
 </div>
@@ -346,10 +348,10 @@ Variables</h2></td></tr>
 
 <p>Backend requests (sub-topic of the full machine topic) </p>
 
-<p class="definition">Definition at line <a class="el" href="conf_8hpp_source.xhtml#l00148">148</a> of file <a class="el" href="conf_8hpp_source.xhtml">conf.hpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  148</span>{<span class="stringliteral">&quot;/request&quot;</span>};</div>
+<p class="definition">Definition at line <a class="el" href="conf_8hpp_source.xhtml#l00163">163</a> of file <a class="el" href="conf_8hpp_source.xhtml">conf.hpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  163</span>{<span class="stringliteral">&quot;/request&quot;</span>};</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="_fab_backend_8cpp_source.xhtml#l00317">fabomatic::FabBackend::connect()</a>, and <a class="el" href="test__mqtt_8cpp_source.xhtml#l00506">fabomatic::tests::test_backend_commands()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_fab_backend_8cpp_source.xhtml#l00362">fabomatic::FabBackend::connect()</a>, <a class="el" href="test__mqtt_8cpp_source.xhtml#l00571">fabomatic::tests::test_backend_assign()</a>, and <a class="el" href="test__mqtt_8cpp_source.xhtml#l00516">fabomatic::tests::test_backend_commands()</a>.</p>
 
 </div>
 </div>
@@ -375,10 +377,10 @@ Variables</h2></td></tr>
 
 <p>Backend reply (sub-topic of the full machine topic) </p>
 
-<p class="definition">Definition at line <a class="el" href="conf_8hpp_source.xhtml#l00145">145</a> of file <a class="el" href="conf_8hpp_source.xhtml">conf.hpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  145</span>{<span class="stringliteral">&quot;/reply&quot;</span>};</div>
+<p class="definition">Definition at line <a class="el" href="conf_8hpp_source.xhtml#l00160">160</a> of file <a class="el" href="conf_8hpp_source.xhtml">conf.hpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  160</span>{<span class="stringliteral">&quot;/reply&quot;</span>};</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="_fab_backend_8cpp_source.xhtml#l00317">fabomatic::FabBackend::connect()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_fab_backend_8cpp_source.xhtml#l00362">fabomatic::FabBackend::connect()</a>.</p>
 
 </div>
 </div>
@@ -404,10 +406,10 @@ Variables</h2></td></tr>
 
 <p>Timeout for a single backend reply request. </p>
 
-<p class="definition">Definition at line <a class="el" href="conf_8hpp_source.xhtml#l00154">154</a> of file <a class="el" href="conf_8hpp_source.xhtml">conf.hpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  154</span>{2s};</div>
+<p class="definition">Definition at line <a class="el" href="conf_8hpp_source.xhtml#l00169">169</a> of file <a class="el" href="conf_8hpp_source.xhtml">conf.hpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  169</span>{2s};</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="_machine_8cpp_source.xhtml#l00162">fabomatic::Machine::power_mqtt()</a>, and <a class="el" href="_fab_backend_8cpp_source.xhtml#l00061">fabomatic::FabBackend::publishWithReply()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_machine_8cpp_source.xhtml#l00165">fabomatic::Machine::power_mqtt()</a>, and <a class="el" href="_fab_backend_8cpp_source.xhtml#l00087">fabomatic::FabBackend::publishWithReply()</a>.</p>
 
 </div>
 </div>
@@ -433,17 +435,17 @@ Variables</h2></td></tr>
 
 <p>Initial part of the topic, machine ID will be added. </p>
 
-<p class="definition">Definition at line <a class="el" href="conf_8hpp_source.xhtml#l00142">142</a> of file <a class="el" href="conf_8hpp_source.xhtml">conf.hpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  142</span>{<span class="stringliteral">&quot;machine&quot;</span>};</div>
+<p class="definition">Definition at line <a class="el" href="conf_8hpp_source.xhtml#l00157">157</a> of file <a class="el" href="conf_8hpp_source.xhtml">conf.hpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  157</span>{<span class="stringliteral">&quot;machine&quot;</span>};</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="_fab_backend_8cpp_source.xhtml#l00021">fabomatic::FabBackend::configure()</a>, and <a class="el" href="test__mqtt_8cpp_source.xhtml#l00506">fabomatic::tests::test_backend_commands()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_fab_backend_8cpp_source.xhtml#l00033">fabomatic::FabBackend::configure()</a>, <a class="el" href="test__mqtt_8cpp_source.xhtml#l00571">fabomatic::tests::test_backend_assign()</a>, and <a class="el" href="test__mqtt_8cpp_source.xhtml#l00516">fabomatic::tests::test_backend_commands()</a>.</p>
 
 </div>
 </div>
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Thu Feb 27 2025 22:22:29 for Fab-O-Matic by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
+Generated on Sun Dec 6 2026 14:24:44 for Fab-O-Matic by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
 </small></address>
 </body>
 </html>

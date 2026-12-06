@@ -22,7 +22,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="fablab.jpg"/></td>
   <td id="projectalign">
-   <div id="projectname">Fab-O-Matic<span id="projectnumber">&#160;0.9</span>
+   <div id="projectname">Fab-O-Matic<span id="projectnumber">&#160;1.0</span>
    </div>
    <div id="projectbrief">RFID-based ESP32 project to control equipment in a FabLab environment</div>
   </td>
@@ -101,8 +101,8 @@ Collaboration diagram for fabomatic::MQTTInterface::AliveQuery:</div>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:a4af5802dd112ae3530447540affd0348" id="r_a4af5802dd112ae3530447540affd0348"><td class="memItemLeft" align="right" valign="top">constexpr&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classfabomatic_1_1_m_q_t_t_interface_1_1_alive_query.xhtml#a4af5802dd112ae3530447540affd0348">AliveQuery</a> ()=default</td></tr>
 <tr class="separator:a4af5802dd112ae3530447540affd0348"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a68c6c58319081e123f27b01122788282" id="r_a68c6c58319081e123f27b01122788282"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classfabomatic_1_1_m_q_t_t_interface_1_1_alive_query.xhtml#a68c6c58319081e123f27b01122788282">payload</a> () const -&gt; const std::string override</td></tr>
-<tr class="separator:a68c6c58319081e123f27b01122788282"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:accfd49f3a44941066d4547fc02ab97fa" id="r_accfd49f3a44941066d4547fc02ab97fa"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classfabomatic_1_1_m_q_t_t_interface_1_1_alive_query.xhtml#accfd49f3a44941066d4547fc02ab97fa">payload</a> () const -&gt; std::string override</td></tr>
+<tr class="separator:accfd49f3a44941066d4547fc02ab97fa"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a5973ac6155b09a7d5ccc71f1bcf0738e" id="r_a5973ac6155b09a7d5ccc71f1bcf0738e"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classfabomatic_1_1_m_q_t_t_interface_1_1_alive_query.xhtml#a5973ac6155b09a7d5ccc71f1bcf0738e">waitForReply</a> () const -&gt; bool override</td></tr>
 <tr class="separator:a5973ac6155b09a7d5ccc71f1bcf0738e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ab870110b925ff86757cbacb004aff07d" id="r_ab870110b925ff86757cbacb004aff07d"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classfabomatic_1_1_m_q_t_t_interface_1_1_alive_query.xhtml#ab870110b925ff86757cbacb004aff07d">buffered</a> () const -&gt; bool override</td></tr>
@@ -169,8 +169,8 @@ Public Member Functions</h2></td></tr>
 </div><!-- fragment -->
 </div>
 </div>
-<a id="a68c6c58319081e123f27b01122788282" name="a68c6c58319081e123f27b01122788282"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a68c6c58319081e123f27b01122788282">&#9670;&#160;</a></span>payload()</h2>
+<a id="accfd49f3a44941066d4547fc02ab97fa" name="accfd49f3a44941066d4547fc02ab97fa"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#accfd49f3a44941066d4547fc02ab97fa">&#9670;&#160;</a></span>payload()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -182,7 +182,7 @@ Public Member Functions</h2></td></tr>
           <td class="memname">auto fabomatic::MQTTInterface::AliveQuery::payload </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
-          <td> const -&gt; const std::string</td>
+          <td> const -&gt; std::string</td>
         </tr>
       </table>
   </td>
@@ -192,14 +192,14 @@ Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Implements <a class="el" href="classfabomatic_1_1_m_q_t_t_interface_1_1_query.xhtml#aac990a882596738260f866d996c7b002">fabomatic::MQTTInterface::Query</a>.</p>
+<p>Implements <a class="el" href="classfabomatic_1_1_m_q_t_t_interface_1_1_query.xhtml#a84734f5ac398e42ec570571b7c548c93">fabomatic::MQTTInterface::Query</a>.</p>
 
 <p class="definition">Definition at line <a class="el" href="_m_q_t_ttypes_8cpp_source.xhtml#l00037">37</a> of file <a class="el" href="_m_q_t_ttypes_8cpp_source.xhtml">MQTTtypes.cpp</a>.</p>
 <div class="fragment"><div class="line"><span class="lineno">   38</span>  {</div>
 <div class="line"><span class="lineno">   39</span>    std::stringstream ss{};</div>
 <div class="line"><span class="lineno">   40</span> </div>
 <div class="line"><span class="lineno">   41</span>    <span class="comment">// Get MAC address</span></div>
-<div class="line"><span class="lineno">   42</span>    <span class="keyword">const</span> <span class="keyword">auto</span> serial = <a class="code hl_function" href="namespacefabomatic_1_1esp32.xhtml#a96fcda8288dc79527ee9def9af138c95">esp32::esp_serial_str</a>();</div>
+<div class="line"><span class="lineno">   42</span>    <span class="keyword">const</span> <span class="keyword">auto</span> serial = <a class="code hl_function" href="namespacefabomatic_1_1esp32.xhtml#ac0a659acbaddb070646484d540b2404b">esp32::esp_serial_str</a>();</div>
 <div class="line"><span class="lineno">   43</span> </div>
 <div class="line"><span class="lineno">   44</span>    ss &lt;&lt; <span class="stringliteral">&quot;{\&quot;action\&quot;:\&quot;alive\&quot;,&quot;</span></div>
 <div class="line"><span class="lineno">   45</span>       &lt;&lt; <span class="stringliteral">&quot;\&quot;version\&quot;:\&quot;&quot;</span> &lt;&lt; FABOMATIC_BUILD &lt;&lt; <span class="stringliteral">&quot;,&quot;</span> &lt;&lt; <a class="code hl_define" href="_board_logic_8cpp.xhtml#aef0b5124fcadf80db529fcb6df42808a">GIT_VERSION</a> &lt;&lt; <span class="stringliteral">&quot;\&quot;,&quot;</span></div>
@@ -209,15 +209,15 @@ Public Member Functions</h2></td></tr>
 <div class="line"><span class="lineno">   49</span>       &lt;&lt; <span class="stringliteral">&quot;}&quot;</span>;</div>
 <div class="line"><span class="lineno">   50</span>    <span class="keywordflow">return</span> ss.str();</div>
 <div class="line"><span class="lineno">   51</span>  }</div>
-<div class="ttc" id="a_board_logic_8cpp_xhtml_aef0b5124fcadf80db529fcb6df42808a"><div class="ttname"><a href="_board_logic_8cpp.xhtml#aef0b5124fcadf80db529fcb6df42808a">GIT_VERSION</a></div><div class="ttdeci">#define GIT_VERSION</div><div class="ttdef"><b>Definition</b> <a href="_board_logic_8cpp_source.xhtml#l00021">BoardLogic.cpp:21</a></div></div>
+<div class="ttc" id="a_board_logic_8cpp_xhtml_aef0b5124fcadf80db529fcb6df42808a"><div class="ttname"><a href="_board_logic_8cpp.xhtml#aef0b5124fcadf80db529fcb6df42808a">GIT_VERSION</a></div><div class="ttdeci">#define GIT_VERSION</div><div class="ttdef"><b>Definition</b> <a href="_board_logic_8cpp_source.xhtml#l00022">BoardLogic.cpp:22</a></div></div>
 <div class="ttc" id="anamespacefabomatic_1_1esp32_xhtml_a07750a641e5cfe3207bbdf72813af628"><div class="ttname"><a href="namespacefabomatic_1_1esp32.xhtml#a07750a641e5cfe3207bbdf72813af628">fabomatic::esp32::getFreeHeap</a></div><div class="ttdeci">auto getFreeHeap() -&gt; uint32_t</div><div class="ttdef"><b>Definition</b> <a href="_espressif_8cpp_source.xhtml#l00088">Espressif.cpp:88</a></div></div>
-<div class="ttc" id="anamespacefabomatic_1_1esp32_xhtml_a96fcda8288dc79527ee9def9af138c95"><div class="ttname"><a href="namespacefabomatic_1_1esp32.xhtml#a96fcda8288dc79527ee9def9af138c95">fabomatic::esp32::esp_serial_str</a></div><div class="ttdeci">auto esp_serial_str() -&gt; const std::string_view</div><div class="ttdoc">Returns the ESP32 serial number as a string.</div><div class="ttdef"><b>Definition</b> <a href="_espressif_8cpp_source.xhtml#l00067">Espressif.cpp:67</a></div></div>
+<div class="ttc" id="anamespacefabomatic_1_1esp32_xhtml_ac0a659acbaddb070646484d540b2404b"><div class="ttname"><a href="namespacefabomatic_1_1esp32.xhtml#ac0a659acbaddb070646484d540b2404b">fabomatic::esp32::esp_serial_str</a></div><div class="ttdeci">auto esp_serial_str() -&gt; std::string_view</div><div class="ttdoc">Returns the ESP32 serial number as a string.</div><div class="ttdef"><b>Definition</b> <a href="_espressif_8cpp_source.xhtml#l00067">Espressif.cpp:67</a></div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="_espressif_8cpp_source.xhtml#l00067">fabomatic::esp32::esp_serial_str()</a>, <a class="el" href="_espressif_8cpp_source.xhtml#l00088">fabomatic::esp32::getFreeHeap()</a>, and <a class="el" href="_board_logic_8cpp_source.xhtml#l00021">GIT_VERSION</a>.</p>
+<p class="reference">References <a class="el" href="_espressif_8cpp_source.xhtml#l00067">fabomatic::esp32::esp_serial_str()</a>, <a class="el" href="_espressif_8cpp_source.xhtml#l00088">fabomatic::esp32::getFreeHeap()</a>, and <a class="el" href="_board_logic_8cpp_source.xhtml#l00022">GIT_VERSION</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classfabomatic_1_1_m_q_t_t_interface_1_1_alive_query_a68c6c58319081e123f27b01122788282_cgraph.svg" width="432" height="102"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classfabomatic_1_1_m_q_t_t_interface_1_1_alive_query_accfd49f3a44941066d4547fc02ab97fa_cgraph.svg" width="432" height="102"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
@@ -259,7 +259,7 @@ Here is the call graph for this function:</div>
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Thu Feb 27 2025 22:22:29 for Fab-O-Matic by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
+Generated on Sun Dec 6 2026 14:24:44 for Fab-O-Matic by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
 </small></address>
 </body>
 </html>

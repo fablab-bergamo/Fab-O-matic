@@ -22,7 +22,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="fablab.jpg"/></td>
   <td id="projectalign">
-   <div id="projectname">Fab-O-Matic<span id="projectnumber">&#160;0.9</span>
+   <div id="projectname">Fab-O-Matic<span id="projectnumber">&#160;1.0</span>
    </div>
    <div id="projectbrief">RFID-based ESP32 project to control equipment in a FabLab environment</div>
   </td>
@@ -133,8 +133,8 @@ Variables</h2></td></tr>
 
 <p><a class="el" href="namespacefabomatic_1_1_board.xhtml">Board</a> announcement on the MQTT server (default: 2min) </p>
 
-<p class="definition">Definition at line <a class="el" href="conf_8hpp_source.xhtml#l00134">134</a> of file <a class="el" href="conf_8hpp_source.xhtml">conf.hpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  134</span>{2min};</div>
+<p class="definition">Definition at line <a class="el" href="conf_8hpp_source.xhtml#l00149">149</a> of file <a class="el" href="conf_8hpp_source.xhtml">conf.hpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  149</span>{2min};</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -160,8 +160,8 @@ Variables</h2></td></tr>
 
 <p>Query the MQTT broker for machine state at given period (default: 30s) </p>
 
-<p class="definition">Definition at line <a class="el" href="conf_8hpp_source.xhtml#l00122">122</a> of file <a class="el" href="conf_8hpp_source.xhtml">conf.hpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  122</span>{30s};</div>
+<p class="definition">Definition at line <a class="el" href="conf_8hpp_source.xhtml#l00137">137</a> of file <a class="el" href="conf_8hpp_source.xhtml">conf.hpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  137</span>{30s};</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -187,8 +187,8 @@ Variables</h2></td></tr>
 
 <p>Timeout for portal configuration (default: 5min) </p>
 
-<p class="definition">Definition at line <a class="el" href="conf_8hpp_source.xhtml#l00131">131</a> of file <a class="el" href="conf_8hpp_source.xhtml">conf.hpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  131</span>{5min};</div>
+<p class="definition">Definition at line <a class="el" href="conf_8hpp_source.xhtml#l00146">146</a> of file <a class="el" href="conf_8hpp_source.xhtml">conf.hpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  146</span>{5min};</div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="_o_t_a_8cpp_source.xhtml#l00047">fabomatic::openConfigPortal()</a>.</p>
 
@@ -216,10 +216,10 @@ Variables</h2></td></tr>
 
 <p>Task period to check for RFID badge (should be fast: 150ms) </p>
 
-<p class="definition">Definition at line <a class="el" href="conf_8hpp_source.xhtml#l00116">116</a> of file <a class="el" href="conf_8hpp_source.xhtml">conf.hpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  116</span>{150ms};</div>
+<p class="definition">Definition at line <a class="el" href="conf_8hpp_source.xhtml#l00131">131</a> of file <a class="el" href="conf_8hpp_source.xhtml">conf.hpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  131</span>{150ms};</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="main_8cpp_source.xhtml#l00165">fabomatic::taskRfidWatchdog()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="main_8cpp_source.xhtml#l00166">fabomatic::taskRfidWatchdog()</a>.</p>
 
 </div>
 </div>
@@ -245,8 +245,8 @@ Variables</h2></td></tr>
 
 <p>Performs RFID self check and reset chip if necessary (default: 60s) </p>
 
-<p class="definition">Definition at line <a class="el" href="conf_8hpp_source.xhtml#l00119">119</a> of file <a class="el" href="conf_8hpp_source.xhtml">conf.hpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  119</span>{60s};</div>
+<p class="definition">Definition at line <a class="el" href="conf_8hpp_source.xhtml#l00134">134</a> of file <a class="el" href="conf_8hpp_source.xhtml">conf.hpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  134</span>{60s};</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -272,8 +272,8 @@ Variables</h2></td></tr>
 
 <p>Period of the watchdog signaling task (default 1s) </p>
 
-<p class="definition">Definition at line <a class="el" href="conf_8hpp_source.xhtml#l00128">128</a> of file <a class="el" href="conf_8hpp_source.xhtml">conf.hpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  128</span>{1s};</div>
+<p class="definition">Definition at line <a class="el" href="conf_8hpp_source.xhtml#l00143">143</a> of file <a class="el" href="conf_8hpp_source.xhtml">conf.hpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  143</span>{1s};</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -299,17 +299,17 @@ Variables</h2></td></tr>
 
 <p>Timeout for hardware watchdog, set to 0s to disable (default: 60s) </p>
 
-<p class="definition">Definition at line <a class="el" href="conf_8hpp_source.xhtml#l00125">125</a> of file <a class="el" href="conf_8hpp_source.xhtml">conf.hpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  125</span>{60s};</div>
+<p class="definition">Definition at line <a class="el" href="conf_8hpp_source.xhtml#l00140">140</a> of file <a class="el" href="conf_8hpp_source.xhtml">conf.hpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  140</span>{60s};</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="main_8cpp_source.xhtml#l00144">fabomatic::taskEspWatchdog()</a>, and <a class="el" href="test__mqtt_8cpp_source.xhtml#l00434">fabomatic::tests::test_taskEspWatchdog()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="main_8cpp_source.xhtml#l00145">fabomatic::taskEspWatchdog()</a>, and <a class="el" href="test__mqtt_8cpp_source.xhtml#l00439">fabomatic::tests::test_taskEspWatchdog()</a>.</p>
 
 </div>
 </div>
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Thu Feb 27 2025 22:22:29 for Fab-O-Matic by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
+Generated on Sun Dec 6 2026 14:24:44 for Fab-O-Matic by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
 </small></address>
 </body>
 </html>

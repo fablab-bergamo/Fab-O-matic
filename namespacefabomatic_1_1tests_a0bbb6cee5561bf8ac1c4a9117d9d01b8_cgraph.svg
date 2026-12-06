@@ -48,7 +48,7 @@
 <script type="application/ecmascript">
 var viewWidth = 580;
 var viewHeight = 112;
-var sectionId = 'dynsection-19';
+var sectionId = 'dynsection-25';
 </script>
 <script type="application/ecmascript" xlink:href="svg.min.js"/>
 <svg id="graph" class="graph">
@@ -67,7 +67,7 @@ var sectionId = 'dynsection-19';
 <!-- Node2 -->
 <g id="Node000002" class="node">
 <title>Node2</title>
-<g id="a_Node000002"><a xlink:href="classfabomatic_1_1_saved_config.xhtml#aca3fe97dfa74c005d47ffef700392d99" target="_top" xlink:title="Loads the configuration from EEPROM if available and matching revision number.">
+<g id="a_Node000002"><a xlink:href="classfabomatic_1_1_saved_config.xhtml#aca3fe97dfa74c005d47ffef700392d99" target="_top" xlink:title="Loads the configuration from EEPROM.">
 <polygon fill="white" stroke="#666666" points="260,-103.5 142,-103.5 142,-73 260,-73 260,-103.5"/>
 <text text-anchor="start" x="150" y="-90" font-family="Helvetica,sans-Serif" font-size="10.00">fabomatic::SavedConfig</text>
 <text text-anchor="middle" x="201" y="-78.75" font-family="Helvetica,sans-Serif" font-size="10.00">::LoadFromEEPROM</text>

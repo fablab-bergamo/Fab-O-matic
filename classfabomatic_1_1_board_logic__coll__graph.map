@@ -1,7 +1,7 @@
 <map id="fabomatic::BoardLogic" name="fabomatic::BoardLogic">
-<area shape="rect" id="Node000001" title="Main class implementing the state changes." alt="" coords="665,1573,806,1978"/>
+<area shape="rect" id="Node000001" title="Main class implementing the state changes." alt="" coords="665,1593,806,1998"/>
 <area shape="rect" id="Node000002" href="$classfabomatic_1_1_led.xhtml" title="RGB/LED/NeoPixel class." alt="" coords="528,655,625,881"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="574,880,572,1010,576,1168,592,1340,605,1426,622,1509,639,1566,660,1622,655,1624,634,1568,617,1511,599,1427,586,1340,571,1168,566,1010,568,880"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="573,880,571,1013,575,1176,591,1354,604,1443,622,1529,639,1586,660,1642,655,1644,634,1588,617,1531,599,1444,586,1354,570,1177,566,1013,568,880"/>
 <area shape="rect" id="Node000003" title=" " alt="" coords="512,178,652,243"/>
 <area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="584,243,581,638,575,638,579,243"/>
 <area shape="rect" id="Node000004" title=" " alt="" coords="293,13,388,78"/>
@@ -12,31 +12,31 @@
 <area shape="poly" id="edge19_Node000016_Node000004" title=" " alt="" coords="279,55,221,63,160,75,107,91,88,101,75,111,64,136,62,164,56,163,59,134,71,108,85,96,106,86,159,70,220,58,278,50"/>
 <area shape="rect" id="Node000017" title=" " alt="" coords="165,163,305,258"/>
 <area shape="poly" id="edge21_Node000017_Node000004" title=" " alt="" coords="282,72,258,89,240,111,231,136,230,164,224,163,226,135,235,108,254,85,279,68"/>
-<area shape="rect" id="Node000005" href="$classfabomatic_1_1_fab_backend.xhtml" title="This class is used to exchange messages with the MQTT broker and the backend." alt="" coords="853,905,1002,1510"/>
-<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="855,1435,830,1511,814,1558,809,1556,825,1509,850,1434"/>
+<area shape="rect" id="Node000005" href="$classfabomatic_1_1_fab_backend.xhtml" title="This class is used to exchange messages with the MQTT broker and the backend." alt="" coords="853,905,1002,1530"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="855,1454,830,1531,814,1578,809,1576,825,1529,850,1452"/>
 <area shape="rect" id="Node000006" title=" " alt="" coords="746,178,815,243"/>
-<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="809,241,852,305,874,344,890,385,921,510,939,639,949,766,951,887,946,888,943,767,934,639,915,511,885,387,869,346,848,308,804,244"/>
-<area shape="rect" id="Node000011" href="$classfabomatic_1_1_machine.xhtml" title="Represents the FabLab machine connected to the board." alt="" coords="655,985,815,1430"/>
-<area shape="poly" id="edge13_Node000011_Node000006" title=" " alt="" coords="783,243,779,506,765,881,759,968,754,967,759,881,773,505,778,243"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="809,241,852,305,874,344,890,385,921,510,940,638,949,766,951,887,946,887,944,766,934,639,915,511,885,387,869,346,848,308,804,244"/>
+<area shape="rect" id="Node000011" href="$classfabomatic_1_1_machine.xhtml" title="Represents the FabLab machine connected to the board." alt="" coords="655,995,815,1440"/>
+<area shape="poly" id="edge13_Node000011_Node000006" title=" " alt="" coords="783,243,778,506,765,881,758,978,753,978,759,881,773,505,778,243"/>
 <area shape="rect" id="Node000012" href="$structfabomatic_1_1_fab_user.xhtml" title="Represents a user with access level, name, RFID tag, and auth result." alt="" coords="607,406,733,611"/>
 <area shape="poly" id="edge12_Node000012_Node000006" title=" " alt="" coords="748,228,710,250,693,265,679,283,668,308,661,334,656,389,651,389,656,334,663,306,675,281,689,262,707,246,745,223"/>
 <area shape="rect" id="Node000007" title=" " alt="" coords="723,5,838,85"/>
 <area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="783,100,783,178,778,178,778,100"/>
 <area shape="rect" id="Node000008" href="$classfabomatic_1_1_buffer.xhtml" title="Class containing the buffered messages for future replay." alt="" coords="1063,386,1195,631"/>
-<area shape="poly" id="edge7_Node000005_Node000008" title=" " alt="" coords="1096,632,1017,905,1009,931,1004,929,1011,904,1091,631"/>
+<area shape="poly" id="edge7_Node000005_Node000008" title=" " alt="" coords="1096,632,1017,905,1009,931,1004,930,1011,904,1090,631"/>
 <area shape="rect" id="Node000009" title=" " alt="" coords="1059,171,1199,251"/>
 <area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="1131,251,1131,369,1126,369,1126,251"/>
 <area shape="rect" id="Node000010" title=" " alt="" coords="1078,13,1179,78"/>
 <area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="1131,93,1131,171,1126,171,1126,93"/>
-<area shape="poly" id="edge10_Node000001_Node000011" title=" " alt="" coords="738,1430,738,1556,733,1556,733,1430"/>
-<area shape="poly" id="edge11_Node000011_Node000012" title=" " alt="" coords="673,611,676,740,686,880,696,968,691,968,680,881,671,740,667,611"/>
-<area shape="rect" id="Node000013" href="$classfabomatic_1_1_auth_provider.xhtml" title="This class manages authentication of a RFID tag through cache, whitelist or network request." alt="" coords="369,1085,520,1330"/>
-<area shape="poly" id="edge14_Node000001_Node000013" title=" " alt="" coords="463,1329,489,1438,508,1495,532,1548,558,1590,589,1630,654,1700,650,1704,585,1634,554,1593,528,1550,503,1497,483,1440,458,1330"/>
-<area shape="poly" id="edge15_Node000013_Node000014" title=" " alt="" coords="447,362,447,1068,442,1068,442,362"/>
+<area shape="poly" id="edge10_Node000001_Node000011" title=" " alt="" coords="738,1440,738,1576,733,1576,733,1440"/>
+<area shape="poly" id="edge11_Node000011_Node000012" title=" " alt="" coords="673,611,676,740,686,880,697,978,692,978,680,881,671,740,668,611"/>
+<area shape="rect" id="Node000013" href="$classfabomatic_1_1_auth_provider.xhtml" title="This class manages authentication of a RFID tag through cache, whitelist or network request." alt="" coords="369,1095,520,1340"/>
+<area shape="poly" id="edge14_Node000001_Node000013" title=" " alt="" coords="462,1339,487,1453,507,1512,532,1568,558,1610,589,1651,655,1721,651,1725,585,1654,554,1613,528,1570,502,1514,482,1455,456,1341"/>
+<area shape="poly" id="edge15_Node000013_Node000014" title=" " alt="" coords="447,362,447,1078,442,1078,442,362"/>
 <area shape="rect" id="Node000015" href="$structfabomatic_1_1_cached_cards.xhtml" title="This struct contains CACHE_LEN RFID tags with their authentication by the backend." alt="" coords="159,436,312,581"/>
-<area shape="poly" id="edge17_Node000013_Node000015" title=" " alt="" coords="259,580,406,1068,401,1069,254,582"/>
+<area shape="poly" id="edge17_Node000013_Node000015" title=" " alt="" coords="259,580,407,1078,401,1080,254,582"/>
 <area shape="poly" id="edge18_Node000015_Node000016" title=" " alt="" coords="96,256,189,420,184,423,91,259"/>
 <area shape="poly" id="edge20_Node000015_Node000017" title=" " alt="" coords="238,257,238,419,233,419,233,257"/>
-<area shape="rect" id="Node000018" href="$classfabomatic_1_1_buzzer.xhtml" title="Represents the buzzer for BoardLogic." alt="" coords="1026,1145,1141,1270"/>
-<area shape="poly" id="edge22_Node000001_Node000018" title=" " alt="" coords="1082,1270,1076,1324,1063,1386,1044,1450,1016,1511,974,1573,924,1629,871,1678,821,1719,817,1714,868,1674,920,1625,970,1569,1012,1509,1039,1448,1058,1385,1070,1323,1077,1269"/>
+<area shape="rect" id="Node000018" href="$classfabomatic_1_1_buzzer.xhtml" title="Represents the buzzer for BoardLogic." alt="" coords="1026,1155,1141,1280"/>
+<area shape="poly" id="edge22_Node000001_Node000018" title=" " alt="" coords="1083,1280,1076,1336,1064,1400,1045,1468,1016,1531,974,1593,924,1649,871,1698,821,1739,817,1735,868,1694,920,1645,970,1590,1012,1529,1040,1466,1059,1399,1071,1335,1078,1279"/>
 </map>

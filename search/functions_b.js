@@ -1,5 +1,14 @@
 var searchData=
 [
-  ['needsupdate_0',['needsUpdate',['../classfabomatic_1_1_l_c_d_wrapper.xhtml#ab3133e603ed7b0d69c52486ff8ed97fa',1,'fabomatic::LCDWrapper']]],
-  ['no_5fduplicates_1',['no_duplicates',['../namespacefabomatic.xhtml#a68e38df690986ec6eff2bea6054fc8cb',1,'fabomatic']]]
+  ['machine_0',['machine',['../classfabomatic_1_1_machine.xhtml#acf645abc09745c39b353285321b60a5f',1,'fabomatic::Machine::Machine(const Machine &amp;)=delete'],['../classfabomatic_1_1_machine.xhtml#a1dfd04e485e29f2a5bb88c4afccd7d04',1,'fabomatic::Machine::Machine(Machine &amp;&amp;)=delete'],['../classfabomatic_1_1_machine.xhtml#a29fe7e05be59e3554e3fef2e907aa520',1,'fabomatic::Machine::Machine()=default']]],
+  ['machine_5finit_1',['machine_init',['../namespacefabomatic_1_1tests.xhtml#a6a7645a865dc822746f972ea6f43224d',1,'fabomatic::tests']]],
+  ['machineconfig_2',['machineconfig',['../structfabomatic_1_1_machine_config.xhtml#ac4a0884daacebc4835d319881672c2d7',1,'fabomatic::MachineConfig::MachineConfig()=delete'],['../structfabomatic_1_1_machine_config.xhtml#a51cc47b7431ec6d38c0945ce0f60065d',1,'fabomatic::MachineConfig::MachineConfig(const MachineConfig &amp;)=default'],['../structfabomatic_1_1_machine_config.xhtml#ac5375bf34636e7bb4a9739b5de8cac68',1,'fabomatic::MachineConfig::MachineConfig(MachineConfig &amp;&amp;)=delete'],['../structfabomatic_1_1_machine_config.xhtml#a857d60d5f1ae2f00f2c92fa8d3c0d44c',1,'fabomatic::MachineConfig::MachineConfig(MachineID id, MachineType type, const std::string &amp;name, const pins_config::relay_config &amp;relay, const std::string &amp;topic, std::chrono::seconds autologoff, std::chrono::seconds grace_period)']]],
+  ['machineid_3',['machineid',['../struct_machine_i_d.xhtml#adc28ce9a208a2838826ab01a5f6e14af',1,'MachineID::MachineID()'],['../struct_machine_i_d.xhtml#a87d28c9bb359f74bb14d33848fb7ee35',1,'MachineID::MachineID(uint16_t id)']]],
+  ['machinequery_4',['MachineQuery',['../classfabomatic_1_1_m_q_t_t_interface_1_1_machine_query.xhtml#ae05a4eeae5cfa33ecd2c7a9d8a9abb33',1,'fabomatic::MQTTInterface::MachineQuery']]],
+  ['machineresponse_5',['machineresponse',['../classfabomatic_1_1_m_q_t_t_interface_1_1_machine_response.xhtml#ad5cf8bdd9d8e8629d4ec999d44378730',1,'fabomatic::MQTTInterface::MachineResponse::MachineResponse()=delete'],['../classfabomatic_1_1_m_q_t_t_interface_1_1_machine_response.xhtml#abb872a3ccae259b1d88744388b915420',1,'fabomatic::MQTTInterface::MachineResponse::MachineResponse(bool rok)']]],
+  ['mainloop_6',['mainLoop',['../classfabomatic_1_1_mock_m_q_t_t_broker.xhtml#a1f95b4450ad044afe005accb69ab3ac9',1,'fabomatic::MockMQTTBroker']]],
+  ['messagereceived_7',['messageReceived',['../classfabomatic_1_1_fab_backend.xhtml#a3ab102598ee93269de90a0170e024619',1,'fabomatic::FabBackend']]],
+  ['mockmqttbroker_8',['MockMQTTBroker',['../classfabomatic_1_1_mock_m_q_t_t_broker.xhtml#a925db02025c2d657eebd415af3def156',1,'fabomatic::MockMQTTBroker']]],
+  ['mockmrfc522_9',['MockMrfc522',['../classfabomatic_1_1_mock_mrfc522.xhtml#a18613a2d39ea0cc9fc3b9ce74b24cb5a',1,'fabomatic::MockMrfc522']]],
+  ['mrfc522driver_10',['Mrfc522Driver',['../classfabomatic_1_1_mrfc522_driver.xhtml#a6db15f226a2ed6594891193f52a8c789',1,'fabomatic::Mrfc522Driver']]]
 ];

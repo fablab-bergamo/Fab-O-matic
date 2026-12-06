@@ -22,7 +22,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="fablab.jpg"/></td>
   <td id="projectalign">
-   <div id="projectname">Fab-O-Matic<span id="projectnumber">&#160;0.9</span>
+   <div id="projectname">Fab-O-Matic<span id="projectnumber">&#160;1.0</span>
    </div>
    <div id="projectbrief">RFID-based ESP32 project to control equipment in a FabLab environment</div>
   </td>
@@ -104,10 +104,42 @@ Variables</h2></td></tr>
 <tr class="memitem:a5facfa139bf1642294264da0584f4691" id="r_a5facfa139bf1642294264da0584f4691"><td class="memItemLeft" align="right" valign="top">constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacefabomatic_1_1conf_1_1debug.xhtml#a5facfa139bf1642294264da0584f4691">ENABLE_BUFFERING</a> {true}</td></tr>
 <tr class="memdesc:a5facfa139bf1642294264da0584f4691"><td class="mdescLeft">&#160;</td><td class="mdescRight">True if important MQTT messages should be saved when network is down and replayed.  <br /></td></tr>
 <tr class="separator:a5facfa139bf1642294264da0584f4691"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2e623a6c879e5eaceb0a417ba11c7d3d" id="r_a2e623a6c879e5eaceb0a417ba11c7d3d"><td class="memItemLeft" align="right" valign="top">constexpr uint16_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacefabomatic_1_1conf_1_1debug.xhtml#a2e623a6c879e5eaceb0a417ba11c7d3d">DIAG_PORT</a> {23}</td></tr>
+<tr class="memdesc:a2e623a6c879e5eaceb0a417ba11c7d3d"><td class="mdescLeft">&#160;</td><td class="mdescRight">TCP port where the board sends its status as text to whoever connects (see <a class="el" href="_diag_8hpp.xhtml">Diag.hpp</a>). Read-only and without authentication, like the rest of the local network. Set to 0 to disable.  <br /></td></tr>
+<tr class="separator:a2e623a6c879e5eaceb0a417ba11c7d3d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Debug settings. </p>
 </div><h2 class="groupheader">Variable Documentation</h2>
+<a id="a2e623a6c879e5eaceb0a417ba11c7d3d" name="a2e623a6c879e5eaceb0a417ba11c7d3d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2e623a6c879e5eaceb0a417ba11c7d3d">&#9670;&#160;</a></span>DIAG_PORT</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">constexpr uint16_t fabomatic::conf::debug::DIAG_PORT {23}</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>TCP port where the board sends its status as text to whoever connects (see <a class="el" href="_diag_8hpp.xhtml">Diag.hpp</a>). Read-only and without authentication, like the rest of the local network. Set to 0 to disable. </p>
+
+<p class="definition">Definition at line <a class="el" href="conf_8hpp_source.xhtml#l00112">112</a> of file <a class="el" href="conf_8hpp_source.xhtml">conf.hpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  112</span>{23};</div>
+</div><!-- fragment -->
+<p class="reference">Referenced by <a class="el" href="_diag_8cpp_source.xhtml#l00110">fabomatic::Diag::begin()</a>.</p>
+
+</div>
+</div>
 <a id="a5facfa139bf1642294264da0584f4691" name="a5facfa139bf1642294264da0584f4691"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a5facfa139bf1642294264da0584f4691">&#9670;&#160;</a></span>ENABLE_BUFFERING</h2>
 
@@ -130,10 +162,10 @@ Variables</h2></td></tr>
 
 <p>True if important MQTT messages should be saved when network is down and replayed. </p>
 
-<p class="definition">Definition at line <a class="el" href="conf_8hpp_source.xhtml#l00097">97</a> of file <a class="el" href="conf_8hpp_source.xhtml">conf.hpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   97</span>{<span class="keyword">true</span>};</div>
+<p class="definition">Definition at line <a class="el" href="conf_8hpp_source.xhtml#l00108">108</a> of file <a class="el" href="conf_8hpp_source.xhtml">conf.hpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  108</span>{<span class="keyword">true</span>};</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="_buffered_msg_8cpp_source.xhtml#l00010">fabomatic::Buffer::push_back()</a>, <a class="el" href="_buffered_msg_8cpp_source.xhtml#l00029">fabomatic::Buffer::push_front()</a>, and <a class="el" href="test__savedconfig_8cpp_source.xhtml#l00201">fabomatic::tests::test_buffered_msg()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_buffered_msg_8cpp_source.xhtml#l00010">fabomatic::Buffer::push_back()</a>, <a class="el" href="_buffered_msg_8cpp_source.xhtml#l00029">fabomatic::Buffer::push_front()</a>, <a class="el" href="test__savedconfig_8cpp_source.xhtml#l00458">fabomatic::tests::test_buffer_trimmed_on_save()</a>, <a class="el" href="test__savedconfig_8cpp_source.xhtml#l00322">fabomatic::tests::test_buffered_msg()</a>, and <a class="el" href="test__savedconfig_8cpp_source.xhtml#l00429">fabomatic::tests::test_oversized_config()</a>.</p>
 
 </div>
 </div>
@@ -159,10 +191,10 @@ Variables</h2></td></tr>
 
 <p>True to add logs to serial output. </p>
 
-<p class="definition">Definition at line <a class="el" href="conf_8hpp_source.xhtml#l00082">82</a> of file <a class="el" href="conf_8hpp_source.xhtml">conf.hpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   82</span>{<span class="keyword">true</span>};</div>
+<p class="definition">Definition at line <a class="el" href="conf_8hpp_source.xhtml#l00093">93</a> of file <a class="el" href="conf_8hpp_source.xhtml">conf.hpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   93</span>{<span class="keyword">true</span>};</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="main_8cpp_source.xhtml#l00433">setup()</a>, <a class="el" href="main_8cpp_source.xhtml#l00193">fabomatic::taskIsAlive()</a>, and <a class="el" href="main_8cpp_source.xhtml#l00109">fabomatic::taskPoweroffWarning()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="main_8cpp_source.xhtml#l00434">setup()</a>, <a class="el" href="main_8cpp_source.xhtml#l00194">fabomatic::taskIsAlive()</a>, and <a class="el" href="main_8cpp_source.xhtml#l00110">fabomatic::taskPoweroffWarning()</a>.</p>
 
 </div>
 </div>
@@ -188,10 +220,10 @@ Variables</h2></td></tr>
 
 <p>True to add many logs regarding tasks scheduling and statistics. </p>
 
-<p class="definition">Definition at line <a class="el" href="conf_8hpp_source.xhtml#l00085">85</a> of file <a class="el" href="conf_8hpp_source.xhtml">conf.hpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   85</span>{<span class="keyword">false</span>};</div>
+<p class="definition">Definition at line <a class="el" href="conf_8hpp_source.xhtml#l00096">96</a> of file <a class="el" href="conf_8hpp_source.xhtml">conf.hpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   96</span>{<span class="keyword">false</span>};</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="_tasks_8cpp_source.xhtml#l00084">fabomatic::Tasks::Scheduler::execute()</a>, <a class="el" href="_tasks_8cpp_source.xhtml#l00152">fabomatic::Tasks::Task::run()</a>, and <a class="el" href="_tasks_8cpp_source.xhtml#l00123">fabomatic::Tasks::Task::Task()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_tasks_8cpp_source.xhtml#l00085">fabomatic::Tasks::Scheduler::execute()</a>, <a class="el" href="_tasks_8cpp_source.xhtml#l00153">fabomatic::Tasks::Task::run()</a>, and <a class="el" href="_tasks_8cpp_source.xhtml#l00124">fabomatic::Tasks::Task::Task()</a>.</p>
 
 </div>
 </div>
@@ -217,10 +249,10 @@ Variables</h2></td></tr>
 
 <p>True to force portal startup. May be useful to override saved configuration. </p>
 
-<p class="definition">Definition at line <a class="el" href="conf_8hpp_source.xhtml#l00091">91</a> of file <a class="el" href="conf_8hpp_source.xhtml">conf.hpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   91</span>{<span class="keyword">false</span>};</div>
+<p class="definition">Definition at line <a class="el" href="conf_8hpp_source.xhtml#l00102">102</a> of file <a class="el" href="conf_8hpp_source.xhtml">conf.hpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  102</span>{<span class="keyword">false</span>};</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="main_8cpp_source.xhtml#l00433">setup()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="main_8cpp_source.xhtml#l00434">setup()</a>.</p>
 
 </div>
 </div>
@@ -246,10 +278,10 @@ Variables</h2></td></tr>
 
 <p>True to force EEPROM settings to defaults, regardless of actual values. </p>
 
-<p class="definition">Definition at line <a class="el" href="conf_8hpp_source.xhtml#l00094">94</a> of file <a class="el" href="conf_8hpp_source.xhtml">conf.hpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   94</span>{<span class="keyword">false</span>};</div>
+<p class="definition">Definition at line <a class="el" href="conf_8hpp_source.xhtml#l00105">105</a> of file <a class="el" href="conf_8hpp_source.xhtml">conf.hpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  105</span>{<span class="keyword">false</span>};</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="main_8cpp_source.xhtml#l00433">setup()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="main_8cpp_source.xhtml#l00434">setup()</a>.</p>
 
 </div>
 </div>
@@ -275,17 +307,17 @@ Variables</h2></td></tr>
 
 <p>Serial speed in bauds. </p>
 
-<p class="definition">Definition at line <a class="el" href="conf_8hpp_source.xhtml#l00088">88</a> of file <a class="el" href="conf_8hpp_source.xhtml">conf.hpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   88</span>{115200};</div>
+<p class="definition">Definition at line <a class="el" href="conf_8hpp_source.xhtml#l00099">99</a> of file <a class="el" href="conf_8hpp_source.xhtml">conf.hpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   99</span>{115200};</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="main_8cpp_source.xhtml#l00433">setup()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="main_8cpp_source.xhtml#l00434">setup()</a>.</p>
 
 </div>
 </div>
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Thu Feb 27 2025 22:22:29 for Fab-O-Matic by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
+Generated on Sun Dec 6 2026 14:24:44 for Fab-O-Matic by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
 </small></address>
 </body>
 </html>

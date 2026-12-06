@@ -22,7 +22,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="fablab.jpg"/></td>
   <td id="projectalign">
-   <div id="projectname">Fab-O-Matic<span id="projectnumber">&#160;0.9</span>
+   <div id="projectname">Fab-O-Matic<span id="projectnumber">&#160;1.0</span>
    </div>
    <div id="projectbrief">RFID-based ESP32 project to control equipment in a FabLab environment</div>
   </td>
@@ -104,8 +104,8 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:ab79dc2dc1491da2424cae1d226cfc084"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:af4e294d6bc262774de9310379b88c475" id="r_af4e294d6bc262774de9310379b88c475"><td class="memItemLeft" align="right" valign="top">constexpr&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classfabomatic_1_1_buffered_query.xhtml#af4e294d6bc262774de9310379b88c475">BufferedQuery</a> (const std::string_view &amp;value, const std::string_view &amp;<a class="el" href="classfabomatic_1_1_buffered_query.xhtml#a85f1a2490c3e92ff70deb6226634d6c5">topic</a>, bool wait)</td></tr>
 <tr class="separator:af4e294d6bc262774de9310379b88c475"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a8c0d8f34db11c0bd16d3fcb2433b47e2" id="r_a8c0d8f34db11c0bd16d3fcb2433b47e2"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classfabomatic_1_1_buffered_query.xhtml#a8c0d8f34db11c0bd16d3fcb2433b47e2">payload</a> () const -&gt; const std::string override</td></tr>
-<tr class="separator:a8c0d8f34db11c0bd16d3fcb2433b47e2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3cf0c212f2c0658c346ee15a5bf144f0" id="r_a3cf0c212f2c0658c346ee15a5bf144f0"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classfabomatic_1_1_buffered_query.xhtml#a3cf0c212f2c0658c346ee15a5bf144f0">payload</a> () const -&gt; std::string override</td></tr>
+<tr class="separator:a3cf0c212f2c0658c346ee15a5bf144f0"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a1bafc8debf65717dcf377491b2f5cb04" id="r_a1bafc8debf65717dcf377491b2f5cb04"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classfabomatic_1_1_buffered_query.xhtml#a1bafc8debf65717dcf377491b2f5cb04">waitForReply</a> () const -&gt; bool override</td></tr>
 <tr class="separator:a1bafc8debf65717dcf377491b2f5cb04"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a59b82415355badf80a7044773139ebe5" id="r_a59b82415355badf80a7044773139ebe5"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classfabomatic_1_1_buffered_query.xhtml#a59b82415355badf80a7044773139ebe5">buffered</a> () const -&gt; bool override</td></tr>
@@ -236,8 +236,8 @@ Private Attributes</h2></td></tr>
 </div><!-- fragment -->
 </div>
 </div>
-<a id="a8c0d8f34db11c0bd16d3fcb2433b47e2" name="a8c0d8f34db11c0bd16d3fcb2433b47e2"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a8c0d8f34db11c0bd16d3fcb2433b47e2">&#9670;&#160;</a></span>payload()</h2>
+<a id="a3cf0c212f2c0658c346ee15a5bf144f0" name="a3cf0c212f2c0658c346ee15a5bf144f0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3cf0c212f2c0658c346ee15a5bf144f0">&#9670;&#160;</a></span>payload()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -249,7 +249,7 @@ Private Attributes</h2></td></tr>
           <td class="memname">auto fabomatic::BufferedQuery::payload </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
-          <td> const -&gt; const std::string</td>
+          <td> const -&gt; std::string</td>
         </tr>
       </table>
   </td>
@@ -259,7 +259,7 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Implements <a class="el" href="classfabomatic_1_1_m_q_t_t_interface_1_1_query.xhtml#aac990a882596738260f866d996c7b002">fabomatic::MQTTInterface::Query</a>.</p>
+<p>Implements <a class="el" href="classfabomatic_1_1_m_q_t_t_interface_1_1_query.xhtml#a84734f5ac398e42ec570571b7c548c93">fabomatic::MQTTInterface::Query</a>.</p>
 
 <p class="definition">Definition at line <a class="el" href="_buffered_msg_8hpp_source.xhtml#l00064">64</a> of file <a class="el" href="_buffered_msg_8hpp_source.xhtml">BufferedMsg.hpp</a>.</p>
 <div class="fragment"><div class="line"><span class="lineno">   65</span>    {</div>
@@ -367,7 +367,7 @@ Private Attributes</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="_buffered_msg_8hpp_source.xhtml#l00053">53</a> of file <a class="el" href="_buffered_msg_8hpp_source.xhtml">BufferedMsg.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="_buffered_msg_8hpp_source.xhtml#l00086">topic()</a>, and <a class="el" href="_fab_backend_8cpp_source.xhtml#l00650">fabomatic::FabBackend::transmitBuffer()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_buffered_msg_8hpp_source.xhtml#l00086">topic()</a>, and <a class="el" href="_fab_backend_8cpp_source.xhtml#l00693">fabomatic::FabBackend::transmitBuffer()</a>.</p>
 
 </div>
 </div>
@@ -429,7 +429,7 @@ Private Attributes</h2></td></tr>
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Thu Feb 27 2025 22:22:29 for Fab-O-Matic by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
+Generated on Sun Dec 6 2026 14:24:44 for Fab-O-Matic by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
 </small></address>
 </body>
 </html>

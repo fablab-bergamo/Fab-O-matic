@@ -1,4 +1,5 @@
 var searchData=
 [
-  ['rfidwrapper_2ehpp_0',['RFIDWrapper.hpp',['../_r_f_i_d_wrapper_8hpp.xhtml',1,'']]]
+  ['pins_2ehpp_0',['pins.hpp',['../pins_8hpp.xhtml',1,'']]],
+  ['pinsconfig_2ehpp_1',['PinsConfig.hpp',['../_pins_config_8hpp.xhtml',1,'']]]
 ];

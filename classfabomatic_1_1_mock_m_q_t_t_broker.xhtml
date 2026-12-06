@@ -22,7 +22,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="fablab.jpg"/></td>
   <td id="projectalign">
-   <div id="projectname">Fab-O-Matic<span id="projectnumber">&#160;0.9</span>
+   <div id="projectname">Fab-O-Matic<span id="projectnumber">&#160;1.0</span>
    </div>
    <div id="projectbrief">RFID-based ESP32 project to control equipment in a FabLab environment</div>
   </td>
@@ -78,6 +78,7 @@ $(function() {
   <div class="summary">
 <a href="#nested-classes">Classes</a> &#124;
 <a href="#pub-methods">Public Member Functions</a> &#124;
+<a href="#pub-static-attribs">Static Public Attributes</a> &#124;
 <a href="#pri-attribs">Private Attributes</a> &#124;
 <a href="classfabomatic_1_1_mock_m_q_t_t_broker-members.xhtml">List of all members</a>  </div>
   <div class="headertitle"><div class="title">fabomatic::MockMQTTBroker Class Reference<span class="mlabels"><span class="mlabel">final</span></span></div></div>
@@ -91,12 +92,12 @@ $(function() {
 <div class="dynheader">
 Inheritance diagram for fabomatic::MockMQTTBroker:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classfabomatic_1_1_mock_m_q_t_t_broker__inherit__graph.svg" width="194" height="470"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classfabomatic_1_1_mock_m_q_t_t_broker__inherit__graph.svg" width="194" height="510"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 <div class="dynheader">
 Collaboration diagram for fabomatic::MockMQTTBroker:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classfabomatic_1_1_mock_m_q_t_t_broker__coll__graph.svg" width="591" height="592"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" frameborder="0" src="classfabomatic_1_1_mock_m_q_t_t_broker__coll__graph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
@@ -114,8 +115,11 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:ac6c05df03ca2f41d6a9b48d17ce84ab1"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a1bdfd3cf53bce5d2923f4efeff0621a7" id="r_a1bdfd3cf53bce5d2923f4efeff0621a7"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classfabomatic_1_1_mock_m_q_t_t_broker.xhtml#a1bdfd3cf53bce5d2923f4efeff0621a7">onEvent</a> (sMQTTEvent *event) -&gt; bool override</td></tr>
 <tr class="separator:a1bdfd3cf53bce5d2923f4efeff0621a7"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aeb5eadd85f359d48e3871bfede5ee19d" id="r_aeb5eadd85f359d48e3871bfede5ee19d"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classfabomatic_1_1_mock_m_q_t_t_broker.xhtml#aeb5eadd85f359d48e3871bfede5ee19d">defaultReplies</a> (const std::string &amp;<a class="el" href="structfabomatic_1_1_mock_m_q_t_t_broker_1_1query.xhtml">query</a>) const -&gt; const std::string</td></tr>
-<tr class="separator:aeb5eadd85f359d48e3871bfede5ee19d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2a93577be044ddd9479068db97c15122" id="r_a2a93577be044ddd9479068db97c15122"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classfabomatic_1_1_mock_m_q_t_t_broker.xhtml#a2a93577be044ddd9479068db97c15122">defaultReplies</a> (const std::string &amp;<a class="el" href="structfabomatic_1_1_mock_m_q_t_t_broker_1_1query.xhtml">query</a>) const -&gt; std::string</td></tr>
+<tr class="separator:a2a93577be044ddd9479068db97c15122"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a19dbeba48da200e7fc4fd26e9f012435" id="r_a19dbeba48da200e7fc4fd26e9f012435"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classfabomatic_1_1_mock_m_q_t_t_broker.xhtml#a19dbeba48da200e7fc4fd26e9f012435">assignRequest</a> (const std::string &amp;<a class="el" href="classfabomatic_1_1_mock_m_q_t_t_broker.xhtml#acd83148966b7a81bf0961c0e61bfb504">topic</a>, const std::string &amp;<a class="el" href="structfabomatic_1_1_mock_m_q_t_t_broker_1_1query.xhtml">query</a>) const -&gt; std::string</td></tr>
+<tr class="memdesc:a19dbeba48da200e7fc4fd26e9f012435"><td class="mdescLeft">&#160;</td><td class="mdescRight">Plays the backend for a board without a machine: builds the request giving it a machine.  <br /></td></tr>
+<tr class="separator:a19dbeba48da200e7fc4fd26e9f012435"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a6ca30ff9daccacbdecdc598f1749951e" id="r_a6ca30ff9daccacbdecdc598f1749951e"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classfabomatic_1_1_mock_m_q_t_t_broker.xhtml#a6ca30ff9daccacbdecdc598f1749951e">configureReplies</a> (std::function&lt; const std::string(const std::string &amp;, const std::string &amp;)&gt; <a class="el" href="classfabomatic_1_1_mock_m_q_t_t_broker.xhtml#af85cd98d1c8f18ab1b74be039a9e03d2">callback</a>) -&gt; void</td></tr>
 <tr class="memdesc:a6ca30ff9daccacbdecdc598f1749951e"><td class="mdescLeft">&#160;</td><td class="mdescRight">set the reply generation function. May be called from a different thread  <br /></td></tr>
 <tr class="separator:a6ca30ff9daccacbdecdc598f1749951e"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -125,6 +129,12 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:a1f95b4450ad044afe005accb69ab3ac9"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ab7ca6a3d8b5de0f04e0085a287127a31" id="r_ab7ca6a3d8b5de0f04e0085a287127a31"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classfabomatic_1_1_mock_m_q_t_t_broker.xhtml#ab7ca6a3d8b5de0f04e0085a287127a31">generateReplies</a> (bool enabled) -&gt; void</td></tr>
 <tr class="separator:ab7ca6a3d8b5de0f04e0085a287127a31"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-attribs" name="pub-static-attribs"></a>
+Static Public Attributes</h2></td></tr>
+<tr class="memitem:a5616e8eef2af7fb6fb17539aa022c611" id="r_a5616e8eef2af7fb6fb17539aa022c611"><td class="memItemLeft" align="right" valign="top">static constexpr uint16_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classfabomatic_1_1_mock_m_q_t_t_broker.xhtml#a5616e8eef2af7fb6fb17539aa022c611">ASSIGNED_MACHINE_ID</a> = 1</td></tr>
+<tr class="memdesc:a5616e8eef2af7fb6fb17539aa022c611"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="classfabomatic_1_1_machine.xhtml" title="Represents the FabLab machine connected to the board.">Machine</a> given to a board which announces itself without one.  <br /></td></tr>
+<tr class="separator:a5616e8eef2af7fb6fb17539aa022c611"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
 Private Attributes</h2></td></tr>
@@ -146,7 +156,7 @@ Private Attributes</h2></td></tr>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>This class implements an MQTT broker with predefined responses to <a class="el" href="classfabomatic_1_1_fab_backend.xhtml" title="This class is used to exchange messages with the MQTT broker and the backend.">FabBackend</a> requests. </p>
 
-<p class="definition">Definition at line <a class="el" href="_mock_m_q_t_t_broker_8hpp_source.xhtml#l00015">15</a> of file <a class="el" href="_mock_m_q_t_t_broker_8hpp_source.xhtml">MockMQTTBroker.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_mock_m_q_t_t_broker_8hpp_source.xhtml#l00017">17</a> of file <a class="el" href="_mock_m_q_t_t_broker_8hpp_source.xhtml">MockMQTTBroker.hpp</a>.</p>
 </div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a925db02025c2d657eebd415af3def156" name="a925db02025c2d657eebd415af3def156"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a925db02025c2d657eebd415af3def156">&#9670;&#160;</a></span>MockMQTTBroker()</h2>
@@ -174,6 +184,44 @@ Private Attributes</h2></td></tr>
 </div>
 </div>
 <h2 class="groupheader">Member Function Documentation</h2>
+<a id="a19dbeba48da200e7fc4fd26e9f012435" name="a19dbeba48da200e7fc4fd26e9f012435"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a19dbeba48da200e7fc4fd26e9f012435">&#9670;&#160;</a></span>assignRequest()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto fabomatic::MockMQTTBroker::assignRequest </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;&#160;</td>
+          <td class="paramname"><em>topic</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::string &amp;&#160;</td>
+          <td class="paramname"><em>query</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const -&gt;  std::string</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Plays the backend for a board without a machine: builds the request giving it a machine. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">topic</td><td>topic of the received message </td></tr>
+    <tr><td class="paramname">query</td><td>received message </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>the assign request to publish on the request topic of the board, or an empty string if the message is not the alive message of a board without a machine </dd></dl>
+
+</div>
+</div>
 <a id="a6ca30ff9daccacbdecdc598f1749951e" name="a6ca30ff9daccacbdecdc598f1749951e"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a6ca30ff9daccacbdecdc598f1749951e">&#9670;&#160;</a></span>configureReplies()</h2>
 
@@ -200,8 +248,8 @@ Private Attributes</h2></td></tr>
 
 </div>
 </div>
-<a id="aeb5eadd85f359d48e3871bfede5ee19d" name="aeb5eadd85f359d48e3871bfede5ee19d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aeb5eadd85f359d48e3871bfede5ee19d">&#9670;&#160;</a></span>defaultReplies()</h2>
+<a id="a2a93577be044ddd9479068db97c15122" name="a2a93577be044ddd9479068db97c15122"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2a93577be044ddd9479068db97c15122">&#9670;&#160;</a></span>defaultReplies()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -211,7 +259,7 @@ Private Attributes</h2></td></tr>
           <td>(</td>
           <td class="paramtype">const std::string &amp;&#160;</td>
           <td class="paramname"><em>query</em></td><td>)</td>
-          <td> const -&gt;  const std::string</td>
+          <td> const -&gt;  std::string</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -234,7 +282,7 @@ Private Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="test__mqtt_8cpp_source.xhtml#l00274">fabomatic::tests::test_degraded_use()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="test__mqtt_8cpp_source.xhtml#l00279">fabomatic::tests::test_degraded_use()</a>.</p>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
@@ -258,7 +306,7 @@ Here is the caller graph for this function:</div>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="test__mqtt_8cpp_source.xhtml#l00150">fabomatic::tests::test_start_broker()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="test__mqtt_8cpp_source.xhtml#l00155">fabomatic::tests::test_start_broker()</a>.</p>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
@@ -352,6 +400,32 @@ Here is the caller graph for this function:</div>
 </div>
 </div>
 <h2 class="groupheader">Member Data Documentation</h2>
+<a id="a5616e8eef2af7fb6fb17539aa022c611" name="a5616e8eef2af7fb6fb17539aa022c611"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5616e8eef2af7fb6fb17539aa022c611">&#9670;&#160;</a></span>ASSIGNED_MACHINE_ID</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">constexpr uint16_t fabomatic::MockMQTTBroker::ASSIGNED_MACHINE_ID = 1</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><a class="el" href="classfabomatic_1_1_machine.xhtml" title="Represents the FabLab machine connected to the board.">Machine</a> given to a board which announces itself without one. </p>
+
+<p class="definition">Definition at line <a class="el" href="_mock_m_q_t_t_broker_8hpp_source.xhtml#l00028">28</a> of file <a class="el" href="_mock_m_q_t_t_broker_8hpp_source.xhtml">MockMQTTBroker.hpp</a>.</p>
+
+</div>
+</div>
 <a id="af85cd98d1c8f18ab1b74be039a9e03d2" name="af85cd98d1c8f18ab1b74be039a9e03d2"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#af85cd98d1c8f18ab1b74be039a9e03d2">&#9670;&#160;</a></span>callback</h2>
 
@@ -372,12 +446,12 @@ Here is the caller graph for this function:</div>
 </table>
 </div><div class="memdoc">
 <b>Initial value:</b><div class="fragment"><div class="line">= [<span class="keyword">this</span>](<span class="keyword">const</span> std::string &amp;<a class="code hl_variable" href="classfabomatic_1_1_mock_m_q_t_t_broker.xhtml#acd83148966b7a81bf0961c0e61bfb504">topic</a>, <span class="keyword">const</span> std::string &amp;query)</div>
-<div class="line">    { <span class="keywordflow">return</span> <a class="code hl_function" href="classfabomatic_1_1_mock_m_q_t_t_broker.xhtml#aeb5eadd85f359d48e3871bfede5ee19d">defaultReplies</a>(query); }</div>
-<div class="ttc" id="aclassfabomatic_1_1_mock_m_q_t_t_broker_xhtml_acd83148966b7a81bf0961c0e61bfb504"><div class="ttname"><a href="classfabomatic_1_1_mock_m_q_t_t_broker.xhtml#acd83148966b7a81bf0961c0e61bfb504">fabomatic::MockMQTTBroker::topic</a></div><div class="ttdeci">std::string topic</div><div class="ttdef"><b>Definition</b> <a href="_mock_m_q_t_t_broker_8hpp_source.xhtml#l00036">MockMQTTBroker.hpp:36</a></div></div>
-<div class="ttc" id="aclassfabomatic_1_1_mock_m_q_t_t_broker_xhtml_aeb5eadd85f359d48e3871bfede5ee19d"><div class="ttname"><a href="classfabomatic_1_1_mock_m_q_t_t_broker.xhtml#aeb5eadd85f359d48e3871bfede5ee19d">fabomatic::MockMQTTBroker::defaultReplies</a></div><div class="ttdeci">auto defaultReplies(const std::string &amp;query) const -&gt; const std::string</div></div>
+<div class="line">    { <span class="keywordflow">return</span> <a class="code hl_function" href="classfabomatic_1_1_mock_m_q_t_t_broker.xhtml#a2a93577be044ddd9479068db97c15122">defaultReplies</a>(query); }</div>
+<div class="ttc" id="aclassfabomatic_1_1_mock_m_q_t_t_broker_xhtml_a2a93577be044ddd9479068db97c15122"><div class="ttname"><a href="classfabomatic_1_1_mock_m_q_t_t_broker.xhtml#a2a93577be044ddd9479068db97c15122">fabomatic::MockMQTTBroker::defaultReplies</a></div><div class="ttdeci">auto defaultReplies(const std::string &amp;query) const -&gt; std::string</div></div>
+<div class="ttc" id="aclassfabomatic_1_1_mock_m_q_t_t_broker_xhtml_acd83148966b7a81bf0961c0e61bfb504"><div class="ttname"><a href="classfabomatic_1_1_mock_m_q_t_t_broker.xhtml#acd83148966b7a81bf0961c0e61bfb504">fabomatic::MockMQTTBroker::topic</a></div><div class="ttdeci">std::string topic</div><div class="ttdef"><b>Definition</b> <a href="_mock_m_q_t_t_broker_8hpp_source.xhtml#l00048">MockMQTTBroker.hpp:48</a></div></div>
 </div><!-- fragment -->
-<p class="definition">Definition at line <a class="el" href="_mock_m_q_t_t_broker_8hpp_source.xhtml#l00046">46</a> of file <a class="el" href="_mock_m_q_t_t_broker_8hpp_source.xhtml">MockMQTTBroker.hpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   47</span>    { <span class="keywordflow">return</span> <a class="code hl_function" href="classfabomatic_1_1_mock_m_q_t_t_broker.xhtml#aeb5eadd85f359d48e3871bfede5ee19d">defaultReplies</a>(query); };</div>
+<p class="definition">Definition at line <a class="el" href="_mock_m_q_t_t_broker_8hpp_source.xhtml#l00058">58</a> of file <a class="el" href="_mock_m_q_t_t_broker_8hpp_source.xhtml">MockMQTTBroker.hpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   59</span>    { <span class="keywordflow">return</span> <a class="code hl_function" href="classfabomatic_1_1_mock_m_q_t_t_broker.xhtml#a2a93577be044ddd9479068db97c15122">defaultReplies</a>(query); };</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -401,8 +475,8 @@ Here is the caller graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_mock_m_q_t_t_broker_8hpp_source.xhtml#l00050">50</a> of file <a class="el" href="_mock_m_q_t_t_broker_8hpp_source.xhtml">MockMQTTBroker.hpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   50</span>{<span class="keyword">true</span>};</div>
+<p class="definition">Definition at line <a class="el" href="_mock_m_q_t_t_broker_8hpp_source.xhtml#l00062">62</a> of file <a class="el" href="_mock_m_q_t_t_broker_8hpp_source.xhtml">MockMQTTBroker.hpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   62</span>{<span class="keyword">true</span>};</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -426,8 +500,8 @@ Here is the caller graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_mock_m_q_t_t_broker_8hpp_source.xhtml#l00049">49</a> of file <a class="el" href="_mock_m_q_t_t_broker_8hpp_source.xhtml">MockMQTTBroker.hpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   49</span>{<span class="keyword">false</span>};</div>
+<p class="definition">Definition at line <a class="el" href="_mock_m_q_t_t_broker_8hpp_source.xhtml#l00061">61</a> of file <a class="el" href="_mock_m_q_t_t_broker_8hpp_source.xhtml">MockMQTTBroker.hpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   61</span>{<span class="keyword">false</span>};</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -451,7 +525,7 @@ Here is the caller graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_mock_m_q_t_t_broker_8hpp_source.xhtml#l00035">35</a> of file <a class="el" href="_mock_m_q_t_t_broker_8hpp_source.xhtml">MockMQTTBroker.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_mock_m_q_t_t_broker_8hpp_source.xhtml#l00047">47</a> of file <a class="el" href="_mock_m_q_t_t_broker_8hpp_source.xhtml">MockMQTTBroker.hpp</a>.</p>
 
 </div>
 </div>
@@ -475,8 +549,8 @@ Here is the caller graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_mock_m_q_t_t_broker_8hpp_source.xhtml#l00037">37</a> of file <a class="el" href="_mock_m_q_t_t_broker_8hpp_source.xhtml">MockMQTTBroker.hpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   37</span>{<span class="stringliteral">&quot;&quot;</span>};</div>
+<p class="definition">Definition at line <a class="el" href="_mock_m_q_t_t_broker_8hpp_source.xhtml#l00049">49</a> of file <a class="el" href="_mock_m_q_t_t_broker_8hpp_source.xhtml">MockMQTTBroker.hpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   49</span>{<span class="stringliteral">&quot;&quot;</span>};</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -500,8 +574,8 @@ Here is the caller graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_mock_m_q_t_t_broker_8hpp_source.xhtml#l00044">44</a> of file <a class="el" href="_mock_m_q_t_t_broker_8hpp_source.xhtml">MockMQTTBroker.hpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   44</span>{};</div>
+<p class="definition">Definition at line <a class="el" href="_mock_m_q_t_t_broker_8hpp_source.xhtml#l00056">56</a> of file <a class="el" href="_mock_m_q_t_t_broker_8hpp_source.xhtml">MockMQTTBroker.hpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   56</span>{};</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -525,8 +599,8 @@ Here is the caller graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_mock_m_q_t_t_broker_8hpp_source.xhtml#l00036">36</a> of file <a class="el" href="_mock_m_q_t_t_broker_8hpp_source.xhtml">MockMQTTBroker.hpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   36</span>{<span class="stringliteral">&quot;&quot;</span>};</div>
+<p class="definition">Definition at line <a class="el" href="_mock_m_q_t_t_broker_8hpp_source.xhtml#l00048">48</a> of file <a class="el" href="_mock_m_q_t_t_broker_8hpp_source.xhtml">MockMQTTBroker.hpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   48</span>{<span class="stringliteral">&quot;&quot;</span>};</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -536,7 +610,7 @@ Here is the caller graph for this function:</div>
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Thu Feb 27 2025 22:22:29 for Fab-O-Matic by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
+Generated on Sun Dec 6 2026 14:24:44 for Fab-O-Matic by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
 </small></address>
 </body>
 </html>

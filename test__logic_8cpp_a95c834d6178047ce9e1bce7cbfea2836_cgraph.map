@@ -1,49 +1,55 @@
 <map id="setUp" name="setUp">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,396,62,421"/>
-<area shape="rect" id="Node000002" href="$classfabomatic_1_1_board_logic.xhtml#adc1f2896666e6e9cfa789c22baa6a603" title="Configures the board with the given references." alt="" coords="110,217,260,258"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="42,393,108,308,148,267,151,271,112,311,46,397"/>
-<area shape="rect" id="Node000008" href="$classfabomatic_1_1_saved_config.xhtml#a3a6f62510c34ed7a4491022e4e43b9c2" title="Returns the default configuration built from conf.hpp and secrets.hpp." alt="" coords="549,365,707,406"/>
-<area shape="poly" id="edge12_Node000001_Node000008" title=" " alt="" coords="62,404,110,402,534,386,534,391,110,407,62,409"/>
-<area shape="rect" id="Node000011" href="$classfabomatic_1_1_saved_config.xhtml#aca3fe97dfa74c005d47ffef700392d99" title="Loads the configuration from EEPROM if available and matching revision number." alt="" coords="775,120,932,161"/>
-<area shape="poly" id="edge25_Node000001_Node000011" title=" " alt="" coords="61,395,109,380,168,371,241,364,413,353,501,345,582,335,653,321,706,301,746,274,780,240,809,204,830,172,835,175,813,208,784,243,749,278,709,305,654,326,583,340,501,351,413,358,242,369,168,376,110,386,63,400"/>
-<area shape="rect" id="Node000012" href="$classfabomatic_1_1_board_logic.xhtml#ac2feade03b2a74a1998dcec282a8eacb" title=" " alt="" coords="110,416,260,457"/>
-<area shape="poly" id="edge13_Node000001_Node000012" title=" " alt="" coords="63,411,95,417,94,422,62,416"/>
-<area shape="rect" id="Node000013" href="$classfabomatic_1_1_board_logic.xhtml#a3e9fedd51e4895834a9ebea17cba4331" title="Initializes LCD and RFID classes." alt="" coords="110,481,260,522"/>
-<area shape="poly" id="edge14_Node000001_Node000013" title=" " alt="" coords="51,419,78,442,111,466,120,471,118,476,108,471,75,447,47,423"/>
-<area shape="rect" id="Node000021" href="$classfabomatic_1_1_board_logic.xhtml#a9a548ef4e0beba3b67d85d7d80dbaf18" title=" " alt="" coords="110,547,260,587"/>
-<area shape="poly" id="edge26_Node000001_Node000021" title=" " alt="" coords="42,420,67,473,87,504,112,532,116,536,113,540,108,536,83,508,62,476,37,423"/>
-<area shape="rect" id="Node000003" href="$classfabomatic_1_1_board_logic.xhtml#ad4d15925f4f48caa25335db63aeab734" title="Configures the board with the given references." alt="" coords="329,185,479,226"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="260,224,313,216,314,221,261,229"/>
-<area shape="rect" id="Node000004" href="$classfabomatic_1_1_buzzer.xhtml#ab94d2e6a23316fe30e909ab0e4481347" title=" " alt="" coords="563,185,693,226"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="480,203,548,203,548,208,480,208"/>
-<area shape="rect" id="Node000005" href="$classfabomatic_1_1_machine.xhtml#a75d5f7be60826db90c639b138a7153e3" title="Configure the machine, it must be called before most methods." alt="" coords="561,251,695,291"/>
-<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="477,224,548,245,546,250,475,229"/>
-<area shape="rect" id="Node000006" href="$classfabomatic_1_1_fab_backend.xhtml#acf5644d920896038018f990568e710c3" title="Configures the FabBackend with the given configuration." alt="" coords="549,5,707,46"/>
-<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="421,183,474,125,509,92,547,62,563,52,566,56,550,67,513,96,478,129,425,187"/>
-<area shape="poly" id="edge7_Node000003_Node000008" title=" " alt="" coords="433,224,591,353,587,357,429,228"/>
-<area shape="rect" id="Node000010" href="$classfabomatic_1_1_auth_provider.xhtml#ac703cf6e2b6a2a10c946937e83df418d" title="Loads the cache from EEPROM." alt="" coords="548,120,708,161"/>
-<area shape="poly" id="edge9_Node000003_Node000010" title=" " alt="" coords="475,182,540,163,542,168,477,187"/>
-<area shape="poly" id="edge11_Node000003_Node000011" title=" " alt="" coords="425,183,478,141,511,121,548,106,606,95,666,95,724,102,775,113,774,118,723,107,666,100,607,100,549,111,514,126,481,145,429,187"/>
-<area shape="rect" id="Node000007" href="$classfabomatic_1_1_fab_backend.xhtml#a39353e6b4057e97b216a520fc7bef017" title=" " alt="" coords="775,5,932,46"/>
-<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="707,23,759,23,759,28,707,28"/>
-<area shape="rect" id="Node000009" href="$classfabomatic_1_1_saved_config.xhtml#a4ada414d31749dcd736a3fec3f759605" title="Sets the machine ID (converting to string)" alt="" coords="775,365,932,406"/>
-<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="707,383,759,383,759,388,707,388"/>
-<area shape="poly" id="edge10_Node000010_Node000011" title=" " alt="" coords="708,138,759,138,759,143,708,143"/>
-<area shape="rect" id="Node000014" href="$classfabomatic_1_1_l_c_d_wrapper.xhtml#aff380f2e5bc928353ed7ef1bd09c8905" title=" " alt="" coords="325,636,483,677"/>
-<area shape="poly" id="edge15_Node000013_Node000014" title=" " alt="" coords="242,520,262,533,278,549,287,565,295,581,310,597,349,626,346,630,306,601,291,584,282,568,273,553,258,537,239,525"/>
-<area shape="rect" id="Node000016" href="$classfabomatic_1_1_board_logic.xhtml#a462b4b6149ca7bf33b699eb3181c969f" title=" " alt="" coords="329,547,479,587"/>
-<area shape="poly" id="edge18_Node000013_Node000016" title=" " alt="" coords="256,520,320,539,318,544,255,525"/>
-<area shape="rect" id="Node000019" href="$classfabomatic_1_1_board_logic.xhtml#a7b151fca2de8263b021b8b6f26e5d0ab" title=" " alt="" coords="329,416,479,457"/>
-<area shape="poly" id="edge22_Node000013_Node000019" title=" " alt="" coords="255,478,318,459,320,464,256,483"/>
-<area shape="rect" id="Node000020" href="$classfabomatic_1_1_base_r_f_i_d_wrapper.xhtml#a97ada505d4be170df87a6985ced26106" title=" " alt="" coords="308,481,500,522"/>
-<area shape="poly" id="edge24_Node000013_Node000020" title=" " alt="" coords="260,499,292,499,292,504,260,504"/>
-<area shape="poly" id="edge16_Node000014_Node000014" title=" " alt="" coords="363,636,361,626,367,617,382,611,404,609,428,612,442,618,440,623,427,617,404,615,383,617,371,621,366,627,368,635"/>
-<area shape="rect" id="Node000015" href="$classfabomatic_1_1_l_c_d_wrapper.xhtml#a279d34136417cd56737d34b2a1033c1c" title=" " alt="" coords="549,636,707,677"/>
-<area shape="poly" id="edge17_Node000014_Node000015" title=" " alt="" coords="483,654,533,654,533,659,483,659"/>
-<area shape="rect" id="Node000017" href="$namespacefabomatic_1_1_tasks.xhtml#a5c20f560f5934822d39ba116a16f3ab6" title="Wait for a delay, allowing OTA updates." alt="" coords="550,505,706,531"/>
-<area shape="poly" id="edge19_Node000016_Node000017" title=" " alt="" coords="479,548,551,532,552,537,480,553"/>
-<area shape="poly" id="edge21_Node000017_Node000017" title=" " alt="" coords="591,506,584,496,588,486,603,480,628,478,655,481,669,488,667,492,654,486,628,483,604,486,592,490,589,496,595,503"/>
-<area shape="rect" id="Node000018" href="$namespacefabomatic_1_1_tasks.xhtml#adc67d1313c6695d813feb935eafdaf60" title=" " alt="" coords="756,505,951,531"/>
-<area shape="poly" id="edge20_Node000017_Node000018" title=" " alt="" coords="707,515,740,515,740,520,707,520"/>
-<area shape="poly" id="edge23_Node000019_Node000017" title=" " alt="" coords="467,455,501,467,579,496,577,501,499,472,465,460"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,473,62,499"/>
+<area shape="rect" id="Node000002" href="$classfabomatic_1_1_board_logic.xhtml#adc1f2896666e6e9cfa789c22baa6a603" title="Configures the board with the given references." alt="" coords="110,295,260,335"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="42,471,108,385,148,344,151,348,112,389,46,474"/>
+<area shape="rect" id="Node000010" href="$classfabomatic_1_1_saved_config.xhtml#a3a6f62510c34ed7a4491022e4e43b9c2" title="Returns the default configuration built from conf.hpp and secrets.hpp." alt="" coords="549,443,707,483"/>
+<area shape="poly" id="edge14_Node000001_Node000010" title=" " alt="" coords="62,481,110,479,534,463,534,469,110,484,62,487"/>
+<area shape="rect" id="Node000013" href="$classfabomatic_1_1_saved_config.xhtml#aca3fe97dfa74c005d47ffef700392d99" title="Loads the configuration from EEPROM." alt="" coords="775,201,932,242"/>
+<area shape="poly" id="edge28_Node000001_Node000013" title=" " alt="" coords="61,472,109,458,168,448,241,441,413,430,500,422,582,412,653,398,706,378,745,352,779,319,808,285,830,254,834,257,812,288,783,323,749,356,709,383,654,403,583,417,501,428,413,435,242,446,168,453,110,463,63,478"/>
+<area shape="rect" id="Node000014" href="$classfabomatic_1_1_board_logic.xhtml#ac2feade03b2a74a1998dcec282a8eacb" title=" " alt="" coords="110,493,260,534"/>
+<area shape="poly" id="edge15_Node000001_Node000014" title=" " alt="" coords="63,488,95,494,94,499,62,493"/>
+<area shape="rect" id="Node000015" href="$classfabomatic_1_1_board_logic.xhtml#a3e9fedd51e4895834a9ebea17cba4331" title="Initializes LCD and RFID classes." alt="" coords="110,559,260,599"/>
+<area shape="poly" id="edge16_Node000001_Node000015" title=" " alt="" coords="51,497,78,520,111,543,120,549,118,553,108,548,75,524,47,501"/>
+<area shape="rect" id="Node000024" href="$classfabomatic_1_1_board_logic.xhtml#a9a548ef4e0beba3b67d85d7d80dbaf18" title=" " alt="" coords="110,624,260,665"/>
+<area shape="poly" id="edge29_Node000001_Node000024" title=" " alt="" coords="42,498,67,551,87,582,112,609,116,613,113,617,108,613,83,585,62,553,37,500"/>
+<area shape="rect" id="Node000003" href="$classfabomatic_1_1_board_logic.xhtml#ad4d15925f4f48caa25335db63aeab734" title="Configures the board with the given references." alt="" coords="329,263,479,303"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="260,301,313,294,314,299,261,307"/>
+<area shape="rect" id="Node000004" href="$classfabomatic_1_1_buzzer.xhtml#ab94d2e6a23316fe30e909ab0e4481347" title=" " alt="" coords="563,263,693,303"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="480,280,548,280,548,286,480,286"/>
+<area shape="rect" id="Node000005" href="$classfabomatic_1_1_machine.xhtml#a75d5f7be60826db90c639b138a7153e3" title="Configure the machine, it must be called before most methods." alt="" coords="561,328,695,369"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="477,301,548,322,546,327,475,306"/>
+<area shape="rect" id="Node000006" href="$classfabomatic_1_1_fab_backend.xhtml#acf5644d920896038018f990568e710c3" title="Configures the FabBackend with the given configuration." alt="" coords="549,75,707,115"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="422,260,475,203,547,140,573,121,576,126,550,144,479,207,425,264"/>
+<area shape="poly" id="edge9_Node000003_Node000010" title=" " alt="" coords="433,302,591,430,587,434,429,306"/>
+<area shape="rect" id="Node000012" href="$classfabomatic_1_1_auth_provider.xhtml#ac703cf6e2b6a2a10c946937e83df418d" title="Loads the cache from EEPROM." alt="" coords="548,197,708,238"/>
+<area shape="poly" id="edge11_Node000003_Node000012" title=" " alt="" coords="475,260,540,240,542,246,477,265"/>
+<area shape="poly" id="edge13_Node000003_Node000013" title=" " alt="" coords="425,260,478,218,511,198,548,183,608,172,669,173,728,181,780,194,779,199,727,187,669,178,608,178,549,188,514,203,481,223,429,264"/>
+<area shape="rect" id="Node000007" href="$namespacefabomatic_1_1esp32.xhtml#ac0a659acbaddb070646484d540b2404b" title="Returns the ESP32 serial number as a string." alt="" coords="780,136,927,177"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="706,113,766,130,764,135,705,119"/>
+<area shape="rect" id="Node000008" href="$classfabomatic_1_1_saved_config.xhtml#aacdd24d958b88dfa41d81fb9e2db959b" title="Gets the machine ID (converting from string)" alt="" coords="775,5,932,46"/>
+<area shape="poly" id="edge7_Node000006_Node000008" title=" " alt="" coords="696,71,770,49,771,54,698,77"/>
+<area shape="rect" id="Node000009" href="$classfabomatic_1_1_fab_backend.xhtml#a39353e6b4057e97b216a520fc7bef017" title=" " alt="" coords="775,71,932,111"/>
+<area shape="poly" id="edge8_Node000006_Node000009" title=" " alt="" coords="707,91,759,90,759,95,707,96"/>
+<area shape="rect" id="Node000011" href="$classfabomatic_1_1_saved_config.xhtml#a4ada414d31749dcd736a3fec3f759605" title="Sets the machine ID (converting to string)" alt="" coords="775,443,932,483"/>
+<area shape="poly" id="edge10_Node000010_Node000011" title=" " alt="" coords="707,460,759,460,759,466,707,466"/>
+<area shape="poly" id="edge12_Node000012_Node000013" title=" " alt="" coords="708,216,759,217,759,223,708,222"/>
+<area shape="rect" id="Node000016" href="$classfabomatic_1_1_l_c_d_wrapper.xhtml#aff380f2e5bc928353ed7ef1bd09c8905" title=" " alt="" coords="325,713,483,754"/>
+<area shape="poly" id="edge17_Node000015_Node000016" title=" " alt="" coords="242,598,262,610,278,627,287,642,295,658,310,674,349,703,346,707,306,678,291,661,282,645,273,630,258,614,239,602"/>
+<area shape="rect" id="Node000018" href="$classfabomatic_1_1_board_logic.xhtml#a462b4b6149ca7bf33b699eb3181c969f" title=" " alt="" coords="329,624,479,665"/>
+<area shape="poly" id="edge20_Node000015_Node000018" title=" " alt="" coords="256,597,320,616,318,622,255,602"/>
+<area shape="rect" id="Node000022" href="$classfabomatic_1_1_board_logic.xhtml#a7b151fca2de8263b021b8b6f26e5d0ab" title=" " alt="" coords="329,493,479,534"/>
+<area shape="poly" id="edge25_Node000015_Node000022" title=" " alt="" coords="255,556,318,536,320,542,256,561"/>
+<area shape="rect" id="Node000023" href="$classfabomatic_1_1_base_r_f_i_d_wrapper.xhtml#a97ada505d4be170df87a6985ced26106" title=" " alt="" coords="308,559,500,599"/>
+<area shape="poly" id="edge27_Node000015_Node000023" title=" " alt="" coords="260,576,292,576,292,582,260,582"/>
+<area shape="poly" id="edge18_Node000016_Node000016" title=" " alt="" coords="363,713,361,703,367,694,382,689,404,687,428,689,442,695,440,700,427,694,404,692,383,694,371,699,366,705,368,712"/>
+<area shape="rect" id="Node000017" href="$classfabomatic_1_1_l_c_d_wrapper.xhtml#a279d34136417cd56737d34b2a1033c1c" title=" " alt="" coords="549,713,707,754"/>
+<area shape="poly" id="edge19_Node000016_Node000017" title=" " alt="" coords="483,731,533,731,533,736,483,736"/>
+<area shape="rect" id="Node000019" href="$namespacefabomatic_1_1_tasks.xhtml#a5c20f560f5934822d39ba116a16f3ab6" title="Wait for a delay, allowing OTA updates." alt="" coords="550,582,706,608"/>
+<area shape="poly" id="edge21_Node000018_Node000019" title=" " alt="" coords="479,625,551,609,552,614,480,630"/>
+<area shape="poly" id="edge23_Node000019_Node000019" title=" " alt="" coords="591,583,584,574,588,564,603,558,628,556,655,558,669,565,667,570,654,563,628,561,604,563,592,568,589,573,595,580"/>
+<area shape="rect" id="Node000020" href="$namespacefabomatic_1_1_tasks.xhtml#adc67d1313c6695d813feb935eafdaf60" title=" " alt="" coords="756,558,951,584"/>
+<area shape="poly" id="edge22_Node000019_Node000020" title=" " alt="" coords="706,584,740,580,741,586,707,589"/>
+<area shape="rect" id="Node000021" href="$namespacefabomatic_1_1_diag.xhtml#ada47125dc26ca07ee1fc848740dd0a7d" title="Answers a waiting client, if any. Does nothing before begin(). Never blocks." alt="" coords="776,608,931,633"/>
+<area shape="poly" id="edge24_Node000019_Node000021" title=" " alt="" coords="707,601,761,607,760,613,706,606"/>
+<area shape="poly" id="edge26_Node000022_Node000019" title=" " alt="" coords="467,532,501,544,579,574,577,579,499,550,465,537"/>
 </map>

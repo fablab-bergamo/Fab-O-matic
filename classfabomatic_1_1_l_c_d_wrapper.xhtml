@@ -22,7 +22,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="fablab.jpg"/></td>
   <td id="projectalign">
-   <div id="projectname">Fab-O-Matic<span id="projectnumber">&#160;0.9</span>
+   <div id="projectname">Fab-O-Matic<span id="projectnumber">&#160;1.0</span>
    </div>
    <div id="projectbrief">RFID-based ESP32 project to control equipment in a FabLab environment</div>
   </td>
@@ -117,8 +117,8 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:a965b81b3102972fdfd7bd5889f703904"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aad6858b0cdc35041a714b582134e16f1" id="r_aad6858b0cdc35041a714b582134e16f1"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classfabomatic_1_1_l_c_d_wrapper.xhtml#aad6858b0cdc35041a714b582134e16f1">update</a> (const <a class="el" href="structfabomatic_1_1_board_info.xhtml">BoardInfo</a> &amp;boardinfo, bool forced=false) -&gt; void</td></tr>
 <tr class="separator:aad6858b0cdc35041a714b582134e16f1"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a6496e153089c137c501bbc92d39ea887" id="r_a6496e153089c137c501bbc92d39ea887"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classfabomatic_1_1_l_c_d_wrapper.xhtml#a6496e153089c137c501bbc92d39ea887">convertSecondsToHHMMSS</a> (std::chrono::seconds duration) const -&gt; const std::string</td></tr>
-<tr class="separator:a6496e153089c137c501bbc92d39ea887"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aee7059a56cae0785e1020219864d1666" id="r_aee7059a56cae0785e1020219864d1666"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classfabomatic_1_1_l_c_d_wrapper.xhtml#aee7059a56cae0785e1020219864d1666">convertSecondsToHHMMSS</a> (std::chrono::seconds duration) const -&gt; std::string</td></tr>
+<tr class="separator:aee7059a56cae0785e1020219864d1666"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-methods" name="pri-methods"></a>
 Private Member Functions</h2></td></tr>
@@ -383,12 +383,12 @@ Static Private Attributes</h2></td></tr>
 <div class="ttc" id="aclassfabomatic_1_1_l_c_d_wrapper_xhtml_ad533e8941ba390c5581da579751c0f12"><div class="ttname"><a href="classfabomatic_1_1_l_c_d_wrapper.xhtml#ad533e8941ba390c5581da579751c0f12">fabomatic::LCDWrapper::backlightOn</a></div><div class="ttdeci">auto backlightOn() const -&gt; void</div><div class="ttdef"><b>Definition</b> <a href="_l_c_d_wrapper_8cpp_source.xhtml#l00234">LCDWrapper.cpp:234</a></div></div>
 <div class="ttc" id="aclassfabomatic_1_1_l_c_d_wrapper_xhtml_af5121a93124d551e547da70f2eefddbc"><div class="ttname"><a href="classfabomatic_1_1_l_c_d_wrapper.xhtml#af5121a93124d551e547da70f2eefddbc">fabomatic::LCDWrapper::CHAR_NO_CONNECTION</a></div><div class="ttdeci">static constexpr auto CHAR_NO_CONNECTION</div><div class="ttdef"><b>Definition</b> <a href="_l_c_d_wrapper_8hpp_source.xhtml#l00034">LCDWrapper.hpp:34</a></div></div>
 <div class="ttc" id="aclassfabomatic_1_1_l_c_d_wrapper_xhtml_af5370c9b87cdda8746ad8e520d5058ec"><div class="ttname"><a href="classfabomatic_1_1_l_c_d_wrapper.xhtml#af5370c9b87cdda8746ad8e520d5058ec">fabomatic::LCDWrapper::noconnection_char</a></div><div class="ttdeci">static constexpr std::array&lt; uint8_t, HEIGHT_PX &gt; noconnection_char</div><div class="ttdef"><b>Definition</b> <a href="_l_c_d_wrapper_8hpp_source.xhtml#l00041">LCDWrapper.hpp:41</a></div></div>
-<div class="ttc" id="anamespacefabomatic_1_1conf_1_1lcd_xhtml_a5e11fd0bc4caad521eccdc37829489d0"><div class="ttname"><a href="namespacefabomatic_1_1conf_1_1lcd.xhtml#a5e11fd0bc4caad521eccdc37829489d0">fabomatic::conf::lcd::ROWS</a></div><div class="ttdeci">constexpr uint8_t ROWS</div><div class="ttdoc">Number of rows for LCD display.</div><div class="ttdef"><b>Definition</b> <a href="conf_8hpp_source.xhtml#l00045">conf.hpp:45</a></div></div>
-<div class="ttc" id="anamespacefabomatic_1_1conf_1_1lcd_xhtml_aa906cbcbd412fe7479f57a62e8c81c7f"><div class="ttname"><a href="namespacefabomatic_1_1conf_1_1lcd.xhtml#aa906cbcbd412fe7479f57a62e8c81c7f">fabomatic::conf::lcd::COLS</a></div><div class="ttdeci">constexpr uint8_t COLS</div><div class="ttdoc">Number of cols for LCD display.</div><div class="ttdef"><b>Definition</b> <a href="conf_8hpp_source.xhtml#l00048">conf.hpp:48</a></div></div>
+<div class="ttc" id="anamespacefabomatic_1_1conf_1_1lcd_xhtml_a5e11fd0bc4caad521eccdc37829489d0"><div class="ttname"><a href="namespacefabomatic_1_1conf_1_1lcd.xhtml#a5e11fd0bc4caad521eccdc37829489d0">fabomatic::conf::lcd::ROWS</a></div><div class="ttdeci">constexpr uint8_t ROWS</div><div class="ttdoc">Number of rows for LCD display.</div><div class="ttdef"><b>Definition</b> <a href="conf_8hpp_source.xhtml#l00056">conf.hpp:56</a></div></div>
+<div class="ttc" id="anamespacefabomatic_1_1conf_1_1lcd_xhtml_aa906cbcbd412fe7479f57a62e8c81c7f"><div class="ttname"><a href="namespacefabomatic_1_1conf_1_1lcd.xhtml#aa906cbcbd412fe7479f57a62e8c81c7f">fabomatic::conf::lcd::COLS</a></div><div class="ttdeci">constexpr uint8_t COLS</div><div class="ttdoc">Number of cols for LCD display.</div><div class="ttdef"><b>Definition</b> <a href="conf_8hpp_source.xhtml#l00059">conf.hpp:59</a></div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="_l_c_d_wrapper_8cpp_source.xhtml#l00035">begin()</a>, <a class="el" href="classfabomatic_1_1_l_c_d_wrapper.xhtml#a279d34136417cd56737d34b2a1033c1c">createChar()</a>, <a class="el" href="test__logic_8cpp_source.xhtml#l00028">lcd</a>, <a class="el" href="_pins_config_8hpp_source.xhtml#l00010">fabomatic::NO_PIN</a>, and <a class="el" href="_logging_8hpp_source.xhtml#l00009">TAG</a>.</p>
+<p class="reference">References <a class="el" href="_l_c_d_wrapper_8cpp_source.xhtml#l00035">begin()</a>, <a class="el" href="classfabomatic_1_1_l_c_d_wrapper.xhtml#a279d34136417cd56737d34b2a1033c1c">createChar()</a>, <a class="el" href="test__logic_8cpp_source.xhtml#l00029">lcd</a>, <a class="el" href="_pins_config_8hpp_source.xhtml#l00010">fabomatic::NO_PIN</a>, and <a class="el" href="_logging_8hpp_source.xhtml#l00009">TAG</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="_l_c_d_wrapper_8cpp_source.xhtml#l00035">begin()</a>, <a class="el" href="_board_logic_8cpp_source.xhtml#l00245">fabomatic::BoardLogic::initBoard()</a>, and <a class="el" href="main_8cpp_source.xhtml#l00433">setup()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_l_c_d_wrapper_8cpp_source.xhtml#l00035">begin()</a>, <a class="el" href="_board_logic_8cpp_source.xhtml#l00269">fabomatic::BoardLogic::initBoard()</a>, and <a class="el" href="main_8cpp_source.xhtml#l00434">setup()</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -434,8 +434,8 @@ Here is the caller graph for this function:</div>
 
 </div>
 </div>
-<a id="a6496e153089c137c501bbc92d39ea887" name="a6496e153089c137c501bbc92d39ea887"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a6496e153089c137c501bbc92d39ea887">&#9670;&#160;</a></span>convertSecondsToHHMMSS()</h2>
+<a id="aee7059a56cae0785e1020219864d1666" name="aee7059a56cae0785e1020219864d1666"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aee7059a56cae0785e1020219864d1666">&#9670;&#160;</a></span>convertSecondsToHHMMSS()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -445,7 +445,7 @@ Here is the caller graph for this function:</div>
           <td>(</td>
           <td class="paramtype">std::chrono::seconds&#160;</td>
           <td class="paramname"><em>duration</em></td><td>)</td>
-          <td> const -&gt; const std::string</td>
+          <td> const -&gt; std::string</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -557,7 +557,7 @@ Here is the caller graph for this function:</div>
 <div class="line"><span class="lineno">  160</span>  }</div>
 <div class="ttc" id="aclassfabomatic_1_1_l_c_d_wrapper_xhtml_a4c22bc5714e0992aaf7c434f0c5df003"><div class="ttname"><a href="classfabomatic_1_1_l_c_d_wrapper.xhtml#a4c22bc5714e0992aaf7c434f0c5df003">fabomatic::LCDWrapper::prettyPrint</a></div><div class="ttdeci">auto prettyPrint(const DisplayBuffer &amp;buffer, const BoardInfo &amp;bi) const -&gt; void</div><div class="ttdoc">Debug utility to print in the console the current buffer contents.</div><div class="ttdef"><b>Definition</b> <a href="_l_c_d_wrapper_8cpp_source.xhtml#l00166">LCDWrapper.cpp:166</a></div></div>
 <div class="ttc" id="aclassfabomatic_1_1_l_c_d_wrapper_xhtml_aba271de8c817d9b5b086161a63cd96da"><div class="ttname"><a href="classfabomatic_1_1_l_c_d_wrapper.xhtml#aba271de8c817d9b5b086161a63cd96da">fabomatic::LCDWrapper::boardInfo</a></div><div class="ttdeci">BoardInfo boardInfo</div><div class="ttdef"><b>Definition</b> <a href="_l_c_d_wrapper_8hpp_source.xhtml#l00054">LCDWrapper.hpp:54</a></div></div>
-<div class="ttc" id="anamespacefabomatic_1_1conf_1_1debug_xhtml_a2d99e9c2f641dbf9e4ede8fd59356af3"><div class="ttname"><a href="namespacefabomatic_1_1conf_1_1debug.xhtml#a2d99e9c2f641dbf9e4ede8fd59356af3">fabomatic::conf::debug::ENABLE_LOGS</a></div><div class="ttdeci">constexpr bool ENABLE_LOGS</div><div class="ttdoc">True to add logs to serial output.</div><div class="ttdef"><b>Definition</b> <a href="conf_8hpp_source.xhtml#l00082">conf.hpp:82</a></div></div>
+<div class="ttc" id="anamespacefabomatic_1_1conf_1_1debug_xhtml_a2d99e9c2f641dbf9e4ede8fd59356af3"><div class="ttname"><a href="namespacefabomatic_1_1conf_1_1debug.xhtml#a2d99e9c2f641dbf9e4ede8fd59356af3">fabomatic::conf::debug::ENABLE_LOGS</a></div><div class="ttdeci">constexpr bool ENABLE_LOGS</div><div class="ttdoc">True to add logs to serial output.</div><div class="ttdef"><b>Definition</b> <a href="conf_8hpp_source.xhtml#l00093">conf.hpp:93</a></div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -704,7 +704,7 @@ Here is the caller graph for this function:</div>
 <div class="line"><span class="lineno">  231</span>    }</div>
 <div class="line"><span class="lineno">  232</span>  }</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="_board_logic_8cpp_source.xhtml#l00120">fabomatic::BoardLogic::longTap()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_board_logic_8cpp_source.xhtml#l00134">fabomatic::BoardLogic::longTap()</a>.</p>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
@@ -854,9 +854,9 @@ Here is the caller graph for this function:</div>
 <div class="line"><span class="lineno">  126</span>  }</div>
 <div class="ttc" id="aclassfabomatic_1_1_l_c_d_wrapper_xhtml_ab3133e603ed7b0d69c52486ff8ed97fa"><div class="ttname"><a href="classfabomatic_1_1_l_c_d_wrapper.xhtml#ab3133e603ed7b0d69c52486ff8ed97fa">fabomatic::LCDWrapper::needsUpdate</a></div><div class="ttdeci">auto needsUpdate(const BoardInfo &amp;bi) const -&gt; bool</div><div class="ttdoc">Checks if the LCD buffer has changed since last write to the LCD, or forced update has been requested...</div><div class="ttdef"><b>Definition</b> <a href="_l_c_d_wrapper_8cpp_source.xhtml#l00148">LCDWrapper.cpp:148</a></div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="_l_c_d_wrapper_8cpp_source.xhtml#l00058">clear()</a>, <a class="el" href="test__logic_8cpp_source.xhtml#l00028">lcd</a>, <a class="el" href="_board_info_8hpp_source.xhtml#l00011">fabomatic::BoardInfo::mqtt_connected</a>, <a class="el" href="_board_info_8hpp_source.xhtml#l00012">fabomatic::BoardInfo::power_state</a>, and <a class="el" href="_board_info_8hpp_source.xhtml#l00014">fabomatic::BoardInfo::unresponsive</a>.</p>
+<p class="reference">References <a class="el" href="_l_c_d_wrapper_8cpp_source.xhtml#l00058">clear()</a>, <a class="el" href="test__logic_8cpp_source.xhtml#l00029">lcd</a>, <a class="el" href="_board_info_8hpp_source.xhtml#l00011">fabomatic::BoardInfo::mqtt_connected</a>, <a class="el" href="_board_info_8hpp_source.xhtml#l00012">fabomatic::BoardInfo::power_state</a>, and <a class="el" href="_board_info_8hpp_source.xhtml#l00014">fabomatic::BoardInfo::unresponsive</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="_board_logic_8cpp_source.xhtml#l00120">fabomatic::BoardLogic::longTap()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_board_logic_8cpp_source.xhtml#l00134">fabomatic::BoardLogic::longTap()</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -1392,7 +1392,7 @@ Here is the caller graph for this function:</div>
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Thu Feb 27 2025 22:22:29 for Fab-O-Matic by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
+Generated on Sun Dec 6 2026 14:24:44 for Fab-O-Matic by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
 </small></address>
 </body>
 </html>

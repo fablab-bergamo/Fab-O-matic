@@ -22,7 +22,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="fablab.jpg"/></td>
   <td id="projectalign">
-   <div id="projectname">Fab-O-Matic<span id="projectnumber">&#160;0.9</span>
+   <div id="projectname">Fab-O-Matic<span id="projectnumber">&#160;1.0</span>
    </div>
    <div id="projectbrief">RFID-based ESP32 project to control equipment in a FabLab environment</div>
   </td>
@@ -134,8 +134,8 @@ Namespaces</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="var-members" name="var-members"></a>
 Variables</h2></td></tr>
-<tr class="memitem:a6c7775af29f012f0623c8898f1998ea1" id="r_a6c7775af29f012f0623c8898f1998ea1"><td class="memItemLeft" align="right" valign="top">constexpr <a class="el" href="struct_machine_i_d.xhtml">MachineID</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacefabomatic_1_1conf_1_1default__config.xhtml#a6c7775af29f012f0623c8898f1998ea1">fabomatic::conf::default_config::machine_id</a> {1}</td></tr>
-<tr class="memdesc:a6c7775af29f012f0623c8898f1998ea1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Default <a class="el" href="struct_machine_i_d.xhtml" title="The unique machine identifier for the backend.">MachineID</a> for backend. Can be overriden through WiFi Portal config.  <br /></td></tr>
+<tr class="memitem:a6c7775af29f012f0623c8898f1998ea1" id="r_a6c7775af29f012f0623c8898f1998ea1"><td class="memItemLeft" align="right" valign="top">constexpr <a class="el" href="struct_machine_i_d.xhtml">MachineID</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacefabomatic_1_1conf_1_1default__config.xhtml#a6c7775af29f012f0623c8898f1998ea1">fabomatic::conf::default_config::machine_id</a> {<a class="el" href="struct_machine_i_d.xhtml#a4de617f7822fcb17014d381058e23446">MachineID::NOT_ASSIGNED</a>}</td></tr>
+<tr class="memdesc:a6c7775af29f012f0623c8898f1998ea1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Default <a class="el" href="struct_machine_i_d.xhtml" title="The unique machine identifier for the backend.">MachineID</a> for backend: 0 means "not configured".  <br /></td></tr>
 <tr class="separator:a6c7775af29f012f0623c8898f1998ea1"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a2a77484183bbfbb6330615405509a615" id="r_a2a77484183bbfbb6330615405509a615"><td class="memItemLeft" align="right" valign="top">constexpr std::string_view&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacefabomatic_1_1conf_1_1default__config.xhtml#a2a77484183bbfbb6330615405509a615">fabomatic::conf::default_config::machine_name</a> {&quot;MACHINE1&quot;}</td></tr>
 <tr class="memdesc:a2a77484183bbfbb6330615405509a615"><td class="mdescLeft">&#160;</td><td class="mdescRight">Default machine name for LCD. Will be overriden with Backend config data.  <br /></td></tr>
@@ -197,6 +197,9 @@ Variables</h2></td></tr>
 <tr class="memitem:a5facfa139bf1642294264da0584f4691" id="r_a5facfa139bf1642294264da0584f4691"><td class="memItemLeft" align="right" valign="top">constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacefabomatic_1_1conf_1_1debug.xhtml#a5facfa139bf1642294264da0584f4691">fabomatic::conf::debug::ENABLE_BUFFERING</a> {true}</td></tr>
 <tr class="memdesc:a5facfa139bf1642294264da0584f4691"><td class="mdescLeft">&#160;</td><td class="mdescRight">True if important MQTT messages should be saved when network is down and replayed.  <br /></td></tr>
 <tr class="separator:a5facfa139bf1642294264da0584f4691"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2e623a6c879e5eaceb0a417ba11c7d3d" id="r_a2e623a6c879e5eaceb0a417ba11c7d3d"><td class="memItemLeft" align="right" valign="top">constexpr uint16_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacefabomatic_1_1conf_1_1debug.xhtml#a2e623a6c879e5eaceb0a417ba11c7d3d">fabomatic::conf::debug::DIAG_PORT</a> {23}</td></tr>
+<tr class="memdesc:a2e623a6c879e5eaceb0a417ba11c7d3d"><td class="mdescLeft">&#160;</td><td class="mdescRight">TCP port where the board sends its status as text to whoever connects (see <a class="el" href="_diag_8hpp.xhtml">Diag.hpp</a>). Read-only and without authentication, like the rest of the local network. Set to 0 to disable.  <br /></td></tr>
+<tr class="separator:a2e623a6c879e5eaceb0a417ba11c7d3d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:afe90637457ed425b32619e181ae52a50" id="r_afe90637457ed425b32619e181ae52a50"><td class="memItemLeft" align="right" valign="top">constexpr auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacefabomatic_1_1conf_1_1buzzer.xhtml#afe90637457ed425b32619e181ae52a50">fabomatic::conf::buzzer::STANDARD_BEEP_DURATION</a> {250ms}</td></tr>
 <tr class="memdesc:afe90637457ed425b32619e181ae52a50"><td class="mdescLeft">&#160;</td><td class="mdescRight">Single beep duration, typical value 200ms. Set to 0 to disable beeps.  <br /></td></tr>
 <tr class="separator:afe90637457ed425b32619e181ae52a50"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -245,7 +248,7 @@ Variables</h2></td></tr>
 <tr class="memitem:ac26a2c6d2866b19ee035b735bdfaff54" id="r_ac26a2c6d2866b19ee035b735bdfaff54"><td class="memItemLeft" align="right" valign="top">constexpr auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacefabomatic_1_1conf_1_1mqtt.xhtml#ac26a2c6d2866b19ee035b735bdfaff54">fabomatic::conf::mqtt::PORT_NUMBER</a> {1883}</td></tr>
 <tr class="memdesc:ac26a2c6d2866b19ee035b735bdfaff54"><td class="mdescLeft">&#160;</td><td class="mdescRight">MQTT port for broker.  <br /></td></tr>
 <tr class="separator:ac26a2c6d2866b19ee035b735bdfaff54"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a013c2e367c124dfcb56f76bd4a9ad1de" id="r_a013c2e367c124dfcb56f76bd4a9ad1de"><td class="memItemLeft" align="right" valign="top">constexpr std::string_view&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacefabomatic_1_1conf_1_1mqtt.xhtml#a013c2e367c124dfcb56f76bd4a9ad1de">fabomatic::conf::mqtt::mqtt_server</a> {&quot;fabpi2.local&quot;}</td></tr>
+<tr class="memitem:a013c2e367c124dfcb56f76bd4a9ad1de" id="r_a013c2e367c124dfcb56f76bd4a9ad1de"><td class="memItemLeft" align="right" valign="top">constexpr std::string_view&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacefabomatic_1_1conf_1_1mqtt.xhtml#a013c2e367c124dfcb56f76bd4a9ad1de">fabomatic::conf::mqtt::mqtt_server</a> {&quot;FabPi2.local&quot;}</td></tr>
 <tr class="memdesc:a013c2e367c124dfcb56f76bd4a9ad1de"><td class="mdescLeft">&#160;</td><td class="mdescRight">Name of the default server for Backend. Will be resolved through mDNS.  <br /></td></tr>
 <tr class="separator:a013c2e367c124dfcb56f76bd4a9ad1de"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a27d3131c4e18f30225c9499cadb75ff4" id="r_a27d3131c4e18f30225c9499cadb75ff4"><td class="memItemLeft" align="right" valign="top">constexpr std::string_view&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacefabomatic_1_1conf_1_1mqtt.xhtml#a27d3131c4e18f30225c9499cadb75ff4">fabomatic::conf::mqtt::mqtt_switch_topic</a> {&quot;&quot;}</td></tr>
@@ -267,7 +270,7 @@ Variables</h2></td></tr>
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Thu Feb 27 2025 22:22:28 for Fab-O-Matic by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
+Generated on Sun Dec 6 2026 14:24:44 for Fab-O-Matic by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
 </small></address>
 </body>
 </html>

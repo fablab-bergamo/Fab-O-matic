@@ -22,7 +22,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="fablab.jpg"/></td>
   <td id="projectalign">
-   <div id="projectname">Fab-O-Matic<span id="projectnumber">&#160;0.9</span>
+   <div id="projectname">Fab-O-Matic<span id="projectnumber">&#160;1.0</span>
    </div>
    <div id="projectbrief">RFID-based ESP32 project to control equipment in a FabLab environment</div>
   </td>
@@ -79,6 +79,7 @@ $(function() {
 <a href="#pub-methods">Public Member Functions</a> &#124;
 <a href="#pub-static-methods">Static Public Member Functions</a> &#124;
 <a href="#pub-attribs">Public Attributes</a> &#124;
+<a href="#pub-static-attribs">Static Public Attributes</a> &#124;
 <a href="classfabomatic_1_1_m_q_t_t_interface_1_1_backend_request-members.xhtml">List of all members</a>  </div>
   <div class="headertitle"><div class="title">fabomatic::MQTTInterface::BackendRequest Class Reference</div></div>
 </div><!--header-->
@@ -91,17 +92,20 @@ $(function() {
 <div class="dynheader">
 Collaboration diagram for fabomatic::MQTTInterface::BackendRequest:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classfabomatic_1_1_m_q_t_t_interface_1_1_backend_request__coll__graph.svg" width="178" height="368"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classfabomatic_1_1_m_q_t_t_interface_1_1_backend_request__coll__graph.svg" width="255" height="504"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:ac22020a855655d13f46ea1dca2841f24" id="r_ac22020a855655d13f46ea1dca2841f24"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classfabomatic_1_1_m_q_t_t_interface_1_1_backend_request.xhtml#ac22020a855655d13f46ea1dca2841f24">BackendRequest</a> (const <a class="el" href="namespacefabomatic_1_1card.xhtml#aa36a4f716561b5c72d144ad55bc3e53b">card::uid_t</a> &amp;uid, const std::string &amp;request)</td></tr>
 <tr class="separator:ac22020a855655d13f46ea1dca2841f24"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad2536e34d9cb79d91f6687084ee5c9d2" id="r_ad2536e34d9cb79d91f6687084ee5c9d2"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classfabomatic_1_1_m_q_t_t_interface_1_1_backend_request.xhtml#ad2536e34d9cb79d91f6687084ee5c9d2">BackendRequest</a> (const std::string &amp;board_serial, <a class="el" href="struct_machine_i_d.xhtml">MachineID</a> new_machine)</td></tr>
+<tr class="separator:ad2536e34d9cb79d91f6687084ee5c9d2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 Static Public Member Functions</h2></td></tr>
 <tr class="memitem:a253ab5262807a2a19540a9a0798e34a5" id="r_a253ab5262807a2a19540a9a0798e34a5"><td class="memItemLeft" align="right" valign="top">static auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classfabomatic_1_1_m_q_t_t_interface_1_1_backend_request.xhtml#a253ab5262807a2a19540a9a0798e34a5">fromJson</a> (const JsonDocument &amp;doc) -&gt; std::optional&lt; std::unique_ptr&lt; <a class="el" href="classfabomatic_1_1_m_q_t_t_interface_1_1_backend_request.xhtml">BackendRequest</a> &gt; &gt;</td></tr>
+<tr class="memdesc:a253ab5262807a2a19540a9a0798e34a5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Decodes a request. Start and stop requests carry the card "uid"; an assign request carries the "serial" of the board it is for and its "machine_id" (1-65535).  <br /></td></tr>
 <tr class="separator:a253ab5262807a2a19540a9a0798e34a5"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
@@ -110,14 +114,26 @@ Public Attributes</h2></td></tr>
 <tr class="separator:ace4b523010d0c5c05529c6d1dc6ba06b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae53b429e1e17f68608d2da2cbf46a42b" id="r_ae53b429e1e17f68608d2da2cbf46a42b"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classfabomatic_1_1_m_q_t_t_interface_1_1_backend_request.xhtml#ae53b429e1e17f68608d2da2cbf46a42b">request_type</a></td></tr>
 <tr class="separator:ae53b429e1e17f68608d2da2cbf46a42b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac2c018ee008258fae7e96ab3c172d871" id="r_ac2c018ee008258fae7e96ab3c172d871"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classfabomatic_1_1_m_q_t_t_interface_1_1_backend_request.xhtml#ac2c018ee008258fae7e96ab3c172d871">serial</a> {&quot;&quot;}</td></tr>
+<tr class="memdesc:ac2c018ee008258fae7e96ab3c172d871"><td class="mdescLeft">&#160;</td><td class="mdescRight">Serial number of the board the request is for (assign requests only)  <br /></td></tr>
+<tr class="separator:ac2c018ee008258fae7e96ab3c172d871"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac9ec712e3aac2b714ae93ad637f7128b" id="r_ac9ec712e3aac2b714ae93ad637f7128b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="struct_machine_i_d.xhtml">MachineID</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classfabomatic_1_1_m_q_t_t_interface_1_1_backend_request.xhtml#ac9ec712e3aac2b714ae93ad637f7128b">machine_id</a> {}</td></tr>
+<tr class="memdesc:ac9ec712e3aac2b714ae93ad637f7128b"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="classfabomatic_1_1_machine.xhtml" title="Represents the FabLab machine connected to the board.">Machine</a> given to the board (assign requests only)  <br /></td></tr>
+<tr class="separator:ac9ec712e3aac2b714ae93ad637f7128b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-attribs" name="pub-static-attribs"></a>
+Static Public Attributes</h2></td></tr>
+<tr class="memitem:a1493cdeb2d28176f231d30e6e28d9ab1" id="r_a1493cdeb2d28176f231d30e6e28d9ab1"><td class="memItemLeft" align="right" valign="top">static constexpr auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classfabomatic_1_1_m_q_t_t_interface_1_1_backend_request.xhtml#a1493cdeb2d28176f231d30e6e28d9ab1">ASSIGN</a> = &quot;assign&quot;</td></tr>
+<tr class="memdesc:a1493cdeb2d28176f231d30e6e28d9ab1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Request type giving a machine to a board.  <br /></td></tr>
+<tr class="separator:a1493cdeb2d28176f231d30e6e28d9ab1"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Class for server request. </p>
 
-<p class="definition">Definition at line <a class="el" href="_m_q_t_ttypes_8hpp_source.xhtml#l00193">193</a> of file <a class="el" href="_m_q_t_ttypes_8hpp_source.xhtml">MQTTtypes.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_m_q_t_ttypes_8hpp_source.xhtml#l00194">194</a> of file <a class="el" href="_m_q_t_ttypes_8hpp_source.xhtml">MQTTtypes.hpp</a>.</p>
 </div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="ac22020a855655d13f46ea1dca2841f24" name="ac22020a855655d13f46ea1dca2841f24"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ac22020a855655d13f46ea1dca2841f24">&#9670;&#160;</a></span>BackendRequest()</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ac22020a855655d13f46ea1dca2841f24">&#9670;&#160;</a></span>BackendRequest() <span class="overload">[1/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -150,10 +166,53 @@ Public Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_m_q_t_ttypes_8hpp_source.xhtml#l00198">198</a> of file <a class="el" href="_m_q_t_ttypes_8hpp_source.xhtml">MQTTtypes.hpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  198</span>: <a class="code hl_variable" href="classfabomatic_1_1_m_q_t_t_interface_1_1_backend_request.xhtml#ace4b523010d0c5c05529c6d1dc6ba06b">requester</a>{uid}, <a class="code hl_variable" href="classfabomatic_1_1_m_q_t_t_interface_1_1_backend_request.xhtml#ae53b429e1e17f68608d2da2cbf46a42b">request_type</a>(request) {};</div>
-<div class="ttc" id="aclassfabomatic_1_1_m_q_t_t_interface_1_1_backend_request_xhtml_ace4b523010d0c5c05529c6d1dc6ba06b"><div class="ttname"><a href="classfabomatic_1_1_m_q_t_t_interface_1_1_backend_request.xhtml#ace4b523010d0c5c05529c6d1dc6ba06b">fabomatic::MQTTInterface::BackendRequest::requester</a></div><div class="ttdeci">card::uid_t requester</div><div class="ttdef"><b>Definition</b> <a href="_m_q_t_ttypes_8hpp_source.xhtml#l00196">MQTTtypes.hpp:196</a></div></div>
-<div class="ttc" id="aclassfabomatic_1_1_m_q_t_t_interface_1_1_backend_request_xhtml_ae53b429e1e17f68608d2da2cbf46a42b"><div class="ttname"><a href="classfabomatic_1_1_m_q_t_t_interface_1_1_backend_request.xhtml#ae53b429e1e17f68608d2da2cbf46a42b">fabomatic::MQTTInterface::BackendRequest::request_type</a></div><div class="ttdeci">std::string request_type</div><div class="ttdef"><b>Definition</b> <a href="_m_q_t_ttypes_8hpp_source.xhtml#l00197">MQTTtypes.hpp:197</a></div></div>
+<p class="definition">Definition at line <a class="el" href="_m_q_t_ttypes_8hpp_source.xhtml#l00207">207</a> of file <a class="el" href="_m_q_t_ttypes_8hpp_source.xhtml">MQTTtypes.hpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  207</span>: <a class="code hl_variable" href="classfabomatic_1_1_m_q_t_t_interface_1_1_backend_request.xhtml#ace4b523010d0c5c05529c6d1dc6ba06b">requester</a>{uid}, <a class="code hl_variable" href="classfabomatic_1_1_m_q_t_t_interface_1_1_backend_request.xhtml#ae53b429e1e17f68608d2da2cbf46a42b">request_type</a>(request) {};</div>
+<div class="ttc" id="aclassfabomatic_1_1_m_q_t_t_interface_1_1_backend_request_xhtml_ace4b523010d0c5c05529c6d1dc6ba06b"><div class="ttname"><a href="classfabomatic_1_1_m_q_t_t_interface_1_1_backend_request.xhtml#ace4b523010d0c5c05529c6d1dc6ba06b">fabomatic::MQTTInterface::BackendRequest::requester</a></div><div class="ttdeci">card::uid_t requester</div><div class="ttdef"><b>Definition</b> <a href="_m_q_t_ttypes_8hpp_source.xhtml#l00200">MQTTtypes.hpp:200</a></div></div>
+<div class="ttc" id="aclassfabomatic_1_1_m_q_t_t_interface_1_1_backend_request_xhtml_ae53b429e1e17f68608d2da2cbf46a42b"><div class="ttname"><a href="classfabomatic_1_1_m_q_t_t_interface_1_1_backend_request.xhtml#ae53b429e1e17f68608d2da2cbf46a42b">fabomatic::MQTTInterface::BackendRequest::request_type</a></div><div class="ttdeci">std::string request_type</div><div class="ttdef"><b>Definition</b> <a href="_m_q_t_ttypes_8hpp_source.xhtml#l00201">MQTTtypes.hpp:201</a></div></div>
+</div><!-- fragment -->
+</div>
+</div>
+<a id="ad2536e34d9cb79d91f6687084ee5c9d2" name="ad2536e34d9cb79d91f6687084ee5c9d2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad2536e34d9cb79d91f6687084ee5c9d2">&#9670;&#160;</a></span>BackendRequest() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">fabomatic::MQTTInterface::BackendRequest::BackendRequest </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;&#160;</td>
+          <td class="paramname"><em>board_serial</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_machine_i_d.xhtml">MachineID</a>&#160;</td>
+          <td class="paramname"><em>new_machine</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="_m_q_t_ttypes_8hpp_source.xhtml#l00208">208</a> of file <a class="el" href="_m_q_t_ttypes_8hpp_source.xhtml">MQTTtypes.hpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  209</span>        : <a class="code hl_variable" href="classfabomatic_1_1_m_q_t_t_interface_1_1_backend_request.xhtml#ace4b523010d0c5c05529c6d1dc6ba06b">requester</a>{<a class="code hl_variable" href="namespacefabomatic_1_1card.xhtml#a9ef4a9f5f43c63cf872a2d52a7af11cf">card::INVALID</a>}, <a class="code hl_variable" href="classfabomatic_1_1_m_q_t_t_interface_1_1_backend_request.xhtml#ae53b429e1e17f68608d2da2cbf46a42b">request_type</a>(<a class="code hl_variable" href="classfabomatic_1_1_m_q_t_t_interface_1_1_backend_request.xhtml#a1493cdeb2d28176f231d30e6e28d9ab1">ASSIGN</a>), <a class="code hl_variable" href="classfabomatic_1_1_m_q_t_t_interface_1_1_backend_request.xhtml#ac2c018ee008258fae7e96ab3c172d871">serial</a>(board_serial), <a class="code hl_variable" href="classfabomatic_1_1_m_q_t_t_interface_1_1_backend_request.xhtml#ac9ec712e3aac2b714ae93ad637f7128b">machine_id</a>(new_machine) {};</div>
+<div class="ttc" id="aclassfabomatic_1_1_m_q_t_t_interface_1_1_backend_request_xhtml_a1493cdeb2d28176f231d30e6e28d9ab1"><div class="ttname"><a href="classfabomatic_1_1_m_q_t_t_interface_1_1_backend_request.xhtml#a1493cdeb2d28176f231d30e6e28d9ab1">fabomatic::MQTTInterface::BackendRequest::ASSIGN</a></div><div class="ttdeci">static constexpr auto ASSIGN</div><div class="ttdoc">Request type giving a machine to a board.</div><div class="ttdef"><b>Definition</b> <a href="_m_q_t_ttypes_8hpp_source.xhtml#l00198">MQTTtypes.hpp:198</a></div></div>
+<div class="ttc" id="aclassfabomatic_1_1_m_q_t_t_interface_1_1_backend_request_xhtml_ac2c018ee008258fae7e96ab3c172d871"><div class="ttname"><a href="classfabomatic_1_1_m_q_t_t_interface_1_1_backend_request.xhtml#ac2c018ee008258fae7e96ab3c172d871">fabomatic::MQTTInterface::BackendRequest::serial</a></div><div class="ttdeci">std::string serial</div><div class="ttdoc">Serial number of the board the request is for (assign requests only)</div><div class="ttdef"><b>Definition</b> <a href="_m_q_t_ttypes_8hpp_source.xhtml#l00203">MQTTtypes.hpp:203</a></div></div>
+<div class="ttc" id="aclassfabomatic_1_1_m_q_t_t_interface_1_1_backend_request_xhtml_ac9ec712e3aac2b714ae93ad637f7128b"><div class="ttname"><a href="classfabomatic_1_1_m_q_t_t_interface_1_1_backend_request.xhtml#ac9ec712e3aac2b714ae93ad637f7128b">fabomatic::MQTTInterface::BackendRequest::machine_id</a></div><div class="ttdeci">MachineID machine_id</div><div class="ttdoc">Machine given to the board (assign requests only)</div><div class="ttdef"><b>Definition</b> <a href="_m_q_t_ttypes_8hpp_source.xhtml#l00205">MQTTtypes.hpp:205</a></div></div>
+<div class="ttc" id="anamespacefabomatic_1_1card_xhtml_a9ef4a9f5f43c63cf872a2d52a7af11cf"><div class="ttname"><a href="namespacefabomatic_1_1card.xhtml#a9ef4a9f5f43c63cf872a2d52a7af11cf">fabomatic::card::INVALID</a></div><div class="ttdeci">constexpr uid_t INVALID</div><div class="ttdef"><b>Definition</b> <a href="card_8hpp_source.xhtml#l00015">card.hpp:15</a></div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -182,23 +241,36 @@ Public Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
+<p>Decodes a request. Start and stop requests carry the card "uid"; an assign request carries the "serial" of the board it is for and its "machine_id" (1-65535). </p>
+
 <p class="definition">Definition at line <a class="el" href="_m_q_t_ttypes_8cpp_source.xhtml#l00152">152</a> of file <a class="el" href="_m_q_t_ttypes_8cpp_source.xhtml">MQTTtypes.cpp</a>.</p>
 <div class="fragment"><div class="line"><span class="lineno">  153</span>  {</div>
-<div class="line"><span class="lineno">  154</span>    <span class="keywordflow">if</span> (doc.containsKey(<span class="stringliteral">&quot;request_type&quot;</span>) &amp;&amp; doc.containsKey(<span class="stringliteral">&quot;uid&quot;</span>))</div>
+<div class="line"><span class="lineno">  154</span>    <span class="keywordflow">if</span> (doc.containsKey(<span class="stringliteral">&quot;request_type&quot;</span>) &amp;&amp; doc[<span class="stringliteral">&quot;request_type&quot;</span>].as&lt;std::string&gt;() == <a class="code hl_variable" href="classfabomatic_1_1_m_q_t_t_interface_1_1_backend_request.xhtml#a1493cdeb2d28176f231d30e6e28d9ab1">ASSIGN</a>)</div>
 <div class="line"><span class="lineno">  155</span>    {</div>
-<div class="line"><span class="lineno">  156</span>      <span class="keyword">const</span> <span class="keyword">auto</span> request = doc[<span class="stringliteral">&quot;request_type&quot;</span>].as&lt;std::string&gt;();</div>
-<div class="line"><span class="lineno">  157</span>      <span class="keyword">const</span> <span class="keyword">auto</span> struid = doc[<span class="stringliteral">&quot;uid&quot;</span>].as&lt;std::string&gt;();</div>
-<div class="line"><span class="lineno">  158</span>      <span class="keywordflow">return</span> std::make_unique&lt;BackendRequest&gt;(<a class="code hl_function" href="namespacefabomatic_1_1card.xhtml#a82afacacfdcde374c971a908f5b3a92d">card::str_uid</a>(struid), request);</div>
-<div class="line"><span class="lineno">  159</span>    }</div>
-<div class="line"><span class="lineno">  160</span>    ESP_LOGW(<a class="code hl_variable" href="_logging_8hpp.xhtml#a4ef5b5f197804a60836ab1e8907d8301">TAG</a>, <span class="stringliteral">&quot;Cannot decode backend request from JsonDocument&quot;</span>);</div>
-<div class="line"><span class="lineno">  161</span>    <span class="keywordflow">return</span> std::nullopt;</div>
-<div class="line"><span class="lineno">  162</span>  }</div>
+<div class="line"><span class="lineno">  156</span>      <span class="keyword">const</span> <span class="keyword">auto</span> new_id = doc[<span class="stringliteral">&quot;machine_id&quot;</span>].is&lt;<span class="keywordtype">long</span>&gt;() ? doc[<span class="stringliteral">&quot;machine_id&quot;</span>].as&lt;long&gt;() : 0L;</div>
+<div class="line"><span class="lineno">  157</span>      <span class="keywordflow">if</span> (doc[<span class="stringliteral">&quot;serial&quot;</span>].is&lt;const char *&gt;() &amp;&amp; new_id &gt; 0 &amp;&amp; new_id &lt;= UINT16_MAX)</div>
+<div class="line"><span class="lineno">  158</span>      {</div>
+<div class="line"><span class="lineno">  159</span>        <span class="keywordflow">return</span> std::make_unique&lt;BackendRequest&gt;(doc[<span class="stringliteral">&quot;serial&quot;</span>].as&lt;std::string&gt;(), <a class="code hl_struct" href="struct_machine_i_d.xhtml">MachineID</a>{<span class="keyword">static_cast&lt;</span>uint16_t<span class="keyword">&gt;</span>(new_id)});</div>
+<div class="line"><span class="lineno">  160</span>      }</div>
+<div class="line"><span class="lineno">  161</span>      ESP_LOGW(<a class="code hl_variable" href="_logging_8hpp.xhtml#a4ef5b5f197804a60836ab1e8907d8301">TAG</a>, <span class="stringliteral">&quot;Assign request without a serial number or a valid machine ID&quot;</span>);</div>
+<div class="line"><span class="lineno">  162</span>      <span class="keywordflow">return</span> std::nullopt;</div>
+<div class="line"><span class="lineno">  163</span>    }</div>
+<div class="line"><span class="lineno">  164</span>    <span class="keywordflow">if</span> (doc.containsKey(<span class="stringliteral">&quot;request_type&quot;</span>) &amp;&amp; doc.containsKey(<span class="stringliteral">&quot;uid&quot;</span>))</div>
+<div class="line"><span class="lineno">  165</span>    {</div>
+<div class="line"><span class="lineno">  166</span>      <span class="keyword">const</span> <span class="keyword">auto</span> request = doc[<span class="stringliteral">&quot;request_type&quot;</span>].as&lt;std::string&gt;();</div>
+<div class="line"><span class="lineno">  167</span>      <span class="keyword">const</span> <span class="keyword">auto</span> struid = doc[<span class="stringliteral">&quot;uid&quot;</span>].as&lt;std::string&gt;();</div>
+<div class="line"><span class="lineno">  168</span>      <span class="keywordflow">return</span> std::make_unique&lt;BackendRequest&gt;(<a class="code hl_function" href="namespacefabomatic_1_1card.xhtml#a82afacacfdcde374c971a908f5b3a92d">card::str_uid</a>(struid), request);</div>
+<div class="line"><span class="lineno">  169</span>    }</div>
+<div class="line"><span class="lineno">  170</span>    ESP_LOGW(<a class="code hl_variable" href="_logging_8hpp.xhtml#a4ef5b5f197804a60836ab1e8907d8301">TAG</a>, <span class="stringliteral">&quot;Cannot decode backend request from JsonDocument&quot;</span>);</div>
+<div class="line"><span class="lineno">  171</span>    <span class="keywordflow">return</span> std::nullopt;</div>
+<div class="line"><span class="lineno">  172</span>  }</div>
 <div class="ttc" id="a_logging_8hpp_xhtml_a4ef5b5f197804a60836ab1e8907d8301"><div class="ttname"><a href="_logging_8hpp.xhtml#a4ef5b5f197804a60836ab1e8907d8301">TAG</a></div><div class="ttdeci">static const char *const TAG</div><div class="ttdef"><b>Definition</b> <a href="_logging_8hpp_source.xhtml#l00009">Logging.hpp:9</a></div></div>
 <div class="ttc" id="anamespacefabomatic_1_1card_xhtml_a82afacacfdcde374c971a908f5b3a92d"><div class="ttname"><a href="namespacefabomatic_1_1card.xhtml#a82afacacfdcde374c971a908f5b3a92d">fabomatic::card::str_uid</a></div><div class="ttdeci">auto str_uid(const std::string &amp;str) -&gt; card::uid_t</div><div class="ttdoc">Returns an UID from its string representation.</div><div class="ttdef"><b>Definition</b> <a href="card_8hpp_source.xhtml#l00039">card.hpp:39</a></div></div>
+<div class="ttc" id="astruct_machine_i_d_xhtml"><div class="ttname"><a href="struct_machine_i_d.xhtml">MachineID</a></div><div class="ttdoc">The unique machine identifier for the backend.</div><div class="ttdef"><b>Definition</b> <a href="_machine_i_d_8hpp_source.xhtml#l00019">MachineID.hpp:20</a></div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="card_8hpp_source.xhtml#l00039">fabomatic::card::str_uid()</a>, and <a class="el" href="_logging_8hpp_source.xhtml#l00009">TAG</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="_fab_backend_8cpp_source.xhtml#l00718">fabomatic::FabBackend::checkBackendRequest()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_fab_backend_8cpp_source.xhtml#l00772">fabomatic::FabBackend::checkBackendRequest()</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -213,6 +285,53 @@ Here is the caller graph for this function:</div>
 </div>
 </div>
 <h2 class="groupheader">Member Data Documentation</h2>
+<a id="a1493cdeb2d28176f231d30e6e28d9ab1" name="a1493cdeb2d28176f231d30e6e28d9ab1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1493cdeb2d28176f231d30e6e28d9ab1">&#9670;&#160;</a></span>ASSIGN</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">constexpr auto fabomatic::MQTTInterface::BackendRequest::ASSIGN = &quot;assign&quot;</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Request type giving a machine to a board. </p>
+
+<p class="definition">Definition at line <a class="el" href="_m_q_t_ttypes_8hpp_source.xhtml#l00198">198</a> of file <a class="el" href="_m_q_t_ttypes_8hpp_source.xhtml">MQTTtypes.hpp</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="_board_logic_8cpp_source.xhtml#l00732">fabomatic::BoardLogic::processBackendRequests()</a>.</p>
+
+</div>
+</div>
+<a id="ac9ec712e3aac2b714ae93ad637f7128b" name="ac9ec712e3aac2b714ae93ad637f7128b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac9ec712e3aac2b714ae93ad637f7128b">&#9670;&#160;</a></span>machine_id</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_machine_i_d.xhtml">MachineID</a> fabomatic::MQTTInterface::BackendRequest::machine_id {}</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p><a class="el" href="classfabomatic_1_1_machine.xhtml" title="Represents the FabLab machine connected to the board.">Machine</a> given to the board (assign requests only) </p>
+
+<p class="definition">Definition at line <a class="el" href="_m_q_t_ttypes_8hpp_source.xhtml#l00205">205</a> of file <a class="el" href="_m_q_t_ttypes_8hpp_source.xhtml">MQTTtypes.hpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  205</span>{};</div>
+</div><!-- fragment -->
+</div>
+</div>
 <a id="ae53b429e1e17f68608d2da2cbf46a42b" name="ae53b429e1e17f68608d2da2cbf46a42b"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ae53b429e1e17f68608d2da2cbf46a42b">&#9670;&#160;</a></span>request_type</h2>
 
@@ -225,7 +344,7 @@ Here is the caller graph for this function:</div>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_m_q_t_ttypes_8hpp_source.xhtml#l00197">197</a> of file <a class="el" href="_m_q_t_ttypes_8hpp_source.xhtml">MQTTtypes.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_m_q_t_ttypes_8hpp_source.xhtml#l00201">201</a> of file <a class="el" href="_m_q_t_ttypes_8hpp_source.xhtml">MQTTtypes.hpp</a>.</p>
 
 </div>
 </div>
@@ -241,8 +360,27 @@ Here is the caller graph for this function:</div>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_m_q_t_ttypes_8hpp_source.xhtml#l00196">196</a> of file <a class="el" href="_m_q_t_ttypes_8hpp_source.xhtml">MQTTtypes.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_m_q_t_ttypes_8hpp_source.xhtml#l00200">200</a> of file <a class="el" href="_m_q_t_ttypes_8hpp_source.xhtml">MQTTtypes.hpp</a>.</p>
 
+</div>
+</div>
+<a id="ac2c018ee008258fae7e96ab3c172d871" name="ac2c018ee008258fae7e96ab3c172d871"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac2c018ee008258fae7e96ab3c172d871">&#9670;&#160;</a></span>serial</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string fabomatic::MQTTInterface::BackendRequest::serial {&quot;&quot;}</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Serial number of the board the request is for (assign requests only) </p>
+
+<p class="definition">Definition at line <a class="el" href="_m_q_t_ttypes_8hpp_source.xhtml#l00203">203</a> of file <a class="el" href="_m_q_t_ttypes_8hpp_source.xhtml">MQTTtypes.hpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  203</span>{<span class="stringliteral">&quot;&quot;</span>};</div>
+</div><!-- fragment -->
 </div>
 </div>
 <hr/>The documentation for this class was generated from the following files:<ul>
@@ -252,7 +390,7 @@ Here is the caller graph for this function:</div>
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Thu Feb 27 2025 22:22:29 for Fab-O-Matic by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
+Generated on Sun Dec 6 2026 14:24:44 for Fab-O-Matic by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
 </small></address>
 </body>
 </html>

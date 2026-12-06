@@ -22,7 +22,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="fablab.jpg"/></td>
   <td id="projectalign">
-   <div id="projectname">Fab-O-Matic<span id="projectnumber">&#160;0.9</span>
+   <div id="projectname">Fab-O-Matic<span id="projectnumber">&#160;1.0</span>
    </div>
    <div id="projectbrief">RFID-based ESP32 project to control equipment in a FabLab environment</div>
   </td>
@@ -142,7 +142,7 @@ Private Member Functions</h2></td></tr>
 Private Attributes</h2></td></tr>
 <tr class="memitem:a919ba03da1573ff5cebabd976a55aea1" id="r_a919ba03da1573ff5cebabd976a55aea1"><td class="memItemLeft" align="right" valign="top">std::optional&lt; <a class="el" href="namespacefabomatic_1_1card.xhtml#aa36a4f716561b5c72d144ad55bc3e53b">card::uid_t</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classfabomatic_1_1_mock_mrfc522.xhtml#a919ba03da1573ff5cebabd976a55aea1">uid</a> {std::nullopt}</td></tr>
 <tr class="separator:a919ba03da1573ff5cebabd976a55aea1"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a951c3fdef17b818dfc33e2b3f2b1a17f" id="r_a951c3fdef17b818dfc33e2b3f2b1a17f"><td class="memItemLeft" align="right" valign="top">std::optional&lt; <a class="el" href="namespacefabomatic_1_1_tasks.xhtml#a1d9dcfdb65c00f111ebd0466763955b1">Tasks::time_point</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classfabomatic_1_1_mock_mrfc522.xhtml#a951c3fdef17b818dfc33e2b3f2b1a17f">stop_uid_simulate_time</a> {std::nullopt}</td></tr>
+<tr class="memitem:a951c3fdef17b818dfc33e2b3f2b1a17f" id="r_a951c3fdef17b818dfc33e2b3f2b1a17f"><td class="memItemLeft" align="right" valign="top">std::optional&lt; <a class="el" href="namespacefabomatic_1_1_tasks.xhtml#a80735d43765b812687a4059a4231be28">Tasks::time_point</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classfabomatic_1_1_mock_mrfc522.xhtml#a951c3fdef17b818dfc33e2b3f2b1a17f">stop_uid_simulate_time</a> {std::nullopt}</td></tr>
 <tr class="separator:a951c3fdef17b818dfc33e2b3f2b1a17f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
@@ -208,9 +208,9 @@ Private Attributes</h2></td></tr>
 <div class="line"><span class="lineno">   19</span>  }</div>
 <div class="ttc" id="aclassfabomatic_1_1_mock_mrfc522_xhtml_a919ba03da1573ff5cebabd976a55aea1"><div class="ttname"><a href="classfabomatic_1_1_mock_mrfc522.xhtml#a919ba03da1573ff5cebabd976a55aea1">fabomatic::MockMrfc522::uid</a></div><div class="ttdeci">std::optional&lt; card::uid_t &gt; uid</div><div class="ttdef"><b>Definition</b> <a href="_mock_mrfc522_8hpp_source.xhtml#l00022">MockMrfc522.hpp:22</a></div></div>
 <div class="ttc" id="aclassfabomatic_1_1_mock_mrfc522_xhtml_a920d2c5f7680ea063bbb2f103696259a"><div class="ttname"><a href="classfabomatic_1_1_mock_mrfc522.xhtml#a920d2c5f7680ea063bbb2f103696259a">fabomatic::MockMrfc522::getSimulatedUid</a></div><div class="ttdeci">std::optional&lt; card::uid_t &gt; getSimulatedUid() const</div><div class="ttdef"><b>Definition</b> <a href="_mock_mrfc522_8cpp_source.xhtml#l00063">MockMrfc522.cpp:63</a></div></div>
-<div class="ttc" id="anamespacefabomatic_1_1card_xhtml_a9a05432556bd8ae825f9adaab9ee8492"><div class="ttname"><a href="namespacefabomatic_1_1card.xhtml#a9a05432556bd8ae825f9adaab9ee8492">fabomatic::card::to_array</a></div><div class="ttdeci">constexpr auto to_array(const uid_t uid) -&gt; const std::array&lt; uint8_t, conf::rfid_tags::UID_BYTE_LEN &gt;</div><div class="ttdoc">Converts a UID from an array of bytes to a number.</div><div class="ttdef"><b>Definition</b> <a href="card_8hpp_source.xhtml#l00069">card.hpp:69</a></div></div>
+<div class="ttc" id="anamespacefabomatic_1_1card_xhtml_a9a05432556bd8ae825f9adaab9ee8492"><div class="ttname"><a href="namespacefabomatic_1_1card.xhtml#a9a05432556bd8ae825f9adaab9ee8492">fabomatic::card::to_array</a></div><div class="ttdeci">constexpr auto to_array(const uid_t uid) -&gt; const std::array&lt; uint8_t, conf::rfid_tags::UID_BYTE_LEN &gt;</div><div class="ttdoc">Converts a UID from an array of bytes to a number.</div><div class="ttdef"><b>Definition</b> <a href="card_8hpp_source.xhtml#l00072">card.hpp:72</a></div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="_mock_mrfc522_8cpp_source.xhtml#l00063">getSimulatedUid()</a>, <a class="el" href="_mock_mrfc522_8hpp_source.xhtml#l00030">fabomatic::MockMrfc522::UidDriver::size</a>, <a class="el" href="card_8hpp_source.xhtml#l00069">fabomatic::card::to_array()</a>, and <a class="el" href="_mock_mrfc522_8hpp_source.xhtml#l00022">uid</a>.</p>
+<p class="reference">References <a class="el" href="_mock_mrfc522_8cpp_source.xhtml#l00063">getSimulatedUid()</a>, <a class="el" href="_mock_mrfc522_8hpp_source.xhtml#l00030">fabomatic::MockMrfc522::UidDriver::size</a>, <a class="el" href="card_8hpp_source.xhtml#l00072">fabomatic::card::to_array()</a>, and <a class="el" href="_mock_mrfc522_8hpp_source.xhtml#l00022">uid</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -251,9 +251,9 @@ Here is the call graph for this function:</div>
 <div class="line"><span class="lineno">   69</span>    <span class="keywordflow">return</span> <a class="code hl_variable" href="classfabomatic_1_1_mock_mrfc522.xhtml#a919ba03da1573ff5cebabd976a55aea1">uid</a>;</div>
 <div class="line"><span class="lineno">   70</span>  }</div>
 <div class="ttc" id="aclassfabomatic_1_1_mock_mrfc522_xhtml_a951c3fdef17b818dfc33e2b3f2b1a17f"><div class="ttname"><a href="classfabomatic_1_1_mock_mrfc522.xhtml#a951c3fdef17b818dfc33e2b3f2b1a17f">fabomatic::MockMrfc522::stop_uid_simulate_time</a></div><div class="ttdeci">std::optional&lt; Tasks::time_point &gt; stop_uid_simulate_time</div><div class="ttdef"><b>Definition</b> <a href="_mock_mrfc522_8hpp_source.xhtml#l00023">MockMrfc522.hpp:23</a></div></div>
-<div class="ttc" id="anamespacefabomatic_1_1_tasks_xhtml_adc67d1313c6695d813feb935eafdaf60"><div class="ttname"><a href="namespacefabomatic_1_1_tasks.xhtml#adc67d1313c6695d813feb935eafdaf60">fabomatic::Tasks::arduinoNow</a></div><div class="ttdeci">auto arduinoNow() -&gt; const time_point</div><div class="ttdef"><b>Definition</b> <a href="_tasks_8hpp_source.xhtml#l00017">Tasks.hpp:17</a></div></div>
+<div class="ttc" id="anamespacefabomatic_1_1_tasks_xhtml_adc67d1313c6695d813feb935eafdaf60"><div class="ttname"><a href="namespacefabomatic_1_1_tasks.xhtml#adc67d1313c6695d813feb935eafdaf60">fabomatic::Tasks::arduinoNow</a></div><div class="ttdeci">auto arduinoNow() -&gt; const time_point</div><div class="ttdef"><b>Definition</b> <a href="_tasks_8hpp_source.xhtml#l00016">Tasks.hpp:16</a></div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="_tasks_8hpp_source.xhtml#l00017">fabomatic::Tasks::arduinoNow()</a>, <a class="el" href="_mock_mrfc522_8hpp_source.xhtml#l00023">stop_uid_simulate_time</a>, and <a class="el" href="_mock_mrfc522_8hpp_source.xhtml#l00022">uid</a>.</p>
+<p class="reference">References <a class="el" href="_tasks_8hpp_source.xhtml#l00016">fabomatic::Tasks::arduinoNow()</a>, <a class="el" href="_mock_mrfc522_8hpp_source.xhtml#l00023">stop_uid_simulate_time</a>, and <a class="el" href="_mock_mrfc522_8hpp_source.xhtml#l00022">uid</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="_mock_mrfc522_8cpp_source.xhtml#l00008">getDriverUid()</a>.</p>
 <div class="dynheader">
@@ -518,7 +518,7 @@ Here is the caller graph for this function:</div>
 <div class="line"><span class="lineno">   54</span>    }</div>
 <div class="line"><span class="lineno">   55</span>  }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="_tasks_8hpp_source.xhtml#l00017">fabomatic::Tasks::arduinoNow()</a>.</p>
+<p class="reference">References <a class="el" href="_tasks_8hpp_source.xhtml#l00016">fabomatic::Tasks::arduinoNow()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="test__common_8cpp_source.xhtml#l00020">fabomatic::tests::simulate_rfid_card()</a>.</p>
 <div class="dynheader">
@@ -569,7 +569,7 @@ Here is the caller graph for this function:</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">std::optional&lt;<a class="el" href="namespacefabomatic_1_1_tasks.xhtml#a1d9dcfdb65c00f111ebd0466763955b1">Tasks::time_point</a>&gt; fabomatic::MockMrfc522::stop_uid_simulate_time {std::nullopt}</td>
+          <td class="memname">std::optional&lt;<a class="el" href="namespacefabomatic_1_1_tasks.xhtml#a80735d43765b812687a4059a4231be28">Tasks::time_point</a>&gt; fabomatic::MockMrfc522::stop_uid_simulate_time {std::nullopt}</td>
         </tr>
       </table>
   </td>
@@ -620,7 +620,7 @@ Here is the caller graph for this function:</div>
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Thu Feb 27 2025 22:22:29 for Fab-O-Matic by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
+Generated on Sun Dec 6 2026 14:24:44 for Fab-O-Matic by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
 </small></address>
 </body>
 </html>

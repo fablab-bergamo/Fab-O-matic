@@ -22,7 +22,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="fablab.jpg"/></td>
   <td id="projectalign">
-   <div id="projectname">Fab-O-Matic<span id="projectnumber">&#160;0.9</span>
+   <div id="projectname">Fab-O-Matic<span id="projectnumber">&#160;1.0</span>
    </div>
    <div id="projectbrief">RFID-based ESP32 project to control equipment in a FabLab environment</div>
   </td>
@@ -89,6 +89,7 @@ $(function() {
 <li>DEFAULT_GRACE_PERIOD&#160;:&#160;<a class="el" href="namespacefabomatic_1_1conf_1_1machine.xhtml#ae8241f637717805c02c092b26b3e5091">fabomatic::conf::machine</a></li>
 <li>DELAY_BETWEEN_BEEPS&#160;:&#160;<a class="el" href="namespacefabomatic_1_1conf_1_1machine.xhtml#ac26edc4054f82d62fbd295e185c77a0d">fabomatic::conf::machine</a></li>
 <li>DELAY_BETWEEN_SWEEPS&#160;:&#160;<a class="el" href="namespacefabomatic_1_1conf_1_1machine.xhtml#a631ccc042adb96b1102806b117093a32">fabomatic::conf::machine</a></li>
+<li>DIAG_PORT&#160;:&#160;<a class="el" href="namespacefabomatic_1_1conf_1_1debug.xhtml#a2e623a6c879e5eaceb0a417ba11c7d3d">fabomatic::conf::debug</a></li>
 </ul>
 
 
@@ -111,6 +112,7 @@ $(function() {
 
 <h3><a id="index_h" name="index_h"></a>- h -</h3><ul>
 <li>hostname&#160;:&#160;<a class="el" href="namespacefabomatic_1_1conf_1_1default__config.xhtml#a06a2e55e21f4c48fd522df25b1540570">fabomatic::conf::default_config</a></li>
+<li>hw_ok&#160;:&#160;<a class="el" href="namespacefabomatic_1_1_diag_1_1anonymous__namespace_02_diag_8cpp_03.xhtml#a472a707456658dc220225a022835301e">fabomatic::Diag::anonymous_namespace{Diag.cpp}</a></li>
 </ul>
 
 
@@ -155,6 +157,7 @@ $(function() {
 
 <h3><a id="index_o" name="index_o"></a>- o -</h3><ul>
 <li>original&#160;:&#160;<a class="el" href="namespacefabomatic_1_1tests.xhtml#a159f700a4f413190a0fd5eaa878b2cdd">fabomatic::tests</a></li>
+<li>ota_password&#160;:&#160;<a class="el" href="namespacefabomatic_1_1secrets_1_1credentials.xhtml#a0282b9a867c1416a72803d118d8f4be6">fabomatic::secrets::credentials</a></li>
 </ul>
 
 
@@ -204,6 +207,7 @@ $(function() {
 <li>S_MACHINE_MAINTENANCE&#160;:&#160;<a class="el" href="namespacefabomatic_1_1strings_1_1en___u_s.xhtml#a9088f26815225d4b8afd08dbcfe30c51">fabomatic::strings::en_US</a>, <a class="el" href="namespacefabomatic_1_1strings_1_1it___i_t.xhtml#a5d9ff746530bc219848dec5402d49b68">fabomatic::strings::it_IT</a></li>
 <li>S_MAINTENANCE_REGISTERED_1&#160;:&#160;<a class="el" href="namespacefabomatic_1_1strings_1_1en___u_s.xhtml#ab1f7a9d5cef2cda3205dfcd81a20c455">fabomatic::strings::en_US</a>, <a class="el" href="namespacefabomatic_1_1strings_1_1it___i_t.xhtml#afd94f2285bc6475436b4b2a4bd75e68c">fabomatic::strings::it_IT</a></li>
 <li>S_MAINTENANCE_REGISTERED_2&#160;:&#160;<a class="el" href="namespacefabomatic_1_1strings_1_1en___u_s.xhtml#a677d23378a027bc9b590d1d762d6af67">fabomatic::strings::en_US</a>, <a class="el" href="namespacefabomatic_1_1strings_1_1it___i_t.xhtml#a339507587fd6ad9603e71fcdf38e48c2">fabomatic::strings::it_IT</a></li>
+<li>S_NOT_CONFIGURED&#160;:&#160;<a class="el" href="namespacefabomatic_1_1strings_1_1en___u_s.xhtml#ae995531690bc470d0075f8400bae2be4">fabomatic::strings::en_US</a>, <a class="el" href="namespacefabomatic_1_1strings_1_1it___i_t.xhtml#a8e2b17f8cae602aad6b804973772cca8">fabomatic::strings::it_IT</a></li>
 <li>S_OFFLINE_MODE&#160;:&#160;<a class="el" href="namespacefabomatic_1_1strings_1_1en___u_s.xhtml#a2473925d61452a5a2b650d826e992cd8">fabomatic::strings::en_US</a>, <a class="el" href="namespacefabomatic_1_1strings_1_1it___i_t.xhtml#a2cf759fcc7335e2b057030c33004918a">fabomatic::strings::it_IT</a></li>
 <li>S_OPEN_PORTAL&#160;:&#160;<a class="el" href="namespacefabomatic_1_1strings_1_1en___u_s.xhtml#a830a1122a867035c39e2e018c2b479a0">fabomatic::strings::en_US</a>, <a class="el" href="namespacefabomatic_1_1strings_1_1it___i_t.xhtml#af0cc934a41d5b67c879b803894bbbdea">fabomatic::strings::it_IT</a></li>
 <li>S_OTA_ERROR&#160;:&#160;<a class="el" href="namespacefabomatic_1_1strings_1_1en___u_s.xhtml#ab3a89d41490d3260f4918050b538f5a5">fabomatic::strings::en_US</a>, <a class="el" href="namespacefabomatic_1_1strings_1_1it___i_t.xhtml#ae52e2e9a0e80031e33a6d99ff9fc1923">fabomatic::strings::it_IT</a></li>
@@ -211,6 +215,7 @@ $(function() {
 <li>S_PORTAL_SUCCESS&#160;:&#160;<a class="el" href="namespacefabomatic_1_1strings_1_1en___u_s.xhtml#a8d4e708c7ce15b5227c5862d35137621">fabomatic::strings::en_US</a>, <a class="el" href="namespacefabomatic_1_1strings_1_1it___i_t.xhtml#a1a403e266c3b24ad6abbb8e2e82bb6fc">fabomatic::strings::it_IT</a></li>
 <li>S_PROMPT_MAINTENANCE_1&#160;:&#160;<a class="el" href="namespacefabomatic_1_1strings_1_1en___u_s.xhtml#a2e5044124cb4b78f04d962a8aa25e6e9">fabomatic::strings::en_US</a>, <a class="el" href="namespacefabomatic_1_1strings_1_1it___i_t.xhtml#a3f5b2f980a8fcca442229eff0173bd09">fabomatic::strings::it_IT</a></li>
 <li>S_PROMPT_MAINTENANCE_2&#160;:&#160;<a class="el" href="namespacefabomatic_1_1strings_1_1en___u_s.xhtml#a7d97695ec6289f9d8d239fe98b97a3c4">fabomatic::strings::en_US</a>, <a class="el" href="namespacefabomatic_1_1strings_1_1it___i_t.xhtml#a3e57065150f52c4cf2f0fede1600eb5b">fabomatic::strings::it_IT</a></li>
+<li>S_SERIAL_PREFIX&#160;:&#160;<a class="el" href="namespacefabomatic_1_1strings_1_1en___u_s.xhtml#ac91fb9df53737e6f662ef0f0f1eff753">fabomatic::strings::en_US</a>, <a class="el" href="namespacefabomatic_1_1strings_1_1it___i_t.xhtml#afa9d7d7733a71191c7183c100cec9495">fabomatic::strings::it_IT</a></li>
 <li>S_SHUTTING_DOWN&#160;:&#160;<a class="el" href="namespacefabomatic_1_1strings_1_1en___u_s.xhtml#aca654b8ba31f1f08e4f1c14d8963f46f">fabomatic::strings::en_US</a>, <a class="el" href="namespacefabomatic_1_1strings_1_1it___i_t.xhtml#a8070dd067053d49e75d471c11e3ce3d1">fabomatic::strings::it_IT</a></li>
 <li>S_START_USE&#160;:&#160;<a class="el" href="namespacefabomatic_1_1strings_1_1en___u_s.xhtml#ac02072b996ff66bb6aa318b20d126541">fabomatic::strings::en_US</a>, <a class="el" href="namespacefabomatic_1_1strings_1_1it___i_t.xhtml#a0810d697b87228ddb64e02c9c4ba1372">fabomatic::strings::it_IT</a></li>
 <li>S_USED_BY&#160;:&#160;<a class="el" href="namespacefabomatic_1_1strings_1_1en___u_s.xhtml#a7079e621d51f00db880aeeb4983c1231">fabomatic::strings::en_US</a>, <a class="el" href="namespacefabomatic_1_1strings_1_1it___i_t.xhtml#a84efae77719fd7f0f71242ad35fa3497">fabomatic::strings::it_IT</a></li>
@@ -219,11 +224,12 @@ $(function() {
 <li>S_WORKING&#160;:&#160;<a class="el" href="namespacefabomatic_1_1strings_1_1en___u_s.xhtml#a81af7dda5ddbb10ce85119b434a72eff">fabomatic::strings::en_US</a>, <a class="el" href="namespacefabomatic_1_1strings_1_1it___i_t.xhtml#a430cd4878c82e424eb8fe1a6499fa463">fabomatic::strings::it_IT</a></li>
 <li>scheduler&#160;:&#160;<a class="el" href="namespacefabomatic_1_1_board.xhtml#af9268221ea7bfdcc46c3862fa7996d3d">fabomatic::Board</a>, <a class="el" href="namespacefabomatic_1_1tests.xhtml#a4b0bffffbaa955b708c5812416ba2b6d">fabomatic::tests</a></li>
 <li>SERIAL_SPEED_BDS&#160;:&#160;<a class="el" href="namespacefabomatic_1_1conf_1_1debug.xhtml#ab2258714682f41918b9ee0d19535b9ad">fabomatic::conf::debug</a></li>
-<li>server&#160;:&#160;<a class="el" href="namespacefabomatic_1_1_board.xhtml#a57517d1e4e586f81a847e56fc92678bc">fabomatic::Board</a></li>
+<li>server&#160;:&#160;<a class="el" href="namespacefabomatic_1_1_diag_1_1anonymous__namespace_02_diag_8cpp_03.xhtml#afb1f52335cf266276e5a1bdbed0c2d36">fabomatic::Diag::anonymous_namespace{Diag.cpp}</a></li>
 <li>SHORT_MESSAGE_DELAY&#160;:&#160;<a class="el" href="namespacefabomatic_1_1conf_1_1lcd.xhtml#a4ccf8844fd20c9c331edcca4bbaf231f">fabomatic::conf::lcd</a></li>
 <li>shouldSaveConfig&#160;:&#160;<a class="el" href="namespacefabomatic.xhtml#a52ae622725c801d2f8d66840738bc5f8">fabomatic</a></li>
 <li>ssid&#160;:&#160;<a class="el" href="namespacefabomatic_1_1secrets_1_1credentials.xhtml#a0bde49c93ba98b9750a9e47c70ee028e">fabomatic::secrets::credentials</a></li>
 <li>STANDARD_BEEP_DURATION&#160;:&#160;<a class="el" href="namespacefabomatic_1_1conf_1_1buzzer.xhtml#afe90637457ed425b32619e181ae52a50">fabomatic::conf::buzzer</a></li>
+<li>started_ms&#160;:&#160;<a class="el" href="namespacefabomatic_1_1_diag_1_1anonymous__namespace_02_diag_8cpp_03.xhtml#a86d900d363dfb7f07fbb692594f15c44">fabomatic::Diag::anonymous_namespace{Diag.cpp}</a></li>
 <li>STR_MAX_LENGTH&#160;:&#160;<a class="el" href="namespacefabomatic_1_1conf_1_1common.xhtml#adbab6b12354a0649d0cba156900d9bfb">fabomatic::conf::common</a></li>
 </ul>
 
@@ -235,19 +241,19 @@ $(function() {
 <li>t4&#160;:&#160;<a class="el" href="namespacefabomatic_1_1tests.xhtml#af8a8ce64acab16055eb3a994dfbe6d33">fabomatic::tests</a></li>
 <li>t5&#160;:&#160;<a class="el" href="namespacefabomatic_1_1tests.xhtml#a2a7b41334e2a6684e389f6204da0305a">fabomatic::tests</a></li>
 <li>t6&#160;:&#160;<a class="el" href="namespacefabomatic_1_1tests.xhtml#a9a8176cc8103382324e4d067a4d0613d">fabomatic::tests</a></li>
-<li>t_alive&#160;:&#160;<a class="el" href="namespacefabomatic.xhtml#a836ff5da9f16608b37915998ed449bf1">fabomatic</a></li>
-<li>t_led&#160;:&#160;<a class="el" href="namespacefabomatic.xhtml#a71064bb1692b34bdb1af73d9205f6826">fabomatic</a></li>
-<li>t_log&#160;:&#160;<a class="el" href="namespacefabomatic.xhtml#ac30e3c9218c5d2581599acae8cafbd35">fabomatic</a></li>
-<li>t_mqtt&#160;:&#160;<a class="el" href="namespacefabomatic.xhtml#a3afd4c8a229766158a4c701858f83bf3">fabomatic</a></li>
-<li>t_network&#160;:&#160;<a class="el" href="namespacefabomatic.xhtml#a62825a5ee62275ecf8035dbfe04c03b6">fabomatic</a></li>
-<li>t_powoff&#160;:&#160;<a class="el" href="namespacefabomatic.xhtml#a20cee87876cf5e777603e330941c5bb4">fabomatic</a></li>
-<li>t_rfid&#160;:&#160;<a class="el" href="namespacefabomatic.xhtml#af6df743788c6d2eb908bcee7dcdff7c9">fabomatic</a></li>
-<li>t_rst&#160;:&#160;<a class="el" href="namespacefabomatic.xhtml#ae69308e67934372b46ed0cffa869c6b0">fabomatic</a></li>
-<li>t_test&#160;:&#160;<a class="el" href="namespacefabomatic.xhtml#a12f86cb8f59298f8d7cc75d25786870c">fabomatic</a></li>
-<li>t_warn&#160;:&#160;<a class="el" href="namespacefabomatic.xhtml#ac5ad3332f56bc0f3e5e7a18650f7f9a4">fabomatic</a></li>
+<li>t_alive&#160;:&#160;<a class="el" href="namespacefabomatic.xhtml#aeee7e6f929c24f1abf901268a012f298">fabomatic</a></li>
+<li>t_led&#160;:&#160;<a class="el" href="namespacefabomatic.xhtml#a25d426c5acb38026bd6aa338bf709647">fabomatic</a></li>
+<li>t_log&#160;:&#160;<a class="el" href="namespacefabomatic.xhtml#af8c9a481a0a65b64c85a9055ae328216">fabomatic</a></li>
+<li>t_mqtt&#160;:&#160;<a class="el" href="namespacefabomatic.xhtml#a6ca066f84d5010337d520f639cf85d5c">fabomatic</a></li>
+<li>t_network&#160;:&#160;<a class="el" href="namespacefabomatic.xhtml#a0fb989f818552094f553c46207d32b06">fabomatic</a></li>
+<li>t_powoff&#160;:&#160;<a class="el" href="namespacefabomatic.xhtml#a79d432974c6ff323c85080ff77a55458">fabomatic</a></li>
+<li>t_rfid&#160;:&#160;<a class="el" href="namespacefabomatic.xhtml#a1bb6e0fe6c3217140648aa323702658c">fabomatic</a></li>
+<li>t_rst&#160;:&#160;<a class="el" href="namespacefabomatic.xhtml#a59a9cebd3a4b33c4b9d0a0d4fb77235a">fabomatic</a></li>
+<li>t_test&#160;:&#160;<a class="el" href="namespacefabomatic.xhtml#aac5602cd6197577ff80f117f2c537587">fabomatic</a></li>
+<li>t_warn&#160;:&#160;<a class="el" href="namespacefabomatic.xhtml#a3fbbb401d12e32f0ecfaa9ed035c7966">fabomatic</a></li>
 <li>t_wdg&#160;:&#160;<a class="el" href="namespacefabomatic.xhtml#af362107d1aa514249d971e686c01abdd">fabomatic</a></li>
 <li>task_counter&#160;:&#160;<a class="el" href="namespacefabomatic_1_1tests.xhtml#ae44a848faed425990c1a0e33a85c587c">fabomatic::tests</a></li>
-<li>tasks&#160;:&#160;<a class="el" href="namespacefabomatic_1_1tests.xhtml#ad0120073d4ac1eb75d3f13dd4c3e9341">fabomatic::tests</a></li>
+<li>tasks&#160;:&#160;<a class="el" href="namespacefabomatic_1_1_diag_1_1anonymous__namespace_02_diag_8cpp_03.xhtml#a5ca455fe137805b380b68eaac01dd232">fabomatic::Diag::anonymous_namespace{Diag.cpp}</a>, <a class="el" href="namespacefabomatic_1_1tests.xhtml#ad0120073d4ac1eb75d3f13dd4c3e9341">fabomatic::tests</a></li>
 <li>tasks_status&#160;:&#160;<a class="el" href="namespacefabomatic_1_1tests.xhtml#a5c6753fd10922d922982e420e92f9b7f">fabomatic::tests</a></li>
 <li>test_scheduler&#160;:&#160;<a class="el" href="namespacefabomatic_1_1tests.xhtml#a6404b5d30ab37f8b12de788296e2b92c">fabomatic::tests</a></li>
 <li>test_whitelist&#160;:&#160;<a class="el" href="namespacefabomatic_1_1tests.xhtml#af9a30e2db3fbfa479b6512cfd428aab1">fabomatic::tests</a></li>
@@ -271,7 +277,7 @@ $(function() {
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Thu Feb 27 2025 22:22:29 for Fab-O-Matic by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
+Generated on Sun Dec 6 2026 14:24:44 for Fab-O-Matic by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
 </small></address>
 </body>
 </html>

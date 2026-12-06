@@ -1,16 +1,20 @@
 <map id="fabomatic::FabBackend::connect" name="fabomatic::FabBackend::connect">
-<area shape="rect" id="Node000001" title="Establishes a connection to the WiFi network and the MQTT server." alt="" coords="5,102,163,143"/>
-<area shape="rect" id="Node000002" href="$namespacefabomatic_1_1_tasks.xhtml#adc67d1313c6695d813feb935eafdaf60" title=" " alt="" coords="620,32,816,58"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="104,100,150,62,179,44,210,31,267,16,326,7,386,3,445,3,555,12,644,26,643,31,554,17,445,9,386,9,327,12,268,21,212,36,181,49,153,66,107,104"/>
-<area shape="rect" id="Node000003" href="$classfabomatic_1_1_fab_backend.xhtml#ad928751b2f967feaac0f2cb708c0d6e9" title="Connects to the WiFi network." alt="" coords="211,45,368,85"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="158,99,199,88,200,93,160,104"/>
-<area shape="rect" id="Node000004" href="$namespacefabomatic_1_1_tasks.xhtml#a5c20f560f5934822d39ba116a16f3ab6" title="Wait for a delay, allowing OTA updates." alt="" coords="416,70,572,95"/>
-<area shape="poly" id="edge6_Node000001_Node000004" title=" " alt="" coords="163,113,368,95,400,91,401,96,368,100,163,119"/>
-<area shape="rect" id="Node000005" href="$classfabomatic_1_1_fab_backend.xhtml#a3ab102598ee93269de90a0170e024619" title="Callback function for received MQTT messages." alt="" coords="211,159,368,200"/>
-<area shape="poly" id="edge7_Node000001_Node000005" title=" " alt="" coords="160,141,200,152,199,157,158,146"/>
-<area shape="rect" id="Node000006" href="$classfabomatic_1_1_fab_backend.xhtml#aee0cf549bea2daebc3e08742853d36c1" title="Publishes a query on the MQTT server." alt="" coords="211,225,368,265"/>
-<area shape="poly" id="edge8_Node000001_Node000006" title=" " alt="" coords="113,141,158,175,212,210,223,215,220,220,209,214,155,179,110,146"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="368,69,401,72,400,77,368,74"/>
-<area shape="poly" id="edge4_Node000004_Node000002" title=" " alt="" coords="572,67,621,59,622,64,573,72"/>
-<area shape="poly" id="edge5_Node000004_Node000004" title=" " alt="" coords="460,71,453,61,457,51,471,45,494,43,519,46,532,53,530,57,518,51,494,48,473,50,461,55,459,60,464,68"/>
+<area shape="rect" id="Node000001" title="Establishes a connection to the WiFi network and the MQTT server." alt="" coords="5,146,163,186"/>
+<area shape="rect" id="Node000002" href="$namespacefabomatic_1_1_tasks.xhtml#adc67d1313c6695d813feb935eafdaf60" title=" " alt="" coords="620,23,816,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="97,144,142,92,174,65,210,45,264,27,320,14,378,7,435,4,543,7,633,17,633,22,543,12,435,9,378,12,321,19,265,32,212,50,177,70,146,95,101,147"/>
+<area shape="rect" id="Node000003" href="$classfabomatic_1_1_fab_backend.xhtml#ad928751b2f967feaac0f2cb708c0d6e9" title="Connects to the WiFi network." alt="" coords="211,59,368,100"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="133,143,224,104,226,109,135,148"/>
+<area shape="rect" id="Node000004" href="$namespacefabomatic_1_1_tasks.xhtml#a5c20f560f5934822d39ba116a16f3ab6" title="Wait for a delay, allowing OTA updates." alt="" coords="416,84,572,110"/>
+<area shape="poly" id="edge7_Node000001_Node000004" title=" " alt="" coords="162,150,400,110,401,115,163,156"/>
+<area shape="rect" id="Node000006" href="$classfabomatic_1_1_fab_backend.xhtml#a59c61e650019d30f441a2851530810fc" title="Indicates if the IP link is usable (WiFi connected, or always true with WIFI_SIMULATION)" alt="" coords="211,174,368,214"/>
+<area shape="poly" id="edge8_Node000001_Node000006" title=" " alt="" coords="163,174,195,179,195,184,163,179"/>
+<area shape="rect" id="Node000007" href="$classfabomatic_1_1_fab_backend.xhtml#a3ab102598ee93269de90a0170e024619" title="Callback function for received MQTT messages." alt="" coords="211,239,368,280"/>
+<area shape="poly" id="edge9_Node000001_Node000007" title=" " alt="" coords="129,185,212,224,226,230,224,235,210,229,127,189"/>
+<area shape="rect" id="Node000008" href="$classfabomatic_1_1_fab_backend.xhtml#aee0cf549bea2daebc3e08742853d36c1" title="Publishes a query on the MQTT server." alt="" coords="211,304,368,345"/>
+<area shape="poly" id="edge10_Node000001_Node000008" title=" " alt="" coords="104,185,150,236,180,264,212,289,221,295,218,299,209,294,176,268,146,240,100,188"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="368,83,401,86,400,91,368,89"/>
+<area shape="poly" id="edge4_Node000004_Node000002" title=" " alt="" coords="543,81,653,50,655,55,545,86"/>
+<area shape="poly" id="edge5_Node000004_Node000004" title=" " alt="" coords="460,85,453,75,457,66,471,59,494,57,519,60,532,67,530,72,518,65,494,63,473,65,461,69,459,75,464,82"/>
+<area shape="rect" id="Node000005" href="$namespacefabomatic_1_1_diag.xhtml#ada47125dc26ca07ee1fc848740dd0a7d" title="Answers a waiting client, if any. Does nothing before begin(). Never blocks." alt="" coords="641,84,795,110"/>
+<area shape="poly" id="edge6_Node000004_Node000005" title=" " alt="" coords="573,94,625,94,625,99,573,99"/>
 </map>

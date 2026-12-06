@@ -1,8 +1,10 @@
 <map id="fabomatic::FabBackend::disconnect" name="fabomatic::FabBackend::disconnect">
-<area shape="rect" id="Node000001" title="Disconnects from the MQTT server." alt="" coords="5,22,163,63"/>
-<area shape="rect" id="Node000002" href="$namespacefabomatic_1_1_tasks.xhtml#a5c20f560f5934822d39ba116a16f3ab6" title="Wait for a delay, allowing OTA updates." alt="" coords="211,29,367,55"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="163,40,195,40,195,45,163,45"/>
-<area shape="poly" id="edge3_Node000002_Node000002" title=" " alt="" coords="255,31,248,21,252,11,266,5,289,3,314,5,327,12,324,17,312,10,289,8,267,10,256,15,253,20,259,27"/>
-<area shape="rect" id="Node000003" href="$namespacefabomatic_1_1_tasks.xhtml#adc67d1313c6695d813feb935eafdaf60" title=" " alt="" coords="415,29,610,55"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="368,40,399,40,399,45,368,45"/>
+<area shape="rect" id="Node000001" title="Disconnects from the MQTT server." alt="" coords="5,23,163,64"/>
+<area shape="rect" id="Node000002" href="$namespacefabomatic_1_1_tasks.xhtml#a5c20f560f5934822d39ba116a16f3ab6" title="Wait for a delay, allowing OTA updates." alt="" coords="211,31,367,56"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="163,41,195,41,195,46,163,46"/>
+<area shape="poly" id="edge3_Node000002_Node000002" title=" " alt="" coords="255,32,248,22,252,12,266,6,289,4,314,7,327,14,324,18,312,12,289,9,267,11,256,16,253,21,259,29"/>
+<area shape="rect" id="Node000003" href="$namespacefabomatic_1_1_tasks.xhtml#adc67d1313c6695d813feb935eafdaf60" title=" " alt="" coords="415,5,610,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="367,32,399,28,400,34,368,37"/>
+<area shape="rect" id="Node000004" href="$namespacefabomatic_1_1_diag.xhtml#ada47125dc26ca07ee1fc848740dd0a7d" title="Answers a waiting client, if any. Does nothing before begin(). Never blocks." alt="" coords="436,55,590,80"/>
+<area shape="poly" id="edge4_Node000002_Node000004" title=" " alt="" coords="368,49,420,55,420,60,367,55"/>
 </map>

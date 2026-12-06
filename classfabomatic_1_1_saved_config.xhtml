@@ -22,7 +22,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="fablab.jpg"/></td>
   <td id="projectalign">
-   <div id="projectname">Fab-O-Matic<span id="projectnumber">&#160;0.9</span>
+   <div id="projectname">Fab-O-Matic<span id="projectnumber">&#160;1.0</span>
    </div>
    <div id="projectbrief">RFID-based ESP32 project to control equipment in a FabLab environment</div>
   </td>
@@ -106,20 +106,32 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a312c74363068192ae80df24140f82874" id="r_a312c74363068192ae80df24140f82874"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classfabomatic_1_1_saved_config.xhtml#a312c74363068192ae80df24140f82874">SaveToEEPROM</a> () const -&gt; bool</td></tr>
 <tr class="memdesc:a312c74363068192ae80df24140f82874"><td class="mdescLeft">&#160;</td><td class="mdescRight">Saves the configuration to EEPROM.  <br /></td></tr>
 <tr class="separator:a312c74363068192ae80df24140f82874"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6633eb2f1862cdba0b75afeb0ca363fe" id="r_a6633eb2f1862cdba0b75afeb0ca363fe"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classfabomatic_1_1_saved_config.xhtml#a6633eb2f1862cdba0b75afeb0ca363fe">jsonSize</a> () const -&gt; size_t</td></tr>
+<tr class="memdesc:a6633eb2f1862cdba0b75afeb0ca363fe"><td class="mdescLeft">&#160;</td><td class="mdescRight">Size of the configuration once serialized as JSON text, to compare with MAX_JSON_SIZE.  <br /></td></tr>
+<tr class="separator:a6633eb2f1862cdba0b75afeb0ca363fe"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a4ada414d31749dcd736a3fec3f759605" id="r_a4ada414d31749dcd736a3fec3f759605"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classfabomatic_1_1_saved_config.xhtml#a4ada414d31749dcd736a3fec3f759605">setMachineID</a> (<a class="el" href="struct_machine_i_d.xhtml">MachineID</a> id) -&gt; void</td></tr>
 <tr class="memdesc:a4ada414d31749dcd736a3fec3f759605"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the machine ID (converting to string)  <br /></td></tr>
 <tr class="separator:a4ada414d31749dcd736a3fec3f759605"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aacdd24d958b88dfa41d81fb9e2db959b" id="r_aacdd24d958b88dfa41d81fb9e2db959b"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classfabomatic_1_1_saved_config.xhtml#aacdd24d958b88dfa41d81fb9e2db959b">getMachineID</a> () const -&gt; <a class="el" href="struct_machine_i_d.xhtml">MachineID</a></td></tr>
 <tr class="memdesc:aacdd24d958b88dfa41d81fb9e2db959b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the machine ID (converting from string)  <br /></td></tr>
 <tr class="separator:aacdd24d958b88dfa41d81fb9e2db959b"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ad1d484179f439b28d608a9c6737bdc26" id="r_ad1d484179f439b28d608a9c6737bdc26"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classfabomatic_1_1_saved_config.xhtml#ad1d484179f439b28d608a9c6737bdc26">toString</a> () const -&gt; const std::string</td></tr>
-<tr class="memdesc:ad1d484179f439b28d608a9c6737bdc26"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns a json-prettified fragment for logging.  <br /></td></tr>
-<tr class="separator:ad1d484179f439b28d608a9c6737bdc26"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a08d97c5daa6dc4be6b72e44db7f59193" id="r_a08d97c5daa6dc4be6b72e44db7f59193"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classfabomatic_1_1_saved_config.xhtml#a08d97c5daa6dc4be6b72e44db7f59193">setMachineName</a> (const std::string &amp;name) -&gt; void</td></tr>
+<tr class="memdesc:a08d97c5daa6dc4be6b72e44db7f59193"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the machine name, shortened to <a class="el" href="namespacefabomatic_1_1conf_1_1common.xhtml#adbab6b12354a0649d0cba156900d9bfb" title="Maximum length of saved string in WiFiManager portal.">conf::common::STR_MAX_LENGTH</a> bytes if needed.  <br /></td></tr>
+<tr class="separator:a08d97c5daa6dc4be6b72e44db7f59193"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6b51700940533ddfd51a552c151d01a3" id="r_a6b51700940533ddfd51a552c151d01a3"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classfabomatic_1_1_saved_config.xhtml#a6b51700940533ddfd51a552c151d01a3">toString</a> () const -&gt; std::string</td></tr>
+<tr class="memdesc:a6b51700940533ddfd51a552c151d01a3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns a json-prettified fragment for logging.  <br /></td></tr>
+<tr class="separator:a6b51700940533ddfd51a552c151d01a3"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 Static Public Member Functions</h2></td></tr>
+<tr class="memitem:afb41259cd54f5eae23757ccc05f3ec25" id="r_afb41259cd54f5eae23757ccc05f3ec25"><td class="memItemLeft" align="right" valign="top">static auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classfabomatic_1_1_saved_config.xhtml#afb41259cd54f5eae23757ccc05f3ec25">SaveMachineName</a> (const std::string &amp;name) -&gt; bool</td></tr>
+<tr class="memdesc:afb41259cd54f5eae23757ccc05f3ec25"><td class="mdescLeft">&#160;</td><td class="mdescRight">Persists the machine name in the saved configuration, leaving the other settings untouched.  <br /></td></tr>
+<tr class="separator:afb41259cd54f5eae23757ccc05f3ec25"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad9978bdc671ea8d626ee042f0f498664" id="r_ad9978bdc671ea8d626ee042f0f498664"><td class="memItemLeft" align="right" valign="top">static auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classfabomatic_1_1_saved_config.xhtml#ad9978bdc671ea8d626ee042f0f498664">SaveMachineID</a> (<a class="el" href="struct_machine_i_d.xhtml">MachineID</a> id) -&gt; bool</td></tr>
+<tr class="memdesc:ad9978bdc671ea8d626ee042f0f498664"><td class="mdescLeft">&#160;</td><td class="mdescRight">Persists the machine ID in the saved configuration, leaving the other settings untouched.  <br /></td></tr>
+<tr class="separator:ad9978bdc671ea8d626ee042f0f498664"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aca3fe97dfa74c005d47ffef700392d99" id="r_aca3fe97dfa74c005d47ffef700392d99"><td class="memItemLeft" align="right" valign="top">static auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classfabomatic_1_1_saved_config.xhtml#aca3fe97dfa74c005d47ffef700392d99">LoadFromEEPROM</a> () -&gt; std::optional&lt; <a class="el" href="classfabomatic_1_1_saved_config.xhtml">SavedConfig</a> &gt;</td></tr>
-<tr class="memdesc:aca3fe97dfa74c005d47ffef700392d99"><td class="mdescLeft">&#160;</td><td class="mdescRight">Loads the configuration from EEPROM if available and matching revision number.  <br /></td></tr>
+<tr class="memdesc:aca3fe97dfa74c005d47ffef700392d99"><td class="mdescLeft">&#160;</td><td class="mdescRight">Loads the configuration from EEPROM.  <br /></td></tr>
 <tr class="separator:aca3fe97dfa74c005d47ffef700392d99"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a3a6f62510c34ed7a4491022e4e43b9c2" id="r_a3a6f62510c34ed7a4491022e4e43b9c2"><td class="memItemLeft" align="right" valign="top">static auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classfabomatic_1_1_saved_config.xhtml#a3a6f62510c34ed7a4491022e4e43b9c2">DefaultConfig</a> () -&gt; <a class="el" href="classfabomatic_1_1_saved_config.xhtml">SavedConfig</a></td></tr>
 <tr class="memdesc:a3a6f62510c34ed7a4491022e4e43b9c2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the default configuration built from <a class="el" href="conf_8hpp.xhtml">conf.hpp</a> and <a class="el" href="secrets_8hpp.xhtml">secrets.hpp</a>.  <br /></td></tr>
@@ -156,6 +168,9 @@ Public Attributes</h2></td></tr>
 <tr class="memitem:aa2312c6cebb6b73f66e9f8238cb1b17f" id="r_aa2312c6cebb6b73f66e9f8238cb1b17f"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classfabomatic_1_1_saved_config.xhtml#aa2312c6cebb6b73f66e9f8238cb1b17f">machine_id</a> {&quot;&quot;}</td></tr>
 <tr class="memdesc:aa2312c6cebb6b73f66e9f8238cb1b17f"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="classfabomatic_1_1_machine.xhtml" title="Represents the FabLab machine connected to the board.">Machine</a> ID connected to the board.  <br /></td></tr>
 <tr class="separator:aa2312c6cebb6b73f66e9f8238cb1b17f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1579c34c0d2394e0c17d82c6779ad7d9" id="r_a1579c34c0d2394e0c17d82c6779ad7d9"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classfabomatic_1_1_saved_config.xhtml#a1579c34c0d2394e0c17d82c6779ad7d9">machine_name</a> {&quot;&quot;}</td></tr>
+<tr class="memdesc:a1579c34c0d2394e0c17d82c6779ad7d9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Last machine name received from the backend, shown at boot until the backend answers.  <br /></td></tr>
+<tr class="separator:a1579c34c0d2394e0c17d82c6779ad7d9"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a3c6fb5f59883891b0ea3240a8bb8aaee" id="r_a3c6fb5f59883891b0ea3240a8bb8aaee"><td class="memItemLeft" align="right" valign="top">size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classfabomatic_1_1_saved_config.xhtml#a3c6fb5f59883891b0ea3240a8bb8aaee">bootCount</a> {0}</td></tr>
 <tr class="memdesc:a3c6fb5f59883891b0ea3240a8bb8aaee"><td class="mdescLeft">&#160;</td><td class="mdescRight">number of boot cycles  <br /></td></tr>
 <tr class="separator:a3c6fb5f59883891b0ea3240a8bb8aaee"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -167,8 +182,12 @@ Public Attributes</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-attribs" name="pub-static-attribs"></a>
 Static Public Attributes</h2></td></tr>
-<tr class="memitem:a07246e58a5381b0edc2147965a0a8f99" id="r_a07246e58a5381b0edc2147965a0a8f99"><td class="memItemLeft" align="right" valign="top">static constexpr auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classfabomatic_1_1_saved_config.xhtml#a07246e58a5381b0edc2147965a0a8f99">MAGIC_NUMBER</a> = 0x51</td></tr>
+<tr class="memitem:a07246e58a5381b0edc2147965a0a8f99" id="r_a07246e58a5381b0edc2147965a0a8f99"><td class="memItemLeft" align="right" valign="top">static constexpr auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classfabomatic_1_1_saved_config.xhtml#a07246e58a5381b0edc2147965a0a8f99">MAGIC_NUMBER</a> = 0x52</td></tr>
+<tr class="memdesc:a07246e58a5381b0edc2147965a0a8f99"><td class="mdescLeft">&#160;</td><td class="mdescRight">Version of the persisted layout: increment when changing the persisted fields.  <br /></td></tr>
 <tr class="separator:a07246e58a5381b0edc2147965a0a8f99"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1e85b1083cee2bfc9de376b5d39d37be" id="r_a1e85b1083cee2bfc9de376b5d39d37be"><td class="memItemLeft" align="right" valign="top">static constexpr size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classfabomatic_1_1_saved_config.xhtml#a1e85b1083cee2bfc9de376b5d39d37be">MAX_JSON_SIZE</a> = <a class="el" href="classfabomatic_1_1_saved_config.xhtml#aaa3197d962aace1f5548a5586bcc97c4">JSON_DOC_SIZE</a> - 1</td></tr>
+<tr class="memdesc:a1e85b1083cee2bfc9de376b5d39d37be"><td class="mdescLeft">&#160;</td><td class="mdescRight">Largest JSON text which fits in the flash area (one byte is kept for the terminator)  <br /></td></tr>
+<tr class="separator:a1e85b1083cee2bfc9de376b5d39d37be"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-methods" name="pri-methods"></a>
 Private Member Functions</h2></td></tr>
@@ -249,42 +268,42 @@ Static Private Attributes</h2></td></tr>
 
 <p>Returns the default configuration built from <a class="el" href="conf_8hpp.xhtml">conf.hpp</a> and <a class="el" href="secrets_8hpp.xhtml">secrets.hpp</a>. </p>
 
-<p class="definition">Definition at line <a class="el" href="_saved_config_8cpp_source.xhtml#l00028">28</a> of file <a class="el" href="_saved_config_8cpp_source.xhtml">SavedConfig.cpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   29</span>  {</div>
-<div class="line"><span class="lineno">   30</span>    <a class="code hl_function" href="classfabomatic_1_1_saved_config.xhtml#a13b442195658b99513b46129ed0a425c">SavedConfig</a> config;</div>
-<div class="line"><span class="lineno">   31</span> </div>
-<div class="line"><span class="lineno">   32</span>    <span class="comment">// Wifi</span></div>
-<div class="line"><span class="lineno">   33</span>    config.ssid = <a class="code hl_variable" href="namespacefabomatic_1_1secrets_1_1credentials.xhtml#a0bde49c93ba98b9750a9e47c70ee028e">secrets::credentials::ssid</a>;</div>
-<div class="line"><span class="lineno">   34</span>    config.password = <a class="code hl_variable" href="namespacefabomatic_1_1secrets_1_1credentials.xhtml#a9a84c8e5ac5f41925b9f2926023d3892">secrets::credentials::password</a>;</div>
-<div class="line"><span class="lineno">   35</span> </div>
-<div class="line"><span class="lineno">   36</span>    <span class="comment">// MQTT</span></div>
-<div class="line"><span class="lineno">   37</span>    config.mqtt_server = <a class="code hl_variable" href="namespacefabomatic_1_1conf_1_1mqtt.xhtml#a013c2e367c124dfcb56f76bd4a9ad1de">conf::mqtt::mqtt_server</a>;</div>
-<div class="line"><span class="lineno">   38</span>    config.mqtt_user = <a class="code hl_variable" href="namespacefabomatic_1_1secrets_1_1credentials.xhtml#a629695e752753107595e2c6a4639472d">secrets::credentials::mqtt_user</a>;</div>
-<div class="line"><span class="lineno">   39</span>    config.mqtt_password = <a class="code hl_variable" href="namespacefabomatic_1_1secrets_1_1credentials.xhtml#a891b6f3fe59b9c37adb9ec22372fcab3">secrets::credentials::mqtt_password</a>;</div>
-<div class="line"><span class="lineno">   40</span> </div>
-<div class="line"><span class="lineno">   41</span>    <span class="comment">// MQTT Switch</span></div>
-<div class="line"><span class="lineno">   42</span>    config.mqtt_switch_topic = <a class="code hl_variable" href="namespacefabomatic_1_1conf_1_1mqtt.xhtml#a27d3131c4e18f30225c9499cadb75ff4">conf::mqtt::mqtt_switch_topic</a>;</div>
-<div class="line"><span class="lineno">   43</span> </div>
-<div class="line"><span class="lineno">   44</span>    <span class="comment">// Machine</span></div>
-<div class="line"><span class="lineno">   45</span>    config.setMachineID(<a class="code hl_variable" href="namespacefabomatic_1_1conf_1_1default__config.xhtml#a6c7775af29f012f0623c8898f1998ea1">conf::default_config::machine_id</a>);</div>
-<div class="line"><span class="lineno">   46</span>    config.magic_number = <a class="code hl_variable" href="classfabomatic_1_1_saved_config.xhtml#a07246e58a5381b0edc2147965a0a8f99">MAGIC_NUMBER</a>;</div>
-<div class="line"><span class="lineno">   47</span>    config.disablePortal = <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">   48</span> </div>
-<div class="line"><span class="lineno">   49</span>    <span class="keywordflow">return</span> config;</div>
-<div class="line"><span class="lineno">   50</span>  }</div>
-<div class="ttc" id="aclassfabomatic_1_1_saved_config_xhtml_a07246e58a5381b0edc2147965a0a8f99"><div class="ttname"><a href="classfabomatic_1_1_saved_config.xhtml#a07246e58a5381b0edc2147965a0a8f99">fabomatic::SavedConfig::MAGIC_NUMBER</a></div><div class="ttdeci">static constexpr auto MAGIC_NUMBER</div><div class="ttdef"><b>Definition</b> <a href="_saved_config_8hpp_source.xhtml#l00038">SavedConfig.hpp:38</a></div></div>
+<p class="definition">Definition at line <a class="el" href="_saved_config_8cpp_source.xhtml#l00058">58</a> of file <a class="el" href="_saved_config_8cpp_source.xhtml">SavedConfig.cpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   59</span>  {</div>
+<div class="line"><span class="lineno">   60</span>    <a class="code hl_function" href="classfabomatic_1_1_saved_config.xhtml#a13b442195658b99513b46129ed0a425c">SavedConfig</a> config;</div>
+<div class="line"><span class="lineno">   61</span> </div>
+<div class="line"><span class="lineno">   62</span>    <span class="comment">// Wifi</span></div>
+<div class="line"><span class="lineno">   63</span>    config.ssid = <a class="code hl_variable" href="namespacefabomatic_1_1secrets_1_1credentials.xhtml#a0bde49c93ba98b9750a9e47c70ee028e">secrets::credentials::ssid</a>;</div>
+<div class="line"><span class="lineno">   64</span>    config.password = <a class="code hl_variable" href="namespacefabomatic_1_1secrets_1_1credentials.xhtml#a9a84c8e5ac5f41925b9f2926023d3892">secrets::credentials::password</a>;</div>
+<div class="line"><span class="lineno">   65</span> </div>
+<div class="line"><span class="lineno">   66</span>    <span class="comment">// MQTT</span></div>
+<div class="line"><span class="lineno">   67</span>    config.mqtt_server = <a class="code hl_variable" href="namespacefabomatic_1_1conf_1_1mqtt.xhtml#a013c2e367c124dfcb56f76bd4a9ad1de">conf::mqtt::mqtt_server</a>;</div>
+<div class="line"><span class="lineno">   68</span>    config.mqtt_user = <a class="code hl_variable" href="namespacefabomatic_1_1secrets_1_1credentials.xhtml#a629695e752753107595e2c6a4639472d">secrets::credentials::mqtt_user</a>;</div>
+<div class="line"><span class="lineno">   69</span>    config.mqtt_password = <a class="code hl_variable" href="namespacefabomatic_1_1secrets_1_1credentials.xhtml#a891b6f3fe59b9c37adb9ec22372fcab3">secrets::credentials::mqtt_password</a>;</div>
+<div class="line"><span class="lineno">   70</span> </div>
+<div class="line"><span class="lineno">   71</span>    <span class="comment">// MQTT Switch</span></div>
+<div class="line"><span class="lineno">   72</span>    config.mqtt_switch_topic = <a class="code hl_variable" href="namespacefabomatic_1_1conf_1_1mqtt.xhtml#a27d3131c4e18f30225c9499cadb75ff4">conf::mqtt::mqtt_switch_topic</a>;</div>
+<div class="line"><span class="lineno">   73</span> </div>
+<div class="line"><span class="lineno">   74</span>    <span class="comment">// Machine</span></div>
+<div class="line"><span class="lineno">   75</span>    config.setMachineID(<a class="code hl_variable" href="namespacefabomatic_1_1conf_1_1default__config.xhtml#a6c7775af29f012f0623c8898f1998ea1">conf::default_config::machine_id</a>);</div>
+<div class="line"><span class="lineno">   76</span>    config.magic_number = <a class="code hl_variable" href="classfabomatic_1_1_saved_config.xhtml#a07246e58a5381b0edc2147965a0a8f99">MAGIC_NUMBER</a>;</div>
+<div class="line"><span class="lineno">   77</span>    config.disablePortal = <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">   78</span> </div>
+<div class="line"><span class="lineno">   79</span>    <span class="keywordflow">return</span> config;</div>
+<div class="line"><span class="lineno">   80</span>  }</div>
+<div class="ttc" id="aclassfabomatic_1_1_saved_config_xhtml_a07246e58a5381b0edc2147965a0a8f99"><div class="ttname"><a href="classfabomatic_1_1_saved_config.xhtml#a07246e58a5381b0edc2147965a0a8f99">fabomatic::SavedConfig::MAGIC_NUMBER</a></div><div class="ttdeci">static constexpr auto MAGIC_NUMBER</div><div class="ttdoc">Version of the persisted layout: increment when changing the persisted fields.</div><div class="ttdef"><b>Definition</b> <a href="_saved_config_8hpp_source.xhtml#l00042">SavedConfig.hpp:42</a></div></div>
 <div class="ttc" id="aclassfabomatic_1_1_saved_config_xhtml_a13b442195658b99513b46129ed0a425c"><div class="ttname"><a href="classfabomatic_1_1_saved_config.xhtml#a13b442195658b99513b46129ed0a425c">fabomatic::SavedConfig::SavedConfig</a></div><div class="ttdeci">SavedConfig()=default</div><div class="ttdoc">Allow compiler-time construction.</div></div>
-<div class="ttc" id="anamespacefabomatic_1_1conf_1_1default__config_xhtml_a6c7775af29f012f0623c8898f1998ea1"><div class="ttname"><a href="namespacefabomatic_1_1conf_1_1default__config.xhtml#a6c7775af29f012f0623c8898f1998ea1">fabomatic::conf::default_config::machine_id</a></div><div class="ttdeci">constexpr MachineID machine_id</div><div class="ttdoc">Default MachineID for backend. Can be overriden through WiFi Portal config.</div><div class="ttdef"><b>Definition</b> <a href="conf_8hpp_source.xhtml#l00018">conf.hpp:18</a></div></div>
-<div class="ttc" id="anamespacefabomatic_1_1conf_1_1mqtt_xhtml_a013c2e367c124dfcb56f76bd4a9ad1de"><div class="ttname"><a href="namespacefabomatic_1_1conf_1_1mqtt.xhtml#a013c2e367c124dfcb56f76bd4a9ad1de">fabomatic::conf::mqtt::mqtt_server</a></div><div class="ttdeci">constexpr std::string_view mqtt_server</div><div class="ttdoc">Name of the default server for Backend. Will be resolved through mDNS.</div><div class="ttdef"><b>Definition</b> <a href="conf_8hpp_source.xhtml#l00163">conf.hpp:163</a></div></div>
-<div class="ttc" id="anamespacefabomatic_1_1conf_1_1mqtt_xhtml_a27d3131c4e18f30225c9499cadb75ff4"><div class="ttname"><a href="namespacefabomatic_1_1conf_1_1mqtt.xhtml#a27d3131c4e18f30225c9499cadb75ff4">fabomatic::conf::mqtt::mqtt_switch_topic</a></div><div class="ttdeci">constexpr std::string_view mqtt_switch_topic</div><div class="ttdoc">In case Shelly is used, name of the topic on MQTT Broker.</div><div class="ttdef"><b>Definition</b> <a href="conf_8hpp_source.xhtml#l00166">conf.hpp:166</a></div></div>
-<div class="ttc" id="anamespacefabomatic_1_1secrets_1_1credentials_xhtml_a0bde49c93ba98b9750a9e47c70ee028e"><div class="ttname"><a href="namespacefabomatic_1_1secrets_1_1credentials.xhtml#a0bde49c93ba98b9750a9e47c70ee028e">fabomatic::secrets::credentials::ssid</a></div><div class="ttdeci">constexpr std::string_view ssid</div><div class="ttdef"><b>Definition</b> <a href="secrets_8hpp_source.xhtml#l00044">secrets.hpp:44</a></div></div>
-<div class="ttc" id="anamespacefabomatic_1_1secrets_1_1credentials_xhtml_a629695e752753107595e2c6a4639472d"><div class="ttname"><a href="namespacefabomatic_1_1secrets_1_1credentials.xhtml#a629695e752753107595e2c6a4639472d">fabomatic::secrets::credentials::mqtt_user</a></div><div class="ttdeci">constexpr std::string_view mqtt_user</div><div class="ttdoc">Username for MQTT broker auth.</div><div class="ttdef"><b>Definition</b> <a href="secrets_8hpp_source.xhtml#l00049">secrets.hpp:49</a></div></div>
-<div class="ttc" id="anamespacefabomatic_1_1secrets_1_1credentials_xhtml_a891b6f3fe59b9c37adb9ec22372fcab3"><div class="ttname"><a href="namespacefabomatic_1_1secrets_1_1credentials.xhtml#a891b6f3fe59b9c37adb9ec22372fcab3">fabomatic::secrets::credentials::mqtt_password</a></div><div class="ttdeci">constexpr std::string_view mqtt_password</div><div class="ttdoc">Username for MQTT broker auth.</div><div class="ttdef"><b>Definition</b> <a href="secrets_8hpp_source.xhtml#l00052">secrets.hpp:52</a></div></div>
-<div class="ttc" id="anamespacefabomatic_1_1secrets_1_1credentials_xhtml_a9a84c8e5ac5f41925b9f2926023d3892"><div class="ttname"><a href="namespacefabomatic_1_1secrets_1_1credentials.xhtml#a9a84c8e5ac5f41925b9f2926023d3892">fabomatic::secrets::credentials::password</a></div><div class="ttdeci">constexpr std::string_view password</div><div class="ttdef"><b>Definition</b> <a href="secrets_8hpp_source.xhtml#l00045">secrets.hpp:45</a></div></div>
+<div class="ttc" id="anamespacefabomatic_1_1conf_1_1default__config_xhtml_a6c7775af29f012f0623c8898f1998ea1"><div class="ttname"><a href="namespacefabomatic_1_1conf_1_1default__config.xhtml#a6c7775af29f012f0623c8898f1998ea1">fabomatic::conf::default_config::machine_id</a></div><div class="ttdeci">constexpr MachineID machine_id</div><div class="ttdoc">Default MachineID for backend: 0 means &quot;not configured&quot;.</div><div class="ttdef"><b>Definition</b> <a href="conf_8hpp_source.xhtml#l00028">conf.hpp:28</a></div></div>
+<div class="ttc" id="anamespacefabomatic_1_1conf_1_1mqtt_xhtml_a013c2e367c124dfcb56f76bd4a9ad1de"><div class="ttname"><a href="namespacefabomatic_1_1conf_1_1mqtt.xhtml#a013c2e367c124dfcb56f76bd4a9ad1de">fabomatic::conf::mqtt::mqtt_server</a></div><div class="ttdeci">constexpr std::string_view mqtt_server</div><div class="ttdoc">Name of the default server for Backend. Will be resolved through mDNS.</div><div class="ttdef"><b>Definition</b> <a href="conf_8hpp_source.xhtml#l00178">conf.hpp:178</a></div></div>
+<div class="ttc" id="anamespacefabomatic_1_1conf_1_1mqtt_xhtml_a27d3131c4e18f30225c9499cadb75ff4"><div class="ttname"><a href="namespacefabomatic_1_1conf_1_1mqtt.xhtml#a27d3131c4e18f30225c9499cadb75ff4">fabomatic::conf::mqtt::mqtt_switch_topic</a></div><div class="ttdeci">constexpr std::string_view mqtt_switch_topic</div><div class="ttdoc">In case Shelly is used, name of the topic on MQTT Broker.</div><div class="ttdef"><b>Definition</b> <a href="conf_8hpp_source.xhtml#l00181">conf.hpp:181</a></div></div>
+<div class="ttc" id="anamespacefabomatic_1_1secrets_1_1credentials_xhtml_a0bde49c93ba98b9750a9e47c70ee028e"><div class="ttname"><a href="namespacefabomatic_1_1secrets_1_1credentials.xhtml#a0bde49c93ba98b9750a9e47c70ee028e">fabomatic::secrets::credentials::ssid</a></div><div class="ttdeci">constexpr std::string_view ssid</div><div class="ttdef"><b>Definition</b> <a href="secrets_8hpp_source.xhtml#l00043">secrets.hpp:43</a></div></div>
+<div class="ttc" id="anamespacefabomatic_1_1secrets_1_1credentials_xhtml_a629695e752753107595e2c6a4639472d"><div class="ttname"><a href="namespacefabomatic_1_1secrets_1_1credentials.xhtml#a629695e752753107595e2c6a4639472d">fabomatic::secrets::credentials::mqtt_user</a></div><div class="ttdeci">constexpr std::string_view mqtt_user</div><div class="ttdoc">Username for MQTT broker auth.</div><div class="ttdef"><b>Definition</b> <a href="secrets_8hpp_source.xhtml#l00048">secrets.hpp:48</a></div></div>
+<div class="ttc" id="anamespacefabomatic_1_1secrets_1_1credentials_xhtml_a891b6f3fe59b9c37adb9ec22372fcab3"><div class="ttname"><a href="namespacefabomatic_1_1secrets_1_1credentials.xhtml#a891b6f3fe59b9c37adb9ec22372fcab3">fabomatic::secrets::credentials::mqtt_password</a></div><div class="ttdeci">constexpr std::string_view mqtt_password</div><div class="ttdoc">Password for MQTT broker auth.</div><div class="ttdef"><b>Definition</b> <a href="secrets_8hpp_source.xhtml#l00051">secrets.hpp:51</a></div></div>
+<div class="ttc" id="anamespacefabomatic_1_1secrets_1_1credentials_xhtml_a9a84c8e5ac5f41925b9f2926023d3892"><div class="ttname"><a href="namespacefabomatic_1_1secrets_1_1credentials.xhtml#a9a84c8e5ac5f41925b9f2926023d3892">fabomatic::secrets::credentials::password</a></div><div class="ttdeci">constexpr std::string_view password</div><div class="ttdef"><b>Definition</b> <a href="secrets_8hpp_source.xhtml#l00044">secrets.hpp:44</a></div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="_saved_config_8hpp_source.xhtml#l00072">disablePortal</a>, <a class="el" href="conf_8hpp_source.xhtml#l00018">fabomatic::conf::default_config::machine_id</a>, <a class="el" href="_saved_config_8hpp_source.xhtml#l00041">magic_number</a>, <a class="el" href="secrets_8hpp_source.xhtml#l00052">fabomatic::secrets::credentials::mqtt_password</a>, <a class="el" href="_saved_config_8hpp_source.xhtml#l00059">mqtt_password</a>, <a class="el" href="conf_8hpp_source.xhtml#l00163">fabomatic::conf::mqtt::mqtt_server</a>, <a class="el" href="_saved_config_8hpp_source.xhtml#l00053">mqtt_server</a>, <a class="el" href="conf_8hpp_source.xhtml#l00166">fabomatic::conf::mqtt::mqtt_switch_topic</a>, <a class="el" href="_saved_config_8hpp_source.xhtml#l00062">mqtt_switch_topic</a>, <a class="el" href="secrets_8hpp_source.xhtml#l00049">fabomatic::secrets::credentials::mqtt_user</a>, <a class="el" href="_saved_config_8hpp_source.xhtml#l00056">mqtt_user</a>, <a class="el" href="secrets_8hpp_source.xhtml#l00045">fabomatic::secrets::credentials::password</a>, <a class="el" href="_saved_config_8hpp_source.xhtml#l00050">password</a>, <a class="el" href="_saved_config_8cpp_source.xhtml#l00019">setMachineID()</a>, <a class="el" href="secrets_8hpp_source.xhtml#l00044">fabomatic::secrets::credentials::ssid</a>, and <a class="el" href="_saved_config_8hpp_source.xhtml#l00047">ssid</a>.</p>
+<p class="reference">References <a class="el" href="_saved_config_8hpp_source.xhtml#l00083">disablePortal</a>, <a class="el" href="conf_8hpp_source.xhtml#l00028">fabomatic::conf::default_config::machine_id</a>, <a class="el" href="_saved_config_8hpp_source.xhtml#l00048">magic_number</a>, <a class="el" href="secrets_8hpp_source.xhtml#l00051">fabomatic::secrets::credentials::mqtt_password</a>, <a class="el" href="_saved_config_8hpp_source.xhtml#l00066">mqtt_password</a>, <a class="el" href="conf_8hpp_source.xhtml#l00178">fabomatic::conf::mqtt::mqtt_server</a>, <a class="el" href="_saved_config_8hpp_source.xhtml#l00060">mqtt_server</a>, <a class="el" href="conf_8hpp_source.xhtml#l00181">fabomatic::conf::mqtt::mqtt_switch_topic</a>, <a class="el" href="_saved_config_8hpp_source.xhtml#l00069">mqtt_switch_topic</a>, <a class="el" href="secrets_8hpp_source.xhtml#l00048">fabomatic::secrets::credentials::mqtt_user</a>, <a class="el" href="_saved_config_8hpp_source.xhtml#l00063">mqtt_user</a>, <a class="el" href="secrets_8hpp_source.xhtml#l00044">fabomatic::secrets::credentials::password</a>, <a class="el" href="_saved_config_8hpp_source.xhtml#l00057">password</a>, <a class="el" href="_saved_config_8cpp_source.xhtml#l00019">setMachineID()</a>, <a class="el" href="secrets_8hpp_source.xhtml#l00043">fabomatic::secrets::credentials::ssid</a>, and <a class="el" href="_saved_config_8hpp_source.xhtml#l00054">ssid</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="_o_t_a_8cpp_source.xhtml#l00033">fabomatic::getConfig()</a>, <a class="el" href="_board_logic_8cpp_source.xhtml#l00452">fabomatic::BoardLogic::reconfigure()</a>, <a class="el" href="_fab_backend_8cpp_source.xhtml#l00690">fabomatic::FabBackend::saveBuffer()</a>, <a class="el" href="_auth_provider_8cpp_source.xhtml#l00188">fabomatic::AuthProvider::saveCache()</a>, <a class="el" href="main_8cpp_source.xhtml#l00433">setup()</a>, <a class="el" href="test__logic_8cpp_source.xhtml#l00335">setUp()</a>, <a class="el" href="main_8cpp_source.xhtml#l00222">fabomatic::taskFactoryReset()</a>, <a class="el" href="test__savedconfig_8cpp_source.xhtml#l00022">fabomatic::tests::test_defaults()</a>, <a class="el" href="test__mqtt_8cpp_source.xhtml#l00274">fabomatic::tests::test_degraded_use()</a>, <a class="el" href="test__mqtt_8cpp_source.xhtml#l00186">fabomatic::tests::test_fabserver_calls()</a>, and <a class="el" href="test__savedconfig_8cpp_source.xhtml#l00094">fabomatic::tests::test_rfid_cache()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_o_t_a_8cpp_source.xhtml#l00033">fabomatic::getConfig()</a>, <a class="el" href="_board_logic_8cpp_source.xhtml#l00482">fabomatic::BoardLogic::reconfigure()</a>, <a class="el" href="_fab_backend_8cpp_source.xhtml#l00731">fabomatic::FabBackend::saveBuffer()</a>, <a class="el" href="_auth_provider_8cpp_source.xhtml#l00182">fabomatic::AuthProvider::saveCache()</a>, <a class="el" href="main_8cpp_source.xhtml#l00434">setup()</a>, <a class="el" href="test__logic_8cpp_source.xhtml#l00389">setUp()</a>, <a class="el" href="main_8cpp_source.xhtml#l00223">fabomatic::taskFactoryReset()</a>, <a class="el" href="test__savedconfig_8cpp_source.xhtml#l00458">fabomatic::tests::test_buffer_trimmed_on_save()</a>, <a class="el" href="test__savedconfig_8cpp_source.xhtml#l00022">fabomatic::tests::test_defaults()</a>, <a class="el" href="test__mqtt_8cpp_source.xhtml#l00279">fabomatic::tests::test_degraded_use()</a>, <a class="el" href="test__mqtt_8cpp_source.xhtml#l00191">fabomatic::tests::test_fabserver_calls()</a>, <a class="el" href="test__savedconfig_8cpp_source.xhtml#l00226">fabomatic::tests::test_machine_name()</a>, <a class="el" href="test__savedconfig_8cpp_source.xhtml#l00429">fabomatic::tests::test_oversized_config()</a>, and <a class="el" href="test__savedconfig_8cpp_source.xhtml#l00094">fabomatic::tests::test_rfid_cache()</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -331,70 +350,76 @@ Here is the caller graph for this function:</div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>std::nullopt if the document is invalid, or a valid <a class="el" href="classfabomatic_1_1_saved_config.xhtml" title="Facility to load or save data from Flash.">SavedConfig</a> </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="_saved_config_8cpp_source.xhtml#l00119">119</a> of file <a class="el" href="_saved_config_8cpp_source.xhtml">SavedConfig.cpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  120</span>  {</div>
-<div class="line"><span class="lineno">  121</span>    <a class="code hl_function" href="classfabomatic_1_1_saved_config.xhtml#a13b442195658b99513b46129ed0a425c">SavedConfig</a> config;</div>
-<div class="line"><span class="lineno">  122</span>    JsonDocument doc;</div>
-<div class="line"><span class="lineno">  123</span> </div>
-<div class="line"><span class="lineno">  124</span>    <span class="keyword">const</span> <span class="keyword">auto</span> result = deserializeJson(doc, json_text);</div>
-<div class="line"><span class="lineno">  125</span>    <span class="keywordflow">if</span> (result != DeserializationError::Ok)</div>
-<div class="line"><span class="lineno">  126</span>    {</div>
-<div class="line"><span class="lineno">  127</span>      ESP_LOGE(<a class="code hl_variable" href="_logging_8hpp.xhtml#a4ef5b5f197804a60836ab1e8907d8301">TAG</a>, <span class="stringliteral">&quot;fromJsonDocument() : deserializeJson failed with code %s&quot;</span>, result.c_str());</div>
-<div class="line"><span class="lineno">  128</span>      <span class="keywordflow">return</span> std::nullopt;</div>
-<div class="line"><span class="lineno">  129</span>    }</div>
-<div class="line"><span class="lineno">  130</span> </div>
-<div class="line"><span class="lineno">  131</span>    <span class="comment">// Now map the JSON to the struct</span></div>
-<div class="line"><span class="lineno">  132</span>    config.disablePortal = doc[<span class="stringliteral">&quot;disablePortal&quot;</span>];</div>
-<div class="line"><span class="lineno">  133</span>    config.bootCount = doc[<span class="stringliteral">&quot;bootCount&quot;</span>];</div>
-<div class="line"><span class="lineno">  134</span>    config.ssid = doc[<span class="stringliteral">&quot;ssid&quot;</span>].as&lt;std::string&gt;();</div>
-<div class="line"><span class="lineno">  135</span>    config.password = doc[<span class="stringliteral">&quot;password&quot;</span>].as&lt;std::string&gt;();</div>
-<div class="line"><span class="lineno">  136</span>    config.mqtt_server = doc[<span class="stringliteral">&quot;mqtt_server&quot;</span>].as&lt;std::string&gt;();</div>
-<div class="line"><span class="lineno">  137</span>    config.mqtt_user = doc[<span class="stringliteral">&quot;mqtt_user&quot;</span>].as&lt;std::string&gt;();</div>
-<div class="line"><span class="lineno">  138</span>    config.mqtt_password = doc[<span class="stringliteral">&quot;mqtt_password&quot;</span>].as&lt;std::string&gt;();</div>
-<div class="line"><span class="lineno">  139</span>    config.mqtt_switch_topic = doc[<span class="stringliteral">&quot;mqtt_switch_topic&quot;</span>].as&lt;std::string&gt;();</div>
-<div class="line"><span class="lineno">  140</span>    config.machine_id = doc[<span class="stringliteral">&quot;machine_id&quot;</span>].as&lt;std::string&gt;();</div>
-<div class="line"><span class="lineno">  141</span>    config.magic_number = doc[<span class="stringliteral">&quot;magic_number&quot;</span>];</div>
-<div class="line"><span class="lineno">  142</span> </div>
-<div class="line"><span class="lineno">  143</span>    <span class="keyword">auto</span> idx = 0;</div>
-<div class="line"><span class="lineno">  144</span>    <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keyword">auto</span> &amp;elem : doc[<span class="stringliteral">&quot;cached_cards&quot;</span>].as&lt;JsonArray&gt;())</div>
-<div class="line"><span class="lineno">  145</span>    {</div>
-<div class="line"><span class="lineno">  146</span>      <span class="keyword">const</span> <span class="keyword">auto</span> level = <span class="keyword">static_cast&lt;</span><a class="code hl_enumeration" href="structfabomatic_1_1_fab_user.xhtml#a75deeb54124600e0387550735c7a0ca0">FabUser::UserLevel</a><span class="keyword">&gt;</span>(elem[<span class="stringliteral">&quot;level&quot;</span>].as&lt;uint8_t&gt;());</div>
-<div class="line"><span class="lineno">  147</span>      config.cachedRfid.set_at(idx, elem[<span class="stringliteral">&quot;uid&quot;</span>], level);</div>
-<div class="line"><span class="lineno">  148</span>      idx++;</div>
-<div class="line"><span class="lineno">  149</span>    }</div>
-<div class="line"><span class="lineno">  150</span> </div>
-<div class="line"><span class="lineno">  151</span>    <span class="keywordflow">while</span> (idx &lt; <a class="code hl_variable" href="namespacefabomatic_1_1conf_1_1rfid__tags.xhtml#a786cf57e36da88ed2d6c153e3b6fdc30">conf::rfid_tags::CACHE_LEN</a>)</div>
-<div class="line"><span class="lineno">  152</span>    {</div>
-<div class="line"><span class="lineno">  153</span>      config.cachedRfid.set_at(idx, <a class="code hl_variable" href="namespacefabomatic_1_1card.xhtml#a9ef4a9f5f43c63cf872a2d52a7af11cf">card::INVALID</a>, <a class="code hl_enumvalue" href="structfabomatic_1_1_fab_user.xhtml#a75deeb54124600e0387550735c7a0ca0a88183b946cc5f0e8c96b2e66e1c74a7e">FabUser::UserLevel::Unknown</a>);</div>
-<div class="line"><span class="lineno">  154</span>      idx++;</div>
-<div class="line"><span class="lineno">  155</span>    }</div>
-<div class="line"><span class="lineno">  156</span> </div>
-<div class="line"><span class="lineno">  157</span>    <span class="keywordflow">if</span> (config.magic_number &gt;= 0x51)</div>
-<div class="line"><span class="lineno">  158</span>    {</div>
-<div class="line"><span class="lineno">  159</span>      <span class="keyword">auto</span> mb = doc[<span class="stringliteral">&quot;message_buffer&quot;</span>];</div>
-<div class="line"><span class="lineno">  160</span>      <span class="keyword">auto</span> loaded = <a class="code hl_function" href="classfabomatic_1_1_buffer.xhtml#ad6d946c6ad24dd1a0ab695bb8874b554">Buffer::fromJsonElement</a>(mb);</div>
-<div class="line"><span class="lineno">  161</span>      <span class="keywordflow">if</span> (loaded)</div>
-<div class="line"><span class="lineno">  162</span>      {</div>
-<div class="line"><span class="lineno">  163</span>        config.message_buffer = loaded.value();</div>
-<div class="line"><span class="lineno">  164</span>      }</div>
-<div class="line"><span class="lineno">  165</span>    }</div>
-<div class="line"><span class="lineno">  166</span> </div>
-<div class="line"><span class="lineno">  167</span>    ESP_LOGD(<a class="code hl_variable" href="_logging_8hpp.xhtml#a4ef5b5f197804a60836ab1e8907d8301">TAG</a>, <span class="stringliteral">&quot;fromJsonDocument() : data deserialized successfully&quot;</span>);</div>
-<div class="line"><span class="lineno">  168</span> </div>
-<div class="line"><span class="lineno">  169</span>    <span class="keywordflow">return</span> config;</div>
-<div class="line"><span class="lineno">  170</span>  }</div>
+<p class="definition">Definition at line <a class="el" href="_saved_config_8cpp_source.xhtml#l00156">156</a> of file <a class="el" href="_saved_config_8cpp_source.xhtml">SavedConfig.cpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  157</span>  {</div>
+<div class="line"><span class="lineno">  158</span>    <a class="code hl_function" href="classfabomatic_1_1_saved_config.xhtml#a13b442195658b99513b46129ed0a425c">SavedConfig</a> config;</div>
+<div class="line"><span class="lineno">  159</span>    JsonDocument doc;</div>
+<div class="line"><span class="lineno">  160</span> </div>
+<div class="line"><span class="lineno">  161</span>    <span class="keyword">const</span> <span class="keyword">auto</span> result = deserializeJson(doc, json_text);</div>
+<div class="line"><span class="lineno">  162</span>    <span class="keywordflow">if</span> (result != DeserializationError::Ok)</div>
+<div class="line"><span class="lineno">  163</span>    {</div>
+<div class="line"><span class="lineno">  164</span>      ESP_LOGE(<a class="code hl_variable" href="_logging_8hpp.xhtml#a4ef5b5f197804a60836ab1e8907d8301">TAG</a>, <span class="stringliteral">&quot;fromJsonDocument() : deserializeJson failed with code %s&quot;</span>, result.c_str());</div>
+<div class="line"><span class="lineno">  165</span>      <span class="keywordflow">return</span> std::nullopt;</div>
+<div class="line"><span class="lineno">  166</span>    }</div>
+<div class="line"><span class="lineno">  167</span> </div>
+<div class="line"><span class="lineno">  168</span>    <span class="comment">// Now map the JSON to the struct</span></div>
+<div class="line"><span class="lineno">  169</span>    config.disablePortal = doc[<span class="stringliteral">&quot;disablePortal&quot;</span>];</div>
+<div class="line"><span class="lineno">  170</span>    config.bootCount = doc[<span class="stringliteral">&quot;bootCount&quot;</span>];</div>
+<div class="line"><span class="lineno">  171</span>    config.ssid = doc[<span class="stringliteral">&quot;ssid&quot;</span>].as&lt;std::string&gt;();</div>
+<div class="line"><span class="lineno">  172</span>    config.password = doc[<span class="stringliteral">&quot;password&quot;</span>].as&lt;std::string&gt;();</div>
+<div class="line"><span class="lineno">  173</span>    config.mqtt_server = doc[<span class="stringliteral">&quot;mqtt_server&quot;</span>].as&lt;std::string&gt;();</div>
+<div class="line"><span class="lineno">  174</span>    config.mqtt_user = doc[<span class="stringliteral">&quot;mqtt_user&quot;</span>].as&lt;std::string&gt;();</div>
+<div class="line"><span class="lineno">  175</span>    config.mqtt_password = doc[<span class="stringliteral">&quot;mqtt_password&quot;</span>].as&lt;std::string&gt;();</div>
+<div class="line"><span class="lineno">  176</span>    config.mqtt_switch_topic = doc[<span class="stringliteral">&quot;mqtt_switch_topic&quot;</span>].as&lt;std::string&gt;();</div>
+<div class="line"><span class="lineno">  177</span>    config.machine_id = doc[<span class="stringliteral">&quot;machine_id&quot;</span>].as&lt;std::string&gt;();</div>
+<div class="line"><span class="lineno">  178</span>    config.magic_number = doc[<span class="stringliteral">&quot;magic_number&quot;</span>];</div>
+<div class="line"><span class="lineno">  179</span> </div>
+<div class="line"><span class="lineno">  180</span>    <span class="comment">// Added in layout 0x52: settings saved by an older firmware have no name</span></div>
+<div class="line"><span class="lineno">  181</span>    <span class="keywordflow">if</span> (doc[<span class="stringliteral">&quot;machine_name&quot;</span>].is&lt;const char *&gt;())</div>
+<div class="line"><span class="lineno">  182</span>    {</div>
+<div class="line"><span class="lineno">  183</span>      config.setMachineName(doc[<span class="stringliteral">&quot;machine_name&quot;</span>].as&lt;std::string&gt;());</div>
+<div class="line"><span class="lineno">  184</span>    }</div>
+<div class="line"><span class="lineno">  185</span> </div>
+<div class="line"><span class="lineno">  186</span>    <span class="keyword">auto</span> idx = 0;</div>
+<div class="line"><span class="lineno">  187</span>    <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keyword">auto</span> &amp;elem : doc[<span class="stringliteral">&quot;cached_cards&quot;</span>].as&lt;JsonArray&gt;())</div>
+<div class="line"><span class="lineno">  188</span>    {</div>
+<div class="line"><span class="lineno">  189</span>      <span class="keyword">const</span> <span class="keyword">auto</span> level = <span class="keyword">static_cast&lt;</span><a class="code hl_enumeration" href="structfabomatic_1_1_fab_user.xhtml#a75deeb54124600e0387550735c7a0ca0">FabUser::UserLevel</a><span class="keyword">&gt;</span>(elem[<span class="stringliteral">&quot;level&quot;</span>].as&lt;uint8_t&gt;());</div>
+<div class="line"><span class="lineno">  190</span>      config.cachedRfid.set_at(idx, elem[<span class="stringliteral">&quot;uid&quot;</span>], level);</div>
+<div class="line"><span class="lineno">  191</span>      idx++;</div>
+<div class="line"><span class="lineno">  192</span>    }</div>
+<div class="line"><span class="lineno">  193</span> </div>
+<div class="line"><span class="lineno">  194</span>    <span class="keywordflow">while</span> (idx &lt; <a class="code hl_variable" href="namespacefabomatic_1_1conf_1_1rfid__tags.xhtml#a786cf57e36da88ed2d6c153e3b6fdc30">conf::rfid_tags::CACHE_LEN</a>)</div>
+<div class="line"><span class="lineno">  195</span>    {</div>
+<div class="line"><span class="lineno">  196</span>      config.cachedRfid.set_at(idx, <a class="code hl_variable" href="namespacefabomatic_1_1card.xhtml#a9ef4a9f5f43c63cf872a2d52a7af11cf">card::INVALID</a>, <a class="code hl_enumvalue" href="structfabomatic_1_1_fab_user.xhtml#a75deeb54124600e0387550735c7a0ca0a88183b946cc5f0e8c96b2e66e1c74a7e">FabUser::UserLevel::Unknown</a>);</div>
+<div class="line"><span class="lineno">  197</span>      idx++;</div>
+<div class="line"><span class="lineno">  198</span>    }</div>
+<div class="line"><span class="lineno">  199</span> </div>
+<div class="line"><span class="lineno">  200</span>    <span class="keywordflow">if</span> (config.magic_number &gt;= 0x51)</div>
+<div class="line"><span class="lineno">  201</span>    {</div>
+<div class="line"><span class="lineno">  202</span>      <span class="keyword">auto</span> mb = doc[<span class="stringliteral">&quot;message_buffer&quot;</span>];</div>
+<div class="line"><span class="lineno">  203</span>      <span class="keyword">auto</span> loaded = <a class="code hl_function" href="classfabomatic_1_1_buffer.xhtml#ad6d946c6ad24dd1a0ab695bb8874b554">Buffer::fromJsonElement</a>(mb);</div>
+<div class="line"><span class="lineno">  204</span>      <span class="keywordflow">if</span> (loaded)</div>
+<div class="line"><span class="lineno">  205</span>      {</div>
+<div class="line"><span class="lineno">  206</span>        config.message_buffer = loaded.value();</div>
+<div class="line"><span class="lineno">  207</span>      }</div>
+<div class="line"><span class="lineno">  208</span>    }</div>
+<div class="line"><span class="lineno">  209</span> </div>
+<div class="line"><span class="lineno">  210</span>    ESP_LOGD(<a class="code hl_variable" href="_logging_8hpp.xhtml#a4ef5b5f197804a60836ab1e8907d8301">TAG</a>, <span class="stringliteral">&quot;fromJsonDocument() : data deserialized successfully&quot;</span>);</div>
+<div class="line"><span class="lineno">  211</span> </div>
+<div class="line"><span class="lineno">  212</span>    <span class="keywordflow">return</span> config;</div>
+<div class="line"><span class="lineno">  213</span>  }</div>
 <div class="ttc" id="a_logging_8hpp_xhtml_a4ef5b5f197804a60836ab1e8907d8301"><div class="ttname"><a href="_logging_8hpp.xhtml#a4ef5b5f197804a60836ab1e8907d8301">TAG</a></div><div class="ttdeci">static const char *const TAG</div><div class="ttdef"><b>Definition</b> <a href="_logging_8hpp_source.xhtml#l00009">Logging.hpp:9</a></div></div>
 <div class="ttc" id="aclassfabomatic_1_1_buffer_xhtml_ad6d946c6ad24dd1a0ab695bb8874b554"><div class="ttname"><a href="classfabomatic_1_1_buffer.xhtml#ad6d946c6ad24dd1a0ab695bb8874b554">fabomatic::Buffer::fromJsonElement</a></div><div class="ttdeci">static auto fromJsonElement(const JsonObject &amp;json_obj) -&gt; std::optional&lt; Buffer &gt;</div><div class="ttdef"><b>Definition</b> <a href="_buffered_msg_8cpp_source.xhtml#l00083">BufferedMsg.cpp:83</a></div></div>
 <div class="ttc" id="anamespacefabomatic_1_1card_xhtml_a9ef4a9f5f43c63cf872a2d52a7af11cf"><div class="ttname"><a href="namespacefabomatic_1_1card.xhtml#a9ef4a9f5f43c63cf872a2d52a7af11cf">fabomatic::card::INVALID</a></div><div class="ttdeci">constexpr uid_t INVALID</div><div class="ttdef"><b>Definition</b> <a href="card_8hpp_source.xhtml#l00015">card.hpp:15</a></div></div>
-<div class="ttc" id="anamespacefabomatic_1_1conf_1_1rfid__tags_xhtml_a786cf57e36da88ed2d6c153e3b6fdc30"><div class="ttname"><a href="namespacefabomatic_1_1conf_1_1rfid__tags.xhtml#a786cf57e36da88ed2d6c153e3b6fdc30">fabomatic::conf::rfid_tags::CACHE_LEN</a></div><div class="ttdeci">constexpr uint8_t CACHE_LEN</div><div class="ttdoc">Number of cached UID, persisted in flash.</div><div class="ttdef"><b>Definition</b> <a href="conf_8hpp_source.xhtml#l00037">conf.hpp:37</a></div></div>
+<div class="ttc" id="anamespacefabomatic_1_1conf_1_1rfid__tags_xhtml_a786cf57e36da88ed2d6c153e3b6fdc30"><div class="ttname"><a href="namespacefabomatic_1_1conf_1_1rfid__tags.xhtml#a786cf57e36da88ed2d6c153e3b6fdc30">fabomatic::conf::rfid_tags::CACHE_LEN</a></div><div class="ttdeci">constexpr uint8_t CACHE_LEN</div><div class="ttdoc">Number of cached UID, persisted in flash.</div><div class="ttdef"><b>Definition</b> <a href="conf_8hpp_source.xhtml#l00048">conf.hpp:48</a></div></div>
 <div class="ttc" id="astructfabomatic_1_1_fab_user_xhtml_a75deeb54124600e0387550735c7a0ca0"><div class="ttname"><a href="structfabomatic_1_1_fab_user.xhtml#a75deeb54124600e0387550735c7a0ca0">fabomatic::FabUser::UserLevel</a></div><div class="ttdeci">UserLevel</div><div class="ttdef"><b>Definition</b> <a href="_fab_user_8hpp_source.xhtml#l00017">FabUser.hpp:18</a></div></div>
 <div class="ttc" id="astructfabomatic_1_1_fab_user_xhtml_a75deeb54124600e0387550735c7a0ca0a88183b946cc5f0e8c96b2e66e1c74a7e"><div class="ttname"><a href="structfabomatic_1_1_fab_user.xhtml#a75deeb54124600e0387550735c7a0ca0a88183b946cc5f0e8c96b2e66e1c74a7e">fabomatic::FabUser::UserLevel::Unknown</a></div><div class="ttdeci">@ Unknown</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="_saved_config_8hpp_source.xhtml#l00069">bootCount</a>, <a class="el" href="conf_8hpp_source.xhtml#l00037">fabomatic::conf::rfid_tags::CACHE_LEN</a>, <a class="el" href="_saved_config_8hpp_source.xhtml#l00044">cachedRfid</a>, <a class="el" href="_saved_config_8hpp_source.xhtml#l00072">disablePortal</a>, <a class="el" href="_buffered_msg_8cpp_source.xhtml#l00083">fabomatic::Buffer::fromJsonElement()</a>, <a class="el" href="card_8hpp_source.xhtml#l00015">fabomatic::card::INVALID</a>, <a class="el" href="_saved_config_8hpp_source.xhtml#l00066">machine_id</a>, <a class="el" href="_saved_config_8hpp_source.xhtml#l00041">magic_number</a>, <a class="el" href="_saved_config_8hpp_source.xhtml#l00074">message_buffer</a>, <a class="el" href="_saved_config_8hpp_source.xhtml#l00059">mqtt_password</a>, <a class="el" href="_saved_config_8hpp_source.xhtml#l00053">mqtt_server</a>, <a class="el" href="_saved_config_8hpp_source.xhtml#l00062">mqtt_switch_topic</a>, <a class="el" href="_saved_config_8hpp_source.xhtml#l00056">mqtt_user</a>, <a class="el" href="_saved_config_8hpp_source.xhtml#l00050">password</a>, <a class="el" href="_cached_cards_8hpp_source.xhtml#l00051">fabomatic::CachedCards::set_at()</a>, <a class="el" href="_saved_config_8hpp_source.xhtml#l00047">ssid</a>, <a class="el" href="_logging_8hpp_source.xhtml#l00009">TAG</a>, and <a class="el" href="structfabomatic_1_1_fab_user.xhtml#a75deeb54124600e0387550735c7a0ca0a88183b946cc5f0e8c96b2e66e1c74a7e">fabomatic::FabUser::Unknown</a>.</p>
+<p class="reference">References <a class="el" href="_saved_config_8hpp_source.xhtml#l00080">bootCount</a>, <a class="el" href="conf_8hpp_source.xhtml#l00048">fabomatic::conf::rfid_tags::CACHE_LEN</a>, <a class="el" href="_saved_config_8hpp_source.xhtml#l00051">cachedRfid</a>, <a class="el" href="_saved_config_8hpp_source.xhtml#l00083">disablePortal</a>, <a class="el" href="_buffered_msg_8cpp_source.xhtml#l00083">fabomatic::Buffer::fromJsonElement()</a>, <a class="el" href="card_8hpp_source.xhtml#l00015">fabomatic::card::INVALID</a>, <a class="el" href="_saved_config_8hpp_source.xhtml#l00073">machine_id</a>, <a class="el" href="_saved_config_8hpp_source.xhtml#l00048">magic_number</a>, <a class="el" href="_saved_config_8hpp_source.xhtml#l00085">message_buffer</a>, <a class="el" href="_saved_config_8hpp_source.xhtml#l00066">mqtt_password</a>, <a class="el" href="_saved_config_8hpp_source.xhtml#l00060">mqtt_server</a>, <a class="el" href="_saved_config_8hpp_source.xhtml#l00069">mqtt_switch_topic</a>, <a class="el" href="_saved_config_8hpp_source.xhtml#l00063">mqtt_user</a>, <a class="el" href="_saved_config_8hpp_source.xhtml#l00057">password</a>, <a class="el" href="_cached_cards_8hpp_source.xhtml#l00051">fabomatic::CachedCards::set_at()</a>, <a class="el" href="_saved_config_8cpp_source.xhtml#l00028">setMachineName()</a>, <a class="el" href="_saved_config_8hpp_source.xhtml#l00054">ssid</a>, <a class="el" href="_logging_8hpp_source.xhtml#l00009">TAG</a>, and <a class="el" href="structfabomatic_1_1_fab_user.xhtml#a75deeb54124600e0387550735c7a0ca0a88183b946cc5f0e8c96b2e66e1c74a7e">fabomatic::FabUser::Unknown</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classfabomatic_1_1_saved_config_a1a3af8c6a917eeef7481ab1e5e242468_cgraph.svg" width="551" height="118"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classfabomatic_1_1_saved_config_a1a3af8c6a917eeef7481ab1e5e242468_cgraph.svg" width="551" height="183"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
@@ -420,10 +445,17 @@ Here is the call graph for this function:</div>
 <div class="fragment"><div class="line"><span class="lineno">   24</span>  {</div>
 <div class="line"><span class="lineno">   25</span>    <span class="keywordflow">return</span> <a class="code hl_struct" href="struct_machine_i_d.xhtml">MachineID</a>(std::atoi(<a class="code hl_variable" href="classfabomatic_1_1_saved_config.xhtml#aa2312c6cebb6b73f66e9f8238cb1b17f">machine_id</a>.c_str()));</div>
 <div class="line"><span class="lineno">   26</span>  }</div>
-<div class="ttc" id="aclassfabomatic_1_1_saved_config_xhtml_aa2312c6cebb6b73f66e9f8238cb1b17f"><div class="ttname"><a href="classfabomatic_1_1_saved_config.xhtml#aa2312c6cebb6b73f66e9f8238cb1b17f">fabomatic::SavedConfig::machine_id</a></div><div class="ttdeci">std::string machine_id</div><div class="ttdoc">Machine ID connected to the board.</div><div class="ttdef"><b>Definition</b> <a href="_saved_config_8hpp_source.xhtml#l00066">SavedConfig.hpp:66</a></div></div>
+<div class="ttc" id="aclassfabomatic_1_1_saved_config_xhtml_aa2312c6cebb6b73f66e9f8238cb1b17f"><div class="ttname"><a href="classfabomatic_1_1_saved_config.xhtml#aa2312c6cebb6b73f66e9f8238cb1b17f">fabomatic::SavedConfig::machine_id</a></div><div class="ttdeci">std::string machine_id</div><div class="ttdoc">Machine ID connected to the board.</div><div class="ttdef"><b>Definition</b> <a href="_saved_config_8hpp_source.xhtml#l00073">SavedConfig.hpp:73</a></div></div>
 <div class="ttc" id="astruct_machine_i_d_xhtml"><div class="ttname"><a href="struct_machine_i_d.xhtml">MachineID</a></div><div class="ttdoc">The unique machine identifier for the backend.</div><div class="ttdef"><b>Definition</b> <a href="_machine_i_d_8hpp_source.xhtml#l00019">MachineID.hpp:20</a></div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="_saved_config_8hpp_source.xhtml#l00066">machine_id</a>.</p>
+<p class="reference">References <a class="el" href="_saved_config_8hpp_source.xhtml#l00073">machine_id</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="_fab_backend_8cpp_source.xhtml#l00033">fabomatic::FabBackend::configure()</a>.</p>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" frameborder="0" src="classfabomatic_1_1_saved_config_aacdd24d958b88dfa41d81fb9e2db959b_icgraph.svg" width="100%" height="449"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
 
 </div>
 </div>
@@ -452,26 +484,58 @@ Here is the call graph for this function:</div>
 
 <p>Increments the boot count and saves it to EEPROM. </p>
 
-<p class="definition">Definition at line <a class="el" href="_saved_config_8cpp_source.xhtml#l00219">219</a> of file <a class="el" href="_saved_config_8cpp_source.xhtml">SavedConfig.cpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  220</span>  {</div>
-<div class="line"><span class="lineno">  221</span>    <span class="keyword">auto</span> config = <a class="code hl_function" href="classfabomatic_1_1_saved_config.xhtml#aca3fe97dfa74c005d47ffef700392d99">LoadFromEEPROM</a>().value_or(<a class="code hl_function" href="classfabomatic_1_1_saved_config.xhtml#a3a6f62510c34ed7a4491022e4e43b9c2">DefaultConfig</a>());</div>
-<div class="line"><span class="lineno">  222</span>    config.bootCount++;</div>
-<div class="line"><span class="lineno">  223</span>    <span class="keywordflow">if</span> (!config.SaveToEEPROM())</div>
-<div class="line"><span class="lineno">  224</span>    {</div>
-<div class="line"><span class="lineno">  225</span>      ESP_LOGE(<a class="code hl_variable" href="_logging_8hpp.xhtml#a4ef5b5f197804a60836ab1e8907d8301">TAG</a>, <span class="stringliteral">&quot;Failed to save boot count to EEPROM&quot;</span>);</div>
-<div class="line"><span class="lineno">  226</span>    }</div>
-<div class="line"><span class="lineno">  227</span>    <span class="keywordflow">return</span> config.bootCount;</div>
-<div class="line"><span class="lineno">  228</span>  }</div>
-<div class="ttc" id="aclassfabomatic_1_1_saved_config_xhtml_a3a6f62510c34ed7a4491022e4e43b9c2"><div class="ttname"><a href="classfabomatic_1_1_saved_config.xhtml#a3a6f62510c34ed7a4491022e4e43b9c2">fabomatic::SavedConfig::DefaultConfig</a></div><div class="ttdeci">static auto DefaultConfig() -&gt; SavedConfig</div><div class="ttdoc">Returns the default configuration built from conf.hpp and secrets.hpp.</div><div class="ttdef"><b>Definition</b> <a href="_saved_config_8cpp_source.xhtml#l00028">SavedConfig.cpp:28</a></div></div>
-<div class="ttc" id="aclassfabomatic_1_1_saved_config_xhtml_aca3fe97dfa74c005d47ffef700392d99"><div class="ttname"><a href="classfabomatic_1_1_saved_config.xhtml#aca3fe97dfa74c005d47ffef700392d99">fabomatic::SavedConfig::LoadFromEEPROM</a></div><div class="ttdeci">static auto LoadFromEEPROM() -&gt; std::optional&lt; SavedConfig &gt;</div><div class="ttdoc">Loads the configuration from EEPROM if available and matching revision number.</div><div class="ttdef"><b>Definition</b> <a href="_saved_config_8cpp_source.xhtml#l00052">SavedConfig.cpp:52</a></div></div>
+<p class="definition">Definition at line <a class="el" href="_saved_config_8cpp_source.xhtml#l00275">275</a> of file <a class="el" href="_saved_config_8cpp_source.xhtml">SavedConfig.cpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  276</span>  {</div>
+<div class="line"><span class="lineno">  277</span>    <span class="keyword">auto</span> config = <a class="code hl_function" href="classfabomatic_1_1_saved_config.xhtml#aca3fe97dfa74c005d47ffef700392d99">LoadFromEEPROM</a>().value_or(<a class="code hl_function" href="classfabomatic_1_1_saved_config.xhtml#a3a6f62510c34ed7a4491022e4e43b9c2">DefaultConfig</a>());</div>
+<div class="line"><span class="lineno">  278</span>    config.bootCount++;</div>
+<div class="line"><span class="lineno">  279</span>    <span class="keywordflow">if</span> (!config.SaveToEEPROM())</div>
+<div class="line"><span class="lineno">  280</span>    {</div>
+<div class="line"><span class="lineno">  281</span>      ESP_LOGE(<a class="code hl_variable" href="_logging_8hpp.xhtml#a4ef5b5f197804a60836ab1e8907d8301">TAG</a>, <span class="stringliteral">&quot;Failed to save boot count to EEPROM&quot;</span>);</div>
+<div class="line"><span class="lineno">  282</span>    }</div>
+<div class="line"><span class="lineno">  283</span>    <span class="keywordflow">return</span> config.bootCount;</div>
+<div class="line"><span class="lineno">  284</span>  }</div>
+<div class="ttc" id="aclassfabomatic_1_1_saved_config_xhtml_a3a6f62510c34ed7a4491022e4e43b9c2"><div class="ttname"><a href="classfabomatic_1_1_saved_config.xhtml#a3a6f62510c34ed7a4491022e4e43b9c2">fabomatic::SavedConfig::DefaultConfig</a></div><div class="ttdeci">static auto DefaultConfig() -&gt; SavedConfig</div><div class="ttdoc">Returns the default configuration built from conf.hpp and secrets.hpp.</div><div class="ttdef"><b>Definition</b> <a href="_saved_config_8cpp_source.xhtml#l00058">SavedConfig.cpp:58</a></div></div>
+<div class="ttc" id="aclassfabomatic_1_1_saved_config_xhtml_aca3fe97dfa74c005d47ffef700392d99"><div class="ttname"><a href="classfabomatic_1_1_saved_config.xhtml#aca3fe97dfa74c005d47ffef700392d99">fabomatic::SavedConfig::LoadFromEEPROM</a></div><div class="ttdeci">static auto LoadFromEEPROM() -&gt; std::optional&lt; SavedConfig &gt;</div><div class="ttdoc">Loads the configuration from EEPROM.</div><div class="ttdef"><b>Definition</b> <a href="_saved_config_8cpp_source.xhtml#l00082">SavedConfig.cpp:82</a></div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="_logging_8hpp_source.xhtml#l00009">TAG</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="main_8cpp_source.xhtml#l00433">setup()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="main_8cpp_source.xhtml#l00434">setup()</a>.</p>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><iframe scrolling="no" frameborder="0" src="classfabomatic_1_1_saved_config_a9992ddd6912152983a8bf0d509a815a8_icgraph.svg" width="270" height="52"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a6633eb2f1862cdba0b75afeb0ca363fe" name="a6633eb2f1862cdba0b75afeb0ca363fe"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6633eb2f1862cdba0b75afeb0ca363fe">&#9670;&#160;</a></span>jsonSize()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto fabomatic::SavedConfig::jsonSize </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const -&gt; size_t</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Size of the configuration once serialized as JSON text, to compare with MAX_JSON_SIZE. </p>
+
+<p class="definition">Definition at line <a class="el" href="_saved_config_8cpp_source.xhtml#l00262">262</a> of file <a class="el" href="_saved_config_8cpp_source.xhtml">SavedConfig.cpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  263</span>  {</div>
+<div class="line"><span class="lineno">  264</span>    <span class="keywordflow">return</span> measureJson(<a class="code hl_function" href="classfabomatic_1_1_saved_config.xhtml#ae0af7670707ed5a51c69197eb6fadbe5">toJsonDocument</a>());</div>
+<div class="line"><span class="lineno">  265</span>  }</div>
+<div class="ttc" id="aclassfabomatic_1_1_saved_config_xhtml_ae0af7670707ed5a51c69197eb6fadbe5"><div class="ttname"><a href="classfabomatic_1_1_saved_config.xhtml#ae0af7670707ed5a51c69197eb6fadbe5">fabomatic::SavedConfig::toJsonDocument</a></div><div class="ttdeci">auto toJsonDocument() const -&gt; JsonDocument</div><div class="ttdoc">Serialize the current configuration into a JsonDocument.</div><div class="ttdef"><b>Definition</b> <a href="_saved_config_8cpp_source.xhtml#l00124">SavedConfig.cpp:124</a></div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="_saved_config_8cpp_source.xhtml#l00124">toJsonDocument()</a>.</p>
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="classfabomatic_1_1_saved_config_a6633eb2f1862cdba0b75afeb0ca363fe_cgraph.svg" width="584" height="118"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
@@ -499,56 +563,154 @@ Here is the caller graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p>Loads the configuration from EEPROM if available and matching revision number. </p>
-<dl class="section return"><dt>Returns</dt><dd>std::nullopt if not valid, <a class="el" href="classfabomatic_1_1_saved_config.xhtml" title="Facility to load or save data from Flash.">SavedConfig</a> otherwise </dd></dl>
+<p>Loads the configuration from EEPROM. </p>
+<dl class="section return"><dt>Returns</dt><dd>std::nullopt if unreadable, <a class="el" href="classfabomatic_1_1_saved_config.xhtml" title="Facility to load or save data from Flash.">SavedConfig</a> otherwise. Settings saved by a newer revision come back as the default configuration with the saved machine ID. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="_saved_config_8cpp_source.xhtml#l00052">52</a> of file <a class="el" href="_saved_config_8cpp_source.xhtml">SavedConfig.cpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   53</span>  {</div>
-<div class="line"><span class="lineno">   54</span>    std::lock_guard&lt;std::mutex&gt; lock(<a class="code hl_variable" href="classfabomatic_1_1_saved_config.xhtml#a61d7db837cadfbba5b5036d77904e6c3">SavedConfig::buffer_mutex</a>);</div>
-<div class="line"><span class="lineno">   55</span>    <a class="code hl_variable" href="classfabomatic_1_1_saved_config.xhtml#ad6d77281946b603617f828d2e4a1578d">SavedConfig::json_buffer</a>.resize(<a class="code hl_variable" href="classfabomatic_1_1_saved_config.xhtml#aaa3197d962aace1f5548a5586bcc97c4">JSON_DOC_SIZE</a>);</div>
-<div class="line"><span class="lineno">   56</span>    std::fill(<a class="code hl_variable" href="classfabomatic_1_1_saved_config.xhtml#ad6d77281946b603617f828d2e4a1578d">SavedConfig::json_buffer</a>.begin(), <a class="code hl_variable" href="classfabomatic_1_1_saved_config.xhtml#ad6d77281946b603617f828d2e4a1578d">SavedConfig::json_buffer</a>.begin() + <a class="code hl_variable" href="classfabomatic_1_1_saved_config.xhtml#ad6d77281946b603617f828d2e4a1578d">SavedConfig::json_buffer</a>.size(), <span class="charliteral">&#39;\0&#39;</span>);</div>
-<div class="line"><span class="lineno">   57</span> </div>
-<div class="line"><span class="lineno">   58</span>    <span class="keywordflow">if</span> (!EEPROM.begin(<a class="code hl_variable" href="classfabomatic_1_1_saved_config.xhtml#aaa3197d962aace1f5548a5586bcc97c4">JSON_DOC_SIZE</a>))</div>
-<div class="line"><span class="lineno">   59</span>    {</div>
-<div class="line"><span class="lineno">   60</span>      ESP_LOGE(<a class="code hl_variable" href="_logging_8hpp.xhtml#a4ef5b5f197804a60836ab1e8907d8301">TAG</a>, <span class="stringliteral">&quot;SavedConfig::LoadFromEEPROM() : EEPROM.begin failed&quot;</span>);</div>
-<div class="line"><span class="lineno">   61</span>      <span class="keywordflow">return</span> std::nullopt;</div>
-<div class="line"><span class="lineno">   62</span>    }</div>
-<div class="line"><span class="lineno">   63</span> </div>
-<div class="line"><span class="lineno">   64</span>    <span class="keywordflow">for</span> (<span class="keyword">auto</span> i = 0; i &lt; <a class="code hl_variable" href="classfabomatic_1_1_saved_config.xhtml#ad6d77281946b603617f828d2e4a1578d">SavedConfig::json_buffer</a>.size(); i++)</div>
-<div class="line"><span class="lineno">   65</span>    {</div>
-<div class="line"><span class="lineno">   66</span>      <span class="keywordtype">char</span> c = EEPROM.readChar(i);</div>
-<div class="line"><span class="lineno">   67</span>      <a class="code hl_variable" href="classfabomatic_1_1_saved_config.xhtml#ad6d77281946b603617f828d2e4a1578d">SavedConfig::json_buffer</a>.at(i) = c;</div>
-<div class="line"><span class="lineno">   68</span>      <span class="keywordflow">if</span> (c == <span class="charliteral">&#39;\0&#39;</span>)</div>
-<div class="line"><span class="lineno">   69</span>      {</div>
-<div class="line"><span class="lineno">   70</span>        <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">   71</span>      }</div>
-<div class="line"><span class="lineno">   72</span>    }</div>
-<div class="line"><span class="lineno">   73</span> </div>
-<div class="line"><span class="lineno">   74</span>    <span class="keyword">auto</span> reply = <a class="code hl_function" href="classfabomatic_1_1_saved_config.xhtml#a1a3af8c6a917eeef7481ab1e5e242468">fromJsonDocument</a>(<a class="code hl_variable" href="classfabomatic_1_1_saved_config.xhtml#ad6d77281946b603617f828d2e4a1578d">SavedConfig::json_buffer</a>);</div>
-<div class="line"><span class="lineno">   75</span>    <span class="keywordflow">if</span> (!reply.has_value())</div>
-<div class="line"><span class="lineno">   76</span>    {</div>
-<div class="line"><span class="lineno">   77</span>      ESP_LOGW(<a class="code hl_variable" href="_logging_8hpp.xhtml#a4ef5b5f197804a60836ab1e8907d8301">TAG</a>, <span class="stringliteral">&quot;Failed to load config from EEPROM&quot;</span>);</div>
-<div class="line"><span class="lineno">   78</span>      <span class="keywordflow">return</span> std::nullopt;</div>
-<div class="line"><span class="lineno">   79</span>    }</div>
-<div class="line"><span class="lineno">   80</span>    <span class="keywordflow">if</span> (reply.value().magic_number &gt; <a class="code hl_variable" href="classfabomatic_1_1_saved_config.xhtml#a07246e58a5381b0edc2147965a0a8f99">MAGIC_NUMBER</a>)</div>
-<div class="line"><span class="lineno">   81</span>    {</div>
-<div class="line"><span class="lineno">   82</span>      ESP_LOGW(<a class="code hl_variable" href="_logging_8hpp.xhtml#a4ef5b5f197804a60836ab1e8907d8301">TAG</a>, <span class="stringliteral">&quot;Found different more recent settings version in EEPROM (%d vs. %d), ignoring.&quot;</span>, reply.value().magic_number, <a class="code hl_variable" href="classfabomatic_1_1_saved_config.xhtml#a07246e58a5381b0edc2147965a0a8f99">MAGIC_NUMBER</a>);</div>
-<div class="line"><span class="lineno">   83</span>      <span class="keywordflow">return</span> std::nullopt;</div>
-<div class="line"><span class="lineno">   84</span>    }</div>
-<div class="line"><span class="lineno">   85</span>    <span class="keywordflow">return</span> reply.value();</div>
-<div class="line"><span class="lineno">   86</span>  }</div>
-<div class="ttc" id="aclassfabomatic_1_1_saved_config_xhtml_a1a3af8c6a917eeef7481ab1e5e242468"><div class="ttname"><a href="classfabomatic_1_1_saved_config.xhtml#a1a3af8c6a917eeef7481ab1e5e242468">fabomatic::SavedConfig::fromJsonDocument</a></div><div class="ttdeci">static auto fromJsonDocument(const std::string &amp;json_text) -&gt; std::optional&lt; SavedConfig &gt;</div><div class="ttdoc">Deserialize a JsonDocument into a SavedConfig.</div><div class="ttdef"><b>Definition</b> <a href="_saved_config_8cpp_source.xhtml#l00119">SavedConfig.cpp:119</a></div></div>
+<p class="definition">Definition at line <a class="el" href="_saved_config_8cpp_source.xhtml#l00082">82</a> of file <a class="el" href="_saved_config_8cpp_source.xhtml">SavedConfig.cpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   83</span>  {</div>
+<div class="line"><span class="lineno">   84</span>    std::lock_guard&lt;std::mutex&gt; lock(<a class="code hl_variable" href="classfabomatic_1_1_saved_config.xhtml#a61d7db837cadfbba5b5036d77904e6c3">SavedConfig::buffer_mutex</a>);</div>
+<div class="line"><span class="lineno">   85</span>    <a class="code hl_variable" href="classfabomatic_1_1_saved_config.xhtml#ad6d77281946b603617f828d2e4a1578d">SavedConfig::json_buffer</a>.resize(<a class="code hl_variable" href="classfabomatic_1_1_saved_config.xhtml#aaa3197d962aace1f5548a5586bcc97c4">JSON_DOC_SIZE</a>);</div>
+<div class="line"><span class="lineno">   86</span>    std::fill(<a class="code hl_variable" href="classfabomatic_1_1_saved_config.xhtml#ad6d77281946b603617f828d2e4a1578d">SavedConfig::json_buffer</a>.<a class="code hl_function" href="namespacefabomatic_1_1_diag.xhtml#a3bf7f590d7625d335835afc4958b94ed">begin</a>(), <a class="code hl_variable" href="classfabomatic_1_1_saved_config.xhtml#ad6d77281946b603617f828d2e4a1578d">SavedConfig::json_buffer</a>.<a class="code hl_function" href="namespacefabomatic_1_1_diag.xhtml#a3bf7f590d7625d335835afc4958b94ed">begin</a>() + <a class="code hl_variable" href="classfabomatic_1_1_saved_config.xhtml#ad6d77281946b603617f828d2e4a1578d">SavedConfig::json_buffer</a>.size(), <span class="charliteral">&#39;\0&#39;</span>);</div>
+<div class="line"><span class="lineno">   87</span> </div>
+<div class="line"><span class="lineno">   88</span>    <span class="keywordflow">if</span> (!EEPROM.begin(<a class="code hl_variable" href="classfabomatic_1_1_saved_config.xhtml#aaa3197d962aace1f5548a5586bcc97c4">JSON_DOC_SIZE</a>))</div>
+<div class="line"><span class="lineno">   89</span>    {</div>
+<div class="line"><span class="lineno">   90</span>      ESP_LOGE(<a class="code hl_variable" href="_logging_8hpp.xhtml#a4ef5b5f197804a60836ab1e8907d8301">TAG</a>, <span class="stringliteral">&quot;SavedConfig::LoadFromEEPROM() : EEPROM.begin failed&quot;</span>);</div>
+<div class="line"><span class="lineno">   91</span>      <span class="keywordflow">return</span> std::nullopt;</div>
+<div class="line"><span class="lineno">   92</span>    }</div>
+<div class="line"><span class="lineno">   93</span> </div>
+<div class="line"><span class="lineno">   94</span>    <span class="keywordflow">for</span> (<span class="keyword">auto</span> i = 0; i &lt; <a class="code hl_variable" href="classfabomatic_1_1_saved_config.xhtml#ad6d77281946b603617f828d2e4a1578d">SavedConfig::json_buffer</a>.size(); i++)</div>
+<div class="line"><span class="lineno">   95</span>    {</div>
+<div class="line"><span class="lineno">   96</span>      <span class="keywordtype">char</span> c = EEPROM.readChar(i);</div>
+<div class="line"><span class="lineno">   97</span>      <a class="code hl_variable" href="classfabomatic_1_1_saved_config.xhtml#ad6d77281946b603617f828d2e4a1578d">SavedConfig::json_buffer</a>.at(i) = c;</div>
+<div class="line"><span class="lineno">   98</span>      <span class="keywordflow">if</span> (c == <span class="charliteral">&#39;\0&#39;</span>)</div>
+<div class="line"><span class="lineno">   99</span>      {</div>
+<div class="line"><span class="lineno">  100</span>        <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  101</span>      }</div>
+<div class="line"><span class="lineno">  102</span>    }</div>
+<div class="line"><span class="lineno">  103</span> </div>
+<div class="line"><span class="lineno">  104</span>    <span class="keyword">auto</span> reply = <a class="code hl_function" href="classfabomatic_1_1_saved_config.xhtml#a1a3af8c6a917eeef7481ab1e5e242468">fromJsonDocument</a>(<a class="code hl_variable" href="classfabomatic_1_1_saved_config.xhtml#ad6d77281946b603617f828d2e4a1578d">SavedConfig::json_buffer</a>);</div>
+<div class="line"><span class="lineno">  105</span>    <span class="keywordflow">if</span> (!reply.has_value())</div>
+<div class="line"><span class="lineno">  106</span>    {</div>
+<div class="line"><span class="lineno">  107</span>      ESP_LOGW(<a class="code hl_variable" href="_logging_8hpp.xhtml#a4ef5b5f197804a60836ab1e8907d8301">TAG</a>, <span class="stringliteral">&quot;Failed to load config from EEPROM&quot;</span>);</div>
+<div class="line"><span class="lineno">  108</span>      <span class="keywordflow">return</span> std::nullopt;</div>
+<div class="line"><span class="lineno">  109</span>    }</div>
+<div class="line"><span class="lineno">  110</span>    <span class="keywordflow">if</span> (reply.value().magic_number &gt; <a class="code hl_variable" href="classfabomatic_1_1_saved_config.xhtml#a07246e58a5381b0edc2147965a0a8f99">MAGIC_NUMBER</a>)</div>
+<div class="line"><span class="lineno">  111</span>    {</div>
+<div class="line"><span class="lineno">  112</span>      ESP_LOGW(<a class="code hl_variable" href="_logging_8hpp.xhtml#a4ef5b5f197804a60836ab1e8907d8301">TAG</a>, <span class="stringliteral">&quot;Found different more recent settings version in EEPROM (%d vs. %d), using defaults but keeping the machine ID.&quot;</span>, reply.value().magic_number, <a class="code hl_variable" href="classfabomatic_1_1_saved_config.xhtml#a07246e58a5381b0edc2147965a0a8f99">MAGIC_NUMBER</a>);</div>
+<div class="line"><span class="lineno">  113</span>      <span class="comment">// Which machine the board drives does not depend on the firmware: a downgrade must not change it</span></div>
+<div class="line"><span class="lineno">  114</span>      <span class="keyword">auto</span> defaults = <a class="code hl_function" href="classfabomatic_1_1_saved_config.xhtml#a3a6f62510c34ed7a4491022e4e43b9c2">DefaultConfig</a>();</div>
+<div class="line"><span class="lineno">  115</span>      <span class="keywordflow">if</span> (<span class="keyword">const</span> <span class="keyword">auto</span> saved_id = reply.value().getMachineID(); saved_id.isAssigned())</div>
+<div class="line"><span class="lineno">  116</span>      {</div>
+<div class="line"><span class="lineno">  117</span>        defaults.setMachineID(saved_id);</div>
+<div class="line"><span class="lineno">  118</span>      }</div>
+<div class="line"><span class="lineno">  119</span>      <span class="keywordflow">return</span> defaults;</div>
+<div class="line"><span class="lineno">  120</span>    }</div>
+<div class="line"><span class="lineno">  121</span>    <span class="keywordflow">return</span> reply.value();</div>
+<div class="line"><span class="lineno">  122</span>  }</div>
+<div class="ttc" id="aclassfabomatic_1_1_saved_config_xhtml_a1a3af8c6a917eeef7481ab1e5e242468"><div class="ttname"><a href="classfabomatic_1_1_saved_config.xhtml#a1a3af8c6a917eeef7481ab1e5e242468">fabomatic::SavedConfig::fromJsonDocument</a></div><div class="ttdeci">static auto fromJsonDocument(const std::string &amp;json_text) -&gt; std::optional&lt; SavedConfig &gt;</div><div class="ttdoc">Deserialize a JsonDocument into a SavedConfig.</div><div class="ttdef"><b>Definition</b> <a href="_saved_config_8cpp_source.xhtml#l00156">SavedConfig.cpp:156</a></div></div>
 <div class="ttc" id="aclassfabomatic_1_1_saved_config_xhtml_a61d7db837cadfbba5b5036d77904e6c3"><div class="ttname"><a href="classfabomatic_1_1_saved_config.xhtml#a61d7db837cadfbba5b5036d77904e6c3">fabomatic::SavedConfig::buffer_mutex</a></div><div class="ttdeci">static std::mutex buffer_mutex</div><div class="ttdef"><b>Definition</b> <a href="_saved_config_8hpp_source.xhtml#l00026">SavedConfig.hpp:26</a></div></div>
 <div class="ttc" id="aclassfabomatic_1_1_saved_config_xhtml_aaa3197d962aace1f5548a5586bcc97c4"><div class="ttname"><a href="classfabomatic_1_1_saved_config.xhtml#aaa3197d962aace1f5548a5586bcc97c4">fabomatic::SavedConfig::JSON_DOC_SIZE</a></div><div class="ttdeci">static constexpr auto JSON_DOC_SIZE</div><div class="ttdef"><b>Definition</b> <a href="_saved_config_8hpp_source.xhtml#l00023">SavedConfig.hpp:23</a></div></div>
 <div class="ttc" id="aclassfabomatic_1_1_saved_config_xhtml_ad6d77281946b603617f828d2e4a1578d"><div class="ttname"><a href="classfabomatic_1_1_saved_config.xhtml#ad6d77281946b603617f828d2e4a1578d">fabomatic::SavedConfig::json_buffer</a></div><div class="ttdeci">static std::string json_buffer</div><div class="ttdef"><b>Definition</b> <a href="_saved_config_8hpp_source.xhtml#l00025">SavedConfig.hpp:25</a></div></div>
+<div class="ttc" id="anamespacefabomatic_1_1_diag_xhtml_a3bf7f590d7625d335835afc4958b94ed"><div class="ttname"><a href="namespacefabomatic_1_1_diag.xhtml#a3bf7f590d7625d335835afc4958b94ed">fabomatic::Diag::begin</a></div><div class="ttdeci">auto begin(bool hardware_ok, const Tasks::Scheduler &amp;scheduler) -&gt; void</div><div class="ttdoc">Starts listening. Must be called once the network stack is up.</div><div class="ttdef"><b>Definition</b> <a href="_diag_8cpp_source.xhtml#l00110">Diag.cpp:110</a></div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="_saved_config_8hpp_source.xhtml#l00026">buffer_mutex</a>, <a class="el" href="_saved_config_8hpp_source.xhtml#l00025">json_buffer</a>, and <a class="el" href="_logging_8hpp_source.xhtml#l00009">TAG</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="_o_t_a_8cpp_source.xhtml#l00033">fabomatic::getConfig()</a>, <a class="el" href="_auth_provider_8cpp_source.xhtml#l00168">fabomatic::AuthProvider::loadCache()</a>, <a class="el" href="_board_logic_8cpp_source.xhtml#l00452">fabomatic::BoardLogic::reconfigure()</a>, <a class="el" href="_fab_backend_8cpp_source.xhtml#l00690">fabomatic::FabBackend::saveBuffer()</a>, <a class="el" href="_auth_provider_8cpp_source.xhtml#l00188">fabomatic::AuthProvider::saveCache()</a>, <a class="el" href="test__logic_8cpp_source.xhtml#l00350">setup()</a>, <a class="el" href="test__logic_8cpp_source.xhtml#l00335">setUp()</a>, <a class="el" href="test__savedconfig_8cpp_source.xhtml#l00048">fabomatic::tests::test_changes()</a>, <a class="el" href="test__savedconfig_8cpp_source.xhtml#l00022">fabomatic::tests::test_defaults()</a>, <a class="el" href="test__mqtt_8cpp_source.xhtml#l00186">fabomatic::tests::test_fabserver_calls()</a>, <a class="el" href="test__savedconfig_8cpp_source.xhtml#l00152">fabomatic::tests::test_magic_number()</a>, <a class="el" href="test__logic_8cpp_source.xhtml#l00308">fabomatic::tests::test_messages_buffered()</a>, <a class="el" href="test__savedconfig_8cpp_source.xhtml#l00094">fabomatic::tests::test_rfid_cache()</a>, and <a class="el" href="test__mqtt_8cpp_source.xhtml#l00150">fabomatic::tests::test_start_broker()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_o_t_a_8cpp_source.xhtml#l00033">fabomatic::getConfig()</a>, <a class="el" href="_auth_provider_8cpp_source.xhtml#l00162">fabomatic::AuthProvider::loadCache()</a>, <a class="el" href="_board_logic_8cpp_source.xhtml#l00482">fabomatic::BoardLogic::reconfigure()</a>, <a class="el" href="_diag_8cpp_source.xhtml#l00035">fabomatic::Diag::anonymous_namespace{Diag.cpp}::report()</a>, <a class="el" href="_fab_backend_8cpp_source.xhtml#l00731">fabomatic::FabBackend::saveBuffer()</a>, <a class="el" href="_auth_provider_8cpp_source.xhtml#l00182">fabomatic::AuthProvider::saveCache()</a>, <a class="el" href="test__logic_8cpp_source.xhtml#l00404">setup()</a>, <a class="el" href="test__logic_8cpp_source.xhtml#l00389">setUp()</a>, <a class="el" href="test__mqtt_8cpp_source.xhtml#l00571">fabomatic::tests::test_backend_assign()</a>, <a class="el" href="test__savedconfig_8cpp_source.xhtml#l00458">fabomatic::tests::test_buffer_trimmed_on_save()</a>, <a class="el" href="test__savedconfig_8cpp_source.xhtml#l00048">fabomatic::tests::test_changes()</a>, <a class="el" href="test__mqtt_8cpp_source.xhtml#l00103">fabomatic::tests::test_create_buffered_messages()</a>, <a class="el" href="test__savedconfig_8cpp_source.xhtml#l00022">fabomatic::tests::test_defaults()</a>, <a class="el" href="test__mqtt_8cpp_source.xhtml#l00191">fabomatic::tests::test_fabserver_calls()</a>, <a class="el" href="test__savedconfig_8cpp_source.xhtml#l00265">fabomatic::tests::test_machine_id()</a>, <a class="el" href="test__savedconfig_8cpp_source.xhtml#l00226">fabomatic::tests::test_machine_name()</a>, <a class="el" href="test__savedconfig_8cpp_source.xhtml#l00182">fabomatic::tests::test_magic_number()</a>, <a class="el" href="test__logic_8cpp_source.xhtml#l00362">fabomatic::tests::test_messages_buffered()</a>, <a class="el" href="test__mqtt_8cpp_source.xhtml#l00490">fabomatic::tests::test_normal_use()</a>, <a class="el" href="test__savedconfig_8cpp_source.xhtml#l00429">fabomatic::tests::test_oversized_config()</a>, <a class="el" href="test__savedconfig_8cpp_source.xhtml#l00094">fabomatic::tests::test_rfid_cache()</a>, <a class="el" href="test__mqtt_8cpp_source.xhtml#l00155">fabomatic::tests::test_start_broker()</a>, and <a class="el" href="test__logic_8cpp_source.xhtml#l00311">fabomatic::tests::test_unassigned_board()</a>.</p>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><div class="zoom"><iframe scrolling="no" frameborder="0" src="classfabomatic_1_1_saved_config_aca3fe97dfa74c005d47ffef700392d99_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="ad9978bdc671ea8d626ee042f0f498664" name="ad9978bdc671ea8d626ee042f0f498664"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad9978bdc671ea8d626ee042f0f498664">&#9670;&#160;</a></span>SaveMachineID()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto fabomatic::SavedConfig::SaveMachineID </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_machine_i_d.xhtml">MachineID</a>&#160;</td>
+          <td class="paramname"><em>id</em></td><td>)</td>
+          <td> -&gt; bool</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Persists the machine ID in the saved configuration, leaving the other settings untouched. </p>
+<p>The saved machine name is dropped when the ID changes: it belongs to the previous machine. </p><dl class="section return"><dt>Returns</dt><dd>true if the ID is saved </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="_saved_config_8cpp_source.xhtml#l00046">46</a> of file <a class="el" href="_saved_config_8cpp_source.xhtml">SavedConfig.cpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   47</span>  {</div>
+<div class="line"><span class="lineno">   48</span>    <span class="keyword">auto</span> config = <a class="code hl_function" href="classfabomatic_1_1_saved_config.xhtml#aca3fe97dfa74c005d47ffef700392d99">LoadFromEEPROM</a>().value_or(<a class="code hl_function" href="classfabomatic_1_1_saved_config.xhtml#a3a6f62510c34ed7a4491022e4e43b9c2">DefaultConfig</a>());</div>
+<div class="line"><span class="lineno">   49</span>    <span class="keywordflow">if</span> (config.getMachineID().id != <span class="keywordtype">id</span>.id)</div>
+<div class="line"><span class="lineno">   50</span>    {</div>
+<div class="line"><span class="lineno">   51</span>      <span class="comment">// The saved name belongs to the previous machine</span></div>
+<div class="line"><span class="lineno">   52</span>      config.machine_name.clear();</div>
+<div class="line"><span class="lineno">   53</span>    }</div>
+<div class="line"><span class="lineno">   54</span>    config.setMachineID(<span class="keywordtype">id</span>);</div>
+<div class="line"><span class="lineno">   55</span>    <span class="keywordflow">return</span> config.SaveToEEPROM();</div>
+<div class="line"><span class="lineno">   56</span>  }</div>
+</div><!-- fragment -->
+<p class="reference">Referenced by <a class="el" href="_board_logic_8cpp_source.xhtml#l00696">fabomatic::BoardLogic::assignMachine()</a>, <a class="el" href="test__mqtt_8cpp_source.xhtml#l00571">fabomatic::tests::test_backend_assign()</a>, <a class="el" href="test__savedconfig_8cpp_source.xhtml#l00265">fabomatic::tests::test_machine_id()</a>, and <a class="el" href="test__logic_8cpp_source.xhtml#l00311">fabomatic::tests::test_unassigned_board()</a>.</p>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="classfabomatic_1_1_saved_config_ad9978bdc671ea8d626ee042f0f498664_icgraph.svg" width="658" height="232"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="afb41259cd54f5eae23757ccc05f3ec25" name="afb41259cd54f5eae23757ccc05f3ec25"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afb41259cd54f5eae23757ccc05f3ec25">&#9670;&#160;</a></span>SaveMachineName()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto fabomatic::SavedConfig::SaveMachineName </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;&#160;</td>
+          <td class="paramname"><em>name</em></td><td>)</td>
+          <td> -&gt; bool</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Persists the machine name in the saved configuration, leaving the other settings untouched. </p>
+<dl class="section return"><dt>Returns</dt><dd>true if the name is saved </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="_saved_config_8cpp_source.xhtml#l00039">39</a> of file <a class="el" href="_saved_config_8cpp_source.xhtml">SavedConfig.cpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   40</span>  {</div>
+<div class="line"><span class="lineno">   41</span>    <span class="keyword">auto</span> config = <a class="code hl_function" href="classfabomatic_1_1_saved_config.xhtml#aca3fe97dfa74c005d47ffef700392d99">LoadFromEEPROM</a>().value_or(<a class="code hl_function" href="classfabomatic_1_1_saved_config.xhtml#a3a6f62510c34ed7a4491022e4e43b9c2">DefaultConfig</a>());</div>
+<div class="line"><span class="lineno">   42</span>    config.setMachineName(name);</div>
+<div class="line"><span class="lineno">   43</span>    <span class="keywordflow">return</span> config.SaveToEEPROM();</div>
+<div class="line"><span class="lineno">   44</span>  }</div>
+</div><!-- fragment -->
+<p class="reference">Referenced by <a class="el" href="_board_logic_8cpp_source.xhtml#l00042">fabomatic::BoardLogic::refreshFromServer()</a>, <a class="el" href="test__savedconfig_8cpp_source.xhtml#l00265">fabomatic::tests::test_machine_id()</a>, and <a class="el" href="test__savedconfig_8cpp_source.xhtml#l00226">fabomatic::tests::test_machine_name()</a>.</p>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" frameborder="0" src="classfabomatic_1_1_saved_config_afb41259cd54f5eae23757ccc05f3ec25_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>
@@ -569,51 +731,59 @@ Here is the caller graph for this function:</div>
 </div><div class="memdoc">
 
 <p>Saves the configuration to EEPROM. </p>
-<dl class="section return"><dt>Returns</dt><dd>true if successful </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>true if successful, false if the write failed or the configuration exceeds MAX_JSON_SIZE (nothing is written then, the previous contents stay valid) </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="_saved_config_8cpp_source.xhtml#l00172">172</a> of file <a class="el" href="_saved_config_8cpp_source.xhtml">SavedConfig.cpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  173</span>  {</div>
-<div class="line"><span class="lineno">  174</span>    std::lock_guard&lt;std::mutex&gt; lock(<a class="code hl_variable" href="classfabomatic_1_1_saved_config.xhtml#a61d7db837cadfbba5b5036d77904e6c3">SavedConfig::buffer_mutex</a>);</div>
-<div class="line"><span class="lineno">  175</span>    <a class="code hl_variable" href="classfabomatic_1_1_saved_config.xhtml#ad6d77281946b603617f828d2e4a1578d">json_buffer</a>.resize(<a class="code hl_variable" href="classfabomatic_1_1_saved_config.xhtml#aaa3197d962aace1f5548a5586bcc97c4">JSON_DOC_SIZE</a>);</div>
-<div class="line"><span class="lineno">  176</span>    std::fill(<a class="code hl_variable" href="classfabomatic_1_1_saved_config.xhtml#ad6d77281946b603617f828d2e4a1578d">SavedConfig::json_buffer</a>.begin(), <a class="code hl_variable" href="classfabomatic_1_1_saved_config.xhtml#ad6d77281946b603617f828d2e4a1578d">SavedConfig::json_buffer</a>.begin() + <a class="code hl_variable" href="classfabomatic_1_1_saved_config.xhtml#ad6d77281946b603617f828d2e4a1578d">SavedConfig::json_buffer</a>.size(), <span class="charliteral">&#39;\0&#39;</span>);</div>
-<div class="line"><span class="lineno">  177</span> </div>
-<div class="line"><span class="lineno">  178</span>    <span class="keywordflow">if</span> (!EEPROM.begin(<a class="code hl_variable" href="classfabomatic_1_1_saved_config.xhtml#aaa3197d962aace1f5548a5586bcc97c4">JSON_DOC_SIZE</a>))</div>
-<div class="line"><span class="lineno">  179</span>    {</div>
-<div class="line"><span class="lineno">  180</span>      ESP_LOGE(<a class="code hl_variable" href="_logging_8hpp.xhtml#a4ef5b5f197804a60836ab1e8907d8301">TAG</a>, <span class="stringliteral">&quot;SavedConfig::SaveToEEPROM() : EEPROM.begin failed&quot;</span>);</div>
-<div class="line"><span class="lineno">  181</span>      <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  182</span>    }</div>
-<div class="line"><span class="lineno">  183</span> </div>
-<div class="line"><span class="lineno">  184</span>    <span class="keyword">const</span> <span class="keyword">auto</span> &amp;doc = <a class="code hl_function" href="classfabomatic_1_1_saved_config.xhtml#ae0af7670707ed5a51c69197eb6fadbe5">toJsonDocument</a>();</div>
-<div class="line"><span class="lineno">  185</span>    serializeJson(doc, <a class="code hl_variable" href="classfabomatic_1_1_saved_config.xhtml#ad6d77281946b603617f828d2e4a1578d">SavedConfig::json_buffer</a>);</div>
-<div class="line"><span class="lineno">  186</span> </div>
-<div class="line"><span class="lineno">  187</span>    <a class="code hl_variable" href="classfabomatic_1_1_saved_config.xhtml#ad6d77281946b603617f828d2e4a1578d">json_buffer</a>.resize(<a class="code hl_variable" href="classfabomatic_1_1_saved_config.xhtml#aaa3197d962aace1f5548a5586bcc97c4">JSON_DOC_SIZE</a>); <span class="comment">// Ensure the buffer is the correct size as serialize may have resized it</span></div>
-<div class="line"><span class="lineno">  188</span> </div>
-<div class="line"><span class="lineno">  189</span>    <span class="keywordflow">for</span> (<span class="keyword">auto</span> i = 0; i &lt; <a class="code hl_variable" href="classfabomatic_1_1_saved_config.xhtml#aaa3197d962aace1f5548a5586bcc97c4">JSON_DOC_SIZE</a>; i++)</div>
-<div class="line"><span class="lineno">  190</span>    {</div>
-<div class="line"><span class="lineno">  191</span>      <span class="keyword">const</span> <span class="keywordtype">char</span> c = <a class="code hl_variable" href="classfabomatic_1_1_saved_config.xhtml#ad6d77281946b603617f828d2e4a1578d">SavedConfig::json_buffer</a>[i];</div>
-<div class="line"><span class="lineno">  192</span>      EEPROM.writeChar(i, c);</div>
-<div class="line"><span class="lineno">  193</span>      <span class="keywordflow">if</span> (c == <span class="charliteral">&#39;\0&#39;</span>)</div>
-<div class="line"><span class="lineno">  194</span>      {</div>
-<div class="line"><span class="lineno">  195</span>        <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">  196</span>      }</div>
-<div class="line"><span class="lineno">  197</span>    }</div>
-<div class="line"><span class="lineno">  198</span> </div>
-<div class="line"><span class="lineno">  199</span>    <span class="keyword">auto</span> result = EEPROM.commit();</div>
-<div class="line"><span class="lineno">  200</span> </div>
-<div class="line"><span class="lineno">  201</span>    <span class="keywordflow">if</span> (result)</div>
-<div class="line"><span class="lineno">  202</span>    {</div>
-<div class="line"><span class="lineno">  203</span>      ESP_LOGD(<a class="code hl_variable" href="_logging_8hpp.xhtml#a4ef5b5f197804a60836ab1e8907d8301">TAG</a>, <span class="stringliteral">&quot;EEPROM commit success&quot;</span>);</div>
-<div class="line"><span class="lineno">  204</span>      <span class="keywordflow">return</span> result;</div>
-<div class="line"><span class="lineno">  205</span>    }</div>
-<div class="line"><span class="lineno">  206</span> </div>
-<div class="line"><span class="lineno">  207</span>    ESP_LOGE(<a class="code hl_variable" href="_logging_8hpp.xhtml#a4ef5b5f197804a60836ab1e8907d8301">TAG</a>, <span class="stringliteral">&quot;EEPROM commit failure&quot;</span>);</div>
-<div class="line"><span class="lineno">  208</span>    <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  209</span>  }</div>
-<div class="ttc" id="aclassfabomatic_1_1_saved_config_xhtml_ae0af7670707ed5a51c69197eb6fadbe5"><div class="ttname"><a href="classfabomatic_1_1_saved_config.xhtml#ae0af7670707ed5a51c69197eb6fadbe5">fabomatic::SavedConfig::toJsonDocument</a></div><div class="ttdeci">auto toJsonDocument() const -&gt; JsonDocument</div><div class="ttdoc">Serialize the current configuration into a JsonDocument.</div><div class="ttdef"><b>Definition</b> <a href="_saved_config_8cpp_source.xhtml#l00088">SavedConfig.cpp:88</a></div></div>
+<p class="definition">Definition at line <a class="el" href="_saved_config_8cpp_source.xhtml#l00215">215</a> of file <a class="el" href="_saved_config_8cpp_source.xhtml">SavedConfig.cpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  216</span>  {</div>
+<div class="line"><span class="lineno">  217</span>    std::lock_guard&lt;std::mutex&gt; lock(<a class="code hl_variable" href="classfabomatic_1_1_saved_config.xhtml#a61d7db837cadfbba5b5036d77904e6c3">SavedConfig::buffer_mutex</a>);</div>
+<div class="line"><span class="lineno">  218</span>    <a class="code hl_variable" href="classfabomatic_1_1_saved_config.xhtml#ad6d77281946b603617f828d2e4a1578d">json_buffer</a>.resize(<a class="code hl_variable" href="classfabomatic_1_1_saved_config.xhtml#aaa3197d962aace1f5548a5586bcc97c4">JSON_DOC_SIZE</a>);</div>
+<div class="line"><span class="lineno">  219</span>    std::fill(<a class="code hl_variable" href="classfabomatic_1_1_saved_config.xhtml#ad6d77281946b603617f828d2e4a1578d">SavedConfig::json_buffer</a>.<a class="code hl_function" href="namespacefabomatic_1_1_diag.xhtml#a3bf7f590d7625d335835afc4958b94ed">begin</a>(), <a class="code hl_variable" href="classfabomatic_1_1_saved_config.xhtml#ad6d77281946b603617f828d2e4a1578d">SavedConfig::json_buffer</a>.<a class="code hl_function" href="namespacefabomatic_1_1_diag.xhtml#a3bf7f590d7625d335835afc4958b94ed">begin</a>() + <a class="code hl_variable" href="classfabomatic_1_1_saved_config.xhtml#ad6d77281946b603617f828d2e4a1578d">SavedConfig::json_buffer</a>.size(), <span class="charliteral">&#39;\0&#39;</span>);</div>
+<div class="line"><span class="lineno">  220</span> </div>
+<div class="line"><span class="lineno">  221</span>    <span class="keywordflow">if</span> (!EEPROM.begin(<a class="code hl_variable" href="classfabomatic_1_1_saved_config.xhtml#aaa3197d962aace1f5548a5586bcc97c4">JSON_DOC_SIZE</a>))</div>
+<div class="line"><span class="lineno">  222</span>    {</div>
+<div class="line"><span class="lineno">  223</span>      ESP_LOGE(<a class="code hl_variable" href="_logging_8hpp.xhtml#a4ef5b5f197804a60836ab1e8907d8301">TAG</a>, <span class="stringliteral">&quot;SavedConfig::SaveToEEPROM() : EEPROM.begin failed&quot;</span>);</div>
+<div class="line"><span class="lineno">  224</span>      <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  225</span>    }</div>
+<div class="line"><span class="lineno">  226</span> </div>
+<div class="line"><span class="lineno">  227</span>    <span class="keyword">const</span> <span class="keyword">auto</span> &amp;doc = <a class="code hl_function" href="classfabomatic_1_1_saved_config.xhtml#ae0af7670707ed5a51c69197eb6fadbe5">toJsonDocument</a>();</div>
+<div class="line"><span class="lineno">  228</span> </div>
+<div class="line"><span class="lineno">  229</span>    <span class="comment">// A truncated JSON text cannot be read back: the whole configuration would be lost at next boot</span></div>
+<div class="line"><span class="lineno">  230</span>    <span class="keywordflow">if</span> (<span class="keyword">const</span> <span class="keyword">auto</span> needed = measureJson(doc); needed &gt; <a class="code hl_variable" href="classfabomatic_1_1_saved_config.xhtml#a1e85b1083cee2bfc9de376b5d39d37be">MAX_JSON_SIZE</a>)</div>
+<div class="line"><span class="lineno">  231</span>    {</div>
+<div class="line"><span class="lineno">  232</span>      ESP_LOGE(<a class="code hl_variable" href="_logging_8hpp.xhtml#a4ef5b5f197804a60836ab1e8907d8301">TAG</a>, <span class="stringliteral">&quot;SavedConfig::SaveToEEPROM() : configuration is too large (%zu &gt; %zu bytes), not saved&quot;</span>, needed, <a class="code hl_variable" href="classfabomatic_1_1_saved_config.xhtml#a1e85b1083cee2bfc9de376b5d39d37be">MAX_JSON_SIZE</a>);</div>
+<div class="line"><span class="lineno">  233</span>      <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  234</span>    }</div>
+<div class="line"><span class="lineno">  235</span> </div>
+<div class="line"><span class="lineno">  236</span>    serializeJson(doc, <a class="code hl_variable" href="classfabomatic_1_1_saved_config.xhtml#ad6d77281946b603617f828d2e4a1578d">SavedConfig::json_buffer</a>);</div>
+<div class="line"><span class="lineno">  237</span> </div>
+<div class="line"><span class="lineno">  238</span>    <a class="code hl_variable" href="classfabomatic_1_1_saved_config.xhtml#ad6d77281946b603617f828d2e4a1578d">json_buffer</a>.resize(<a class="code hl_variable" href="classfabomatic_1_1_saved_config.xhtml#aaa3197d962aace1f5548a5586bcc97c4">JSON_DOC_SIZE</a>); <span class="comment">// Ensure the buffer is the correct size as serialize may have resized it</span></div>
+<div class="line"><span class="lineno">  239</span> </div>
+<div class="line"><span class="lineno">  240</span>    <span class="keywordflow">for</span> (<span class="keyword">auto</span> i = 0; i &lt; <a class="code hl_variable" href="classfabomatic_1_1_saved_config.xhtml#aaa3197d962aace1f5548a5586bcc97c4">JSON_DOC_SIZE</a>; i++)</div>
+<div class="line"><span class="lineno">  241</span>    {</div>
+<div class="line"><span class="lineno">  242</span>      <span class="keyword">const</span> <span class="keywordtype">char</span> c = <a class="code hl_variable" href="classfabomatic_1_1_saved_config.xhtml#ad6d77281946b603617f828d2e4a1578d">SavedConfig::json_buffer</a>[i];</div>
+<div class="line"><span class="lineno">  243</span>      EEPROM.writeChar(i, c);</div>
+<div class="line"><span class="lineno">  244</span>      <span class="keywordflow">if</span> (c == <span class="charliteral">&#39;\0&#39;</span>)</div>
+<div class="line"><span class="lineno">  245</span>      {</div>
+<div class="line"><span class="lineno">  246</span>        <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  247</span>      }</div>
+<div class="line"><span class="lineno">  248</span>    }</div>
+<div class="line"><span class="lineno">  249</span> </div>
+<div class="line"><span class="lineno">  250</span>    <span class="keyword">auto</span> result = EEPROM.commit();</div>
+<div class="line"><span class="lineno">  251</span> </div>
+<div class="line"><span class="lineno">  252</span>    <span class="keywordflow">if</span> (result)</div>
+<div class="line"><span class="lineno">  253</span>    {</div>
+<div class="line"><span class="lineno">  254</span>      ESP_LOGD(<a class="code hl_variable" href="_logging_8hpp.xhtml#a4ef5b5f197804a60836ab1e8907d8301">TAG</a>, <span class="stringliteral">&quot;EEPROM commit success&quot;</span>);</div>
+<div class="line"><span class="lineno">  255</span>      <span class="keywordflow">return</span> result;</div>
+<div class="line"><span class="lineno">  256</span>    }</div>
+<div class="line"><span class="lineno">  257</span> </div>
+<div class="line"><span class="lineno">  258</span>    ESP_LOGE(<a class="code hl_variable" href="_logging_8hpp.xhtml#a4ef5b5f197804a60836ab1e8907d8301">TAG</a>, <span class="stringliteral">&quot;EEPROM commit failure&quot;</span>);</div>
+<div class="line"><span class="lineno">  259</span>    <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  260</span>  }</div>
+<div class="ttc" id="aclassfabomatic_1_1_saved_config_xhtml_a1e85b1083cee2bfc9de376b5d39d37be"><div class="ttname"><a href="classfabomatic_1_1_saved_config.xhtml#a1e85b1083cee2bfc9de376b5d39d37be">fabomatic::SavedConfig::MAX_JSON_SIZE</a></div><div class="ttdeci">static constexpr size_t MAX_JSON_SIZE</div><div class="ttdoc">Largest JSON text which fits in the flash area (one byte is kept for the terminator)</div><div class="ttdef"><b>Definition</b> <a href="_saved_config_8hpp_source.xhtml#l00045">SavedConfig.hpp:45</a></div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="_saved_config_8hpp_source.xhtml#l00026">buffer_mutex</a>, <a class="el" href="_saved_config_8hpp_source.xhtml#l00025">json_buffer</a>, <a class="el" href="_saved_config_8hpp_source.xhtml#l00023">JSON_DOC_SIZE</a>, <a class="el" href="_logging_8hpp_source.xhtml#l00009">TAG</a>, and <a class="el" href="_saved_config_8cpp_source.xhtml#l00088">toJsonDocument()</a>.</p>
+<p class="reference">References <a class="el" href="_saved_config_8hpp_source.xhtml#l00026">buffer_mutex</a>, <a class="el" href="_saved_config_8hpp_source.xhtml#l00025">json_buffer</a>, <a class="el" href="_saved_config_8hpp_source.xhtml#l00023">JSON_DOC_SIZE</a>, <a class="el" href="_saved_config_8hpp_source.xhtml#l00045">MAX_JSON_SIZE</a>, <a class="el" href="_logging_8hpp_source.xhtml#l00009">TAG</a>, and <a class="el" href="_saved_config_8cpp_source.xhtml#l00124">toJsonDocument()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="_auth_provider_8cpp_source.xhtml#l00188">fabomatic::AuthProvider::saveCache()</a>, <a class="el" href="test__mqtt_8cpp_source.xhtml#l00566">setup()</a>, and <a class="el" href="test__savedconfig_8cpp_source.xhtml#l00048">fabomatic::tests::test_changes()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_auth_provider_8cpp_source.xhtml#l00182">fabomatic::AuthProvider::saveCache()</a>, <a class="el" href="test__mqtt_8cpp_source.xhtml#l00636">setup()</a>, and <a class="el" href="test__savedconfig_8cpp_source.xhtml#l00048">fabomatic::tests::test_changes()</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -650,11 +820,53 @@ Here is the caller graph for this function:</div>
 <div class="line"><span class="lineno">   21</span>    <a class="code hl_variable" href="classfabomatic_1_1_saved_config.xhtml#aa2312c6cebb6b73f66e9f8238cb1b17f">machine_id</a> = std::to_string(<span class="keywordtype">id</span>);</div>
 <div class="line"><span class="lineno">   22</span>  }</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="_saved_config_8cpp_source.xhtml#l00028">DefaultConfig()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_saved_config_8cpp_source.xhtml#l00058">DefaultConfig()</a>.</p>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><div class="zoom"><iframe scrolling="no" frameborder="0" src="classfabomatic_1_1_saved_config_a4ada414d31749dcd736a3fec3f759605_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a08d97c5daa6dc4be6b72e44db7f59193" name="a08d97c5daa6dc4be6b72e44db7f59193"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a08d97c5daa6dc4be6b72e44db7f59193">&#9670;&#160;</a></span>setMachineName()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto fabomatic::SavedConfig::setMachineName </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;&#160;</td>
+          <td class="paramname"><em>name</em></td><td>)</td>
+          <td> -&gt; void</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Sets the machine name, shortened to <a class="el" href="namespacefabomatic_1_1conf_1_1common.xhtml#adbab6b12354a0649d0cba156900d9bfb" title="Maximum length of saved string in WiFiManager portal.">conf::common::STR_MAX_LENGTH</a> bytes if needed. </p>
+
+<p class="definition">Definition at line <a class="el" href="_saved_config_8cpp_source.xhtml#l00028">28</a> of file <a class="el" href="_saved_config_8cpp_source.xhtml">SavedConfig.cpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   29</span>  {</div>
+<div class="line"><span class="lineno">   30</span>    <span class="keyword">auto</span> len = std::min&lt;size_t&gt;(name.size(), <a class="code hl_variable" href="namespacefabomatic_1_1conf_1_1common.xhtml#adbab6b12354a0649d0cba156900d9bfb">conf::common::STR_MAX_LENGTH</a>);</div>
+<div class="line"><span class="lineno">   31</span>    <span class="comment">// Do not cut a multi-byte UTF-8 character in the middle</span></div>
+<div class="line"><span class="lineno">   32</span>    <span class="keywordflow">while</span> (len &gt; 0 &amp;&amp; len &lt; name.size() &amp;&amp; (<span class="keyword">static_cast&lt;</span>uint8_t<span class="keyword">&gt;</span>(name[len]) &amp; 0xC0) == 0x80)</div>
+<div class="line"><span class="lineno">   33</span>    {</div>
+<div class="line"><span class="lineno">   34</span>      len--;</div>
+<div class="line"><span class="lineno">   35</span>    }</div>
+<div class="line"><span class="lineno">   36</span>    <a class="code hl_variable" href="classfabomatic_1_1_saved_config.xhtml#a1579c34c0d2394e0c17d82c6779ad7d9">machine_name</a> = name.substr(0, len);</div>
+<div class="line"><span class="lineno">   37</span>  }</div>
+<div class="ttc" id="aclassfabomatic_1_1_saved_config_xhtml_a1579c34c0d2394e0c17d82c6779ad7d9"><div class="ttname"><a href="classfabomatic_1_1_saved_config.xhtml#a1579c34c0d2394e0c17d82c6779ad7d9">fabomatic::SavedConfig::machine_name</a></div><div class="ttdeci">std::string machine_name</div><div class="ttdoc">Last machine name received from the backend, shown at boot until the backend answers.</div><div class="ttdef"><b>Definition</b> <a href="_saved_config_8hpp_source.xhtml#l00077">SavedConfig.hpp:77</a></div></div>
+<div class="ttc" id="anamespacefabomatic_1_1conf_1_1common_xhtml_adbab6b12354a0649d0cba156900d9bfb"><div class="ttname"><a href="namespacefabomatic_1_1conf_1_1common.xhtml#adbab6b12354a0649d0cba156900d9bfb">fabomatic::conf::common::STR_MAX_LENGTH</a></div><div class="ttdeci">constexpr auto STR_MAX_LENGTH</div><div class="ttdoc">Maximum length of saved string in WiFiManager portal.</div><div class="ttdef"><b>Definition</b> <a href="conf_8hpp_source.xhtml#l00194">conf.hpp:194</a></div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="conf_8hpp_source.xhtml#l00194">fabomatic::conf::common::STR_MAX_LENGTH</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="_saved_config_8cpp_source.xhtml#l00156">fromJsonDocument()</a>, and <a class="el" href="test__savedconfig_8cpp_source.xhtml#l00226">fabomatic::tests::test_machine_name()</a>.</p>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="classfabomatic_1_1_saved_config_a08d97c5daa6dc4be6b72e44db7f59193_icgraph.svg" width="475" height="118"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
@@ -685,53 +897,54 @@ Here is the caller graph for this function:</div>
 <p>Serialize the current configuration into a JsonDocument. </p>
 <dl class="section return"><dt>Returns</dt><dd>JsonDocument </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="_saved_config_8cpp_source.xhtml#l00088">88</a> of file <a class="el" href="_saved_config_8cpp_source.xhtml">SavedConfig.cpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   89</span>  {</div>
-<div class="line"><span class="lineno">   90</span>    JsonDocument doc;</div>
-<div class="line"><span class="lineno">   91</span>    <a class="code hl_variable" href="classfabomatic_1_1_saved_config.xhtml#a9429975f9694b85cf53cc364cd135ac5">magic_number</a> = <a class="code hl_variable" href="classfabomatic_1_1_saved_config.xhtml#a07246e58a5381b0edc2147965a0a8f99">MAGIC_NUMBER</a>;</div>
-<div class="line"><span class="lineno">   92</span>    doc[<span class="stringliteral">&quot;disablePortal&quot;</span>] = <a class="code hl_variable" href="classfabomatic_1_1_saved_config.xhtml#a6510074227a78d4f5093b7aed88bdbef">disablePortal</a>;</div>
-<div class="line"><span class="lineno">   93</span>    doc[<span class="stringliteral">&quot;bootCount&quot;</span>] = <a class="code hl_variable" href="classfabomatic_1_1_saved_config.xhtml#a3c6fb5f59883891b0ea3240a8bb8aaee">bootCount</a>;</div>
-<div class="line"><span class="lineno">   94</span>    doc[<span class="stringliteral">&quot;ssid&quot;</span>] = <a class="code hl_variable" href="classfabomatic_1_1_saved_config.xhtml#abccca47e85f3214c2ce780230bfe7f49">ssid</a>;</div>
-<div class="line"><span class="lineno">   95</span>    doc[<span class="stringliteral">&quot;password&quot;</span>] = <a class="code hl_variable" href="classfabomatic_1_1_saved_config.xhtml#a8f7b5fba524d14a66ed1eaeda08a7e0d">password</a>;</div>
-<div class="line"><span class="lineno">   96</span>    doc[<span class="stringliteral">&quot;mqtt_server&quot;</span>] = <a class="code hl_variable" href="classfabomatic_1_1_saved_config.xhtml#a8de320beb3e706c35582c049d3681c42">mqtt_server</a>;</div>
-<div class="line"><span class="lineno">   97</span>    doc[<span class="stringliteral">&quot;mqtt_user&quot;</span>] = <a class="code hl_variable" href="classfabomatic_1_1_saved_config.xhtml#a8cc620b09cef7aceaf7ec87e72dfcdc0">mqtt_user</a>;</div>
-<div class="line"><span class="lineno">   98</span>    doc[<span class="stringliteral">&quot;mqtt_password&quot;</span>] = <a class="code hl_variable" href="classfabomatic_1_1_saved_config.xhtml#a68004c1190623a027b2a1f41607cd33f">mqtt_password</a>;</div>
-<div class="line"><span class="lineno">   99</span>    doc[<span class="stringliteral">&quot;mqtt_switch_topic&quot;</span>] = <a class="code hl_variable" href="classfabomatic_1_1_saved_config.xhtml#a1c147278506b9cd2856798a7988d78ff">mqtt_switch_topic</a>;</div>
-<div class="line"><span class="lineno">  100</span>    doc[<span class="stringliteral">&quot;machine_id&quot;</span>] = <a class="code hl_variable" href="classfabomatic_1_1_saved_config.xhtml#aa2312c6cebb6b73f66e9f8238cb1b17f">machine_id</a>;</div>
-<div class="line"><span class="lineno">  101</span>    doc[<span class="stringliteral">&quot;magic_number&quot;</span>] = <a class="code hl_variable" href="classfabomatic_1_1_saved_config.xhtml#a9429975f9694b85cf53cc364cd135ac5">magic_number</a>;</div>
-<div class="line"><span class="lineno">  102</span>    <span class="keyword">auto</span> json_elem = doc.createNestedArray(<span class="stringliteral">&quot;cached_cards&quot;</span>);</div>
-<div class="line"><span class="lineno">  103</span>    <span class="keywordflow">for</span> (<span class="keyword">auto</span> idx = 0; idx &lt; <a class="code hl_variable" href="classfabomatic_1_1_saved_config.xhtml#a87190e0ef86890f51d972f3d2f024aa0">cachedRfid</a>.<a class="code hl_function" href="structfabomatic_1_1_cached_cards.xhtml#a128c3db6758b1e630855e673a44c585f">size</a>(); idx++)</div>
-<div class="line"><span class="lineno">  104</span>    {</div>
-<div class="line"><span class="lineno">  105</span>      <span class="keyword">const</span> <span class="keyword">auto</span> &amp;entry = <a class="code hl_variable" href="classfabomatic_1_1_saved_config.xhtml#a87190e0ef86890f51d972f3d2f024aa0">cachedRfid</a>[idx];</div>
-<div class="line"><span class="lineno">  106</span>      <span class="keywordflow">if</span> (entry.uid != 0) <span class="comment">// Skip empty entries</span></div>
-<div class="line"><span class="lineno">  107</span>      {</div>
-<div class="line"><span class="lineno">  108</span>        <span class="keyword">auto</span> obj = json_elem.createNestedObject();</div>
-<div class="line"><span class="lineno">  109</span>        obj[<span class="stringliteral">&quot;uid&quot;</span>] = entry.uid;</div>
-<div class="line"><span class="lineno">  110</span>        obj[<span class="stringliteral">&quot;level&quot;</span>] = <span class="keyword">static_cast&lt;</span>uint8_t<span class="keyword">&gt;</span>(entry.level);</div>
-<div class="line"><span class="lineno">  111</span>      }</div>
-<div class="line"><span class="lineno">  112</span>    }</div>
-<div class="line"><span class="lineno">  113</span> </div>
-<div class="line"><span class="lineno">  114</span>    <a class="code hl_variable" href="classfabomatic_1_1_saved_config.xhtml#a48a97bdcbb24fe8f5e2f36a173839cdf">message_buffer</a>.<a class="code hl_function" href="classfabomatic_1_1_buffer.xhtml#a72f029c82552ccea45eaf611f345c079">toJson</a>(doc, <span class="stringliteral">&quot;message_buffer&quot;</span>);</div>
-<div class="line"><span class="lineno">  115</span> </div>
-<div class="line"><span class="lineno">  116</span>    <span class="keywordflow">return</span> doc;</div>
-<div class="line"><span class="lineno">  117</span>  }</div>
+<p class="definition">Definition at line <a class="el" href="_saved_config_8cpp_source.xhtml#l00124">124</a> of file <a class="el" href="_saved_config_8cpp_source.xhtml">SavedConfig.cpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  125</span>  {</div>
+<div class="line"><span class="lineno">  126</span>    JsonDocument doc;</div>
+<div class="line"><span class="lineno">  127</span>    <a class="code hl_variable" href="classfabomatic_1_1_saved_config.xhtml#a9429975f9694b85cf53cc364cd135ac5">magic_number</a> = <a class="code hl_variable" href="classfabomatic_1_1_saved_config.xhtml#a07246e58a5381b0edc2147965a0a8f99">MAGIC_NUMBER</a>;</div>
+<div class="line"><span class="lineno">  128</span>    doc[<span class="stringliteral">&quot;disablePortal&quot;</span>] = <a class="code hl_variable" href="classfabomatic_1_1_saved_config.xhtml#a6510074227a78d4f5093b7aed88bdbef">disablePortal</a>;</div>
+<div class="line"><span class="lineno">  129</span>    doc[<span class="stringliteral">&quot;bootCount&quot;</span>] = <a class="code hl_variable" href="classfabomatic_1_1_saved_config.xhtml#a3c6fb5f59883891b0ea3240a8bb8aaee">bootCount</a>;</div>
+<div class="line"><span class="lineno">  130</span>    doc[<span class="stringliteral">&quot;ssid&quot;</span>] = <a class="code hl_variable" href="classfabomatic_1_1_saved_config.xhtml#abccca47e85f3214c2ce780230bfe7f49">ssid</a>;</div>
+<div class="line"><span class="lineno">  131</span>    doc[<span class="stringliteral">&quot;password&quot;</span>] = <a class="code hl_variable" href="classfabomatic_1_1_saved_config.xhtml#a8f7b5fba524d14a66ed1eaeda08a7e0d">password</a>;</div>
+<div class="line"><span class="lineno">  132</span>    doc[<span class="stringliteral">&quot;mqtt_server&quot;</span>] = <a class="code hl_variable" href="classfabomatic_1_1_saved_config.xhtml#a8de320beb3e706c35582c049d3681c42">mqtt_server</a>;</div>
+<div class="line"><span class="lineno">  133</span>    doc[<span class="stringliteral">&quot;mqtt_user&quot;</span>] = <a class="code hl_variable" href="classfabomatic_1_1_saved_config.xhtml#a8cc620b09cef7aceaf7ec87e72dfcdc0">mqtt_user</a>;</div>
+<div class="line"><span class="lineno">  134</span>    doc[<span class="stringliteral">&quot;mqtt_password&quot;</span>] = <a class="code hl_variable" href="classfabomatic_1_1_saved_config.xhtml#a68004c1190623a027b2a1f41607cd33f">mqtt_password</a>;</div>
+<div class="line"><span class="lineno">  135</span>    doc[<span class="stringliteral">&quot;mqtt_switch_topic&quot;</span>] = <a class="code hl_variable" href="classfabomatic_1_1_saved_config.xhtml#a1c147278506b9cd2856798a7988d78ff">mqtt_switch_topic</a>;</div>
+<div class="line"><span class="lineno">  136</span>    doc[<span class="stringliteral">&quot;machine_id&quot;</span>] = <a class="code hl_variable" href="classfabomatic_1_1_saved_config.xhtml#aa2312c6cebb6b73f66e9f8238cb1b17f">machine_id</a>;</div>
+<div class="line"><span class="lineno">  137</span>    doc[<span class="stringliteral">&quot;machine_name&quot;</span>] = <a class="code hl_variable" href="classfabomatic_1_1_saved_config.xhtml#a1579c34c0d2394e0c17d82c6779ad7d9">machine_name</a>;</div>
+<div class="line"><span class="lineno">  138</span>    doc[<span class="stringliteral">&quot;magic_number&quot;</span>] = <a class="code hl_variable" href="classfabomatic_1_1_saved_config.xhtml#a9429975f9694b85cf53cc364cd135ac5">magic_number</a>;</div>
+<div class="line"><span class="lineno">  139</span>    <span class="keyword">auto</span> json_elem = doc.createNestedArray(<span class="stringliteral">&quot;cached_cards&quot;</span>);</div>
+<div class="line"><span class="lineno">  140</span>    <span class="keywordflow">for</span> (<span class="keyword">auto</span> idx = 0; idx &lt; <a class="code hl_variable" href="classfabomatic_1_1_saved_config.xhtml#a87190e0ef86890f51d972f3d2f024aa0">cachedRfid</a>.<a class="code hl_function" href="structfabomatic_1_1_cached_cards.xhtml#a128c3db6758b1e630855e673a44c585f">size</a>(); idx++)</div>
+<div class="line"><span class="lineno">  141</span>    {</div>
+<div class="line"><span class="lineno">  142</span>      <span class="keyword">const</span> <span class="keyword">auto</span> &amp;entry = <a class="code hl_variable" href="classfabomatic_1_1_saved_config.xhtml#a87190e0ef86890f51d972f3d2f024aa0">cachedRfid</a>[idx];</div>
+<div class="line"><span class="lineno">  143</span>      <span class="keywordflow">if</span> (entry.uid != 0) <span class="comment">// Skip empty entries</span></div>
+<div class="line"><span class="lineno">  144</span>      {</div>
+<div class="line"><span class="lineno">  145</span>        <span class="keyword">auto</span> obj = json_elem.createNestedObject();</div>
+<div class="line"><span class="lineno">  146</span>        obj[<span class="stringliteral">&quot;uid&quot;</span>] = entry.uid;</div>
+<div class="line"><span class="lineno">  147</span>        obj[<span class="stringliteral">&quot;level&quot;</span>] = <span class="keyword">static_cast&lt;</span>uint8_t<span class="keyword">&gt;</span>(entry.level);</div>
+<div class="line"><span class="lineno">  148</span>      }</div>
+<div class="line"><span class="lineno">  149</span>    }</div>
+<div class="line"><span class="lineno">  150</span> </div>
+<div class="line"><span class="lineno">  151</span>    <a class="code hl_variable" href="classfabomatic_1_1_saved_config.xhtml#a48a97bdcbb24fe8f5e2f36a173839cdf">message_buffer</a>.<a class="code hl_function" href="classfabomatic_1_1_buffer.xhtml#a72f029c82552ccea45eaf611f345c079">toJson</a>(doc, <span class="stringliteral">&quot;message_buffer&quot;</span>);</div>
+<div class="line"><span class="lineno">  152</span> </div>
+<div class="line"><span class="lineno">  153</span>    <span class="keywordflow">return</span> doc;</div>
+<div class="line"><span class="lineno">  154</span>  }</div>
 <div class="ttc" id="aclassfabomatic_1_1_buffer_xhtml_a72f029c82552ccea45eaf611f345c079"><div class="ttname"><a href="classfabomatic_1_1_buffer.xhtml#a72f029c82552ccea45eaf611f345c079">fabomatic::Buffer::toJson</a></div><div class="ttdeci">auto toJson(JsonDocument &amp;doc, const std::string &amp;element_name) const -&gt; void</div><div class="ttdef"><b>Definition</b> <a href="_buffered_msg_8cpp_source.xhtml#l00068">BufferedMsg.cpp:68</a></div></div>
-<div class="ttc" id="aclassfabomatic_1_1_saved_config_xhtml_a1c147278506b9cd2856798a7988d78ff"><div class="ttname"><a href="classfabomatic_1_1_saved_config.xhtml#a1c147278506b9cd2856798a7988d78ff">fabomatic::SavedConfig::mqtt_switch_topic</a></div><div class="ttdeci">std::string mqtt_switch_topic</div><div class="ttdoc">MQTT topic for mqtt switch (if available)</div><div class="ttdef"><b>Definition</b> <a href="_saved_config_8hpp_source.xhtml#l00062">SavedConfig.hpp:62</a></div></div>
-<div class="ttc" id="aclassfabomatic_1_1_saved_config_xhtml_a3c6fb5f59883891b0ea3240a8bb8aaee"><div class="ttname"><a href="classfabomatic_1_1_saved_config.xhtml#a3c6fb5f59883891b0ea3240a8bb8aaee">fabomatic::SavedConfig::bootCount</a></div><div class="ttdeci">size_t bootCount</div><div class="ttdoc">number of boot cycles</div><div class="ttdef"><b>Definition</b> <a href="_saved_config_8hpp_source.xhtml#l00069">SavedConfig.hpp:69</a></div></div>
-<div class="ttc" id="aclassfabomatic_1_1_saved_config_xhtml_a48a97bdcbb24fe8f5e2f36a173839cdf"><div class="ttname"><a href="classfabomatic_1_1_saved_config.xhtml#a48a97bdcbb24fe8f5e2f36a173839cdf">fabomatic::SavedConfig::message_buffer</a></div><div class="ttdeci">Buffer message_buffer</div><div class="ttdef"><b>Definition</b> <a href="_saved_config_8hpp_source.xhtml#l00074">SavedConfig.hpp:74</a></div></div>
-<div class="ttc" id="aclassfabomatic_1_1_saved_config_xhtml_a6510074227a78d4f5093b7aed88bdbef"><div class="ttname"><a href="classfabomatic_1_1_saved_config.xhtml#a6510074227a78d4f5093b7aed88bdbef">fabomatic::SavedConfig::disablePortal</a></div><div class="ttdeci">bool disablePortal</div><div class="ttdoc">if true, the FORCE_OPEN_PORTAL flag will be ignored</div><div class="ttdef"><b>Definition</b> <a href="_saved_config_8hpp_source.xhtml#l00072">SavedConfig.hpp:72</a></div></div>
-<div class="ttc" id="aclassfabomatic_1_1_saved_config_xhtml_a68004c1190623a027b2a1f41607cd33f"><div class="ttname"><a href="classfabomatic_1_1_saved_config.xhtml#a68004c1190623a027b2a1f41607cd33f">fabomatic::SavedConfig::mqtt_password</a></div><div class="ttdeci">std::string mqtt_password</div><div class="ttdoc">MQTT password.</div><div class="ttdef"><b>Definition</b> <a href="_saved_config_8hpp_source.xhtml#l00059">SavedConfig.hpp:59</a></div></div>
-<div class="ttc" id="aclassfabomatic_1_1_saved_config_xhtml_a87190e0ef86890f51d972f3d2f024aa0"><div class="ttname"><a href="classfabomatic_1_1_saved_config.xhtml#a87190e0ef86890f51d972f3d2f024aa0">fabomatic::SavedConfig::cachedRfid</a></div><div class="ttdeci">CachedCards cachedRfid</div><div class="ttdoc">list of cached RFID cards</div><div class="ttdef"><b>Definition</b> <a href="_saved_config_8hpp_source.xhtml#l00044">SavedConfig.hpp:44</a></div></div>
-<div class="ttc" id="aclassfabomatic_1_1_saved_config_xhtml_a8cc620b09cef7aceaf7ec87e72dfcdc0"><div class="ttname"><a href="classfabomatic_1_1_saved_config.xhtml#a8cc620b09cef7aceaf7ec87e72dfcdc0">fabomatic::SavedConfig::mqtt_user</a></div><div class="ttdeci">std::string mqtt_user</div><div class="ttdoc">MQTT username.</div><div class="ttdef"><b>Definition</b> <a href="_saved_config_8hpp_source.xhtml#l00056">SavedConfig.hpp:56</a></div></div>
-<div class="ttc" id="aclassfabomatic_1_1_saved_config_xhtml_a8de320beb3e706c35582c049d3681c42"><div class="ttname"><a href="classfabomatic_1_1_saved_config.xhtml#a8de320beb3e706c35582c049d3681c42">fabomatic::SavedConfig::mqtt_server</a></div><div class="ttdeci">std::string mqtt_server</div><div class="ttdoc">MQTT server.</div><div class="ttdef"><b>Definition</b> <a href="_saved_config_8hpp_source.xhtml#l00053">SavedConfig.hpp:53</a></div></div>
-<div class="ttc" id="aclassfabomatic_1_1_saved_config_xhtml_a8f7b5fba524d14a66ed1eaeda08a7e0d"><div class="ttname"><a href="classfabomatic_1_1_saved_config.xhtml#a8f7b5fba524d14a66ed1eaeda08a7e0d">fabomatic::SavedConfig::password</a></div><div class="ttdeci">std::string password</div><div class="ttdoc">WiFi password.</div><div class="ttdef"><b>Definition</b> <a href="_saved_config_8hpp_source.xhtml#l00050">SavedConfig.hpp:50</a></div></div>
-<div class="ttc" id="aclassfabomatic_1_1_saved_config_xhtml_a9429975f9694b85cf53cc364cd135ac5"><div class="ttname"><a href="classfabomatic_1_1_saved_config.xhtml#a9429975f9694b85cf53cc364cd135ac5">fabomatic::SavedConfig::magic_number</a></div><div class="ttdeci">uint8_t magic_number</div><div class="ttdef"><b>Definition</b> <a href="_saved_config_8hpp_source.xhtml#l00041">SavedConfig.hpp:41</a></div></div>
-<div class="ttc" id="aclassfabomatic_1_1_saved_config_xhtml_abccca47e85f3214c2ce780230bfe7f49"><div class="ttname"><a href="classfabomatic_1_1_saved_config.xhtml#abccca47e85f3214c2ce780230bfe7f49">fabomatic::SavedConfig::ssid</a></div><div class="ttdeci">std::string ssid</div><div class="ttdoc">WiFi SSID.</div><div class="ttdef"><b>Definition</b> <a href="_saved_config_8hpp_source.xhtml#l00047">SavedConfig.hpp:47</a></div></div>
+<div class="ttc" id="aclassfabomatic_1_1_saved_config_xhtml_a1c147278506b9cd2856798a7988d78ff"><div class="ttname"><a href="classfabomatic_1_1_saved_config.xhtml#a1c147278506b9cd2856798a7988d78ff">fabomatic::SavedConfig::mqtt_switch_topic</a></div><div class="ttdeci">std::string mqtt_switch_topic</div><div class="ttdoc">MQTT topic for mqtt switch (if available)</div><div class="ttdef"><b>Definition</b> <a href="_saved_config_8hpp_source.xhtml#l00069">SavedConfig.hpp:69</a></div></div>
+<div class="ttc" id="aclassfabomatic_1_1_saved_config_xhtml_a3c6fb5f59883891b0ea3240a8bb8aaee"><div class="ttname"><a href="classfabomatic_1_1_saved_config.xhtml#a3c6fb5f59883891b0ea3240a8bb8aaee">fabomatic::SavedConfig::bootCount</a></div><div class="ttdeci">size_t bootCount</div><div class="ttdoc">number of boot cycles</div><div class="ttdef"><b>Definition</b> <a href="_saved_config_8hpp_source.xhtml#l00080">SavedConfig.hpp:80</a></div></div>
+<div class="ttc" id="aclassfabomatic_1_1_saved_config_xhtml_a48a97bdcbb24fe8f5e2f36a173839cdf"><div class="ttname"><a href="classfabomatic_1_1_saved_config.xhtml#a48a97bdcbb24fe8f5e2f36a173839cdf">fabomatic::SavedConfig::message_buffer</a></div><div class="ttdeci">Buffer message_buffer</div><div class="ttdef"><b>Definition</b> <a href="_saved_config_8hpp_source.xhtml#l00085">SavedConfig.hpp:85</a></div></div>
+<div class="ttc" id="aclassfabomatic_1_1_saved_config_xhtml_a6510074227a78d4f5093b7aed88bdbef"><div class="ttname"><a href="classfabomatic_1_1_saved_config.xhtml#a6510074227a78d4f5093b7aed88bdbef">fabomatic::SavedConfig::disablePortal</a></div><div class="ttdeci">bool disablePortal</div><div class="ttdoc">if true, the FORCE_OPEN_PORTAL flag will be ignored</div><div class="ttdef"><b>Definition</b> <a href="_saved_config_8hpp_source.xhtml#l00083">SavedConfig.hpp:83</a></div></div>
+<div class="ttc" id="aclassfabomatic_1_1_saved_config_xhtml_a68004c1190623a027b2a1f41607cd33f"><div class="ttname"><a href="classfabomatic_1_1_saved_config.xhtml#a68004c1190623a027b2a1f41607cd33f">fabomatic::SavedConfig::mqtt_password</a></div><div class="ttdeci">std::string mqtt_password</div><div class="ttdoc">MQTT password.</div><div class="ttdef"><b>Definition</b> <a href="_saved_config_8hpp_source.xhtml#l00066">SavedConfig.hpp:66</a></div></div>
+<div class="ttc" id="aclassfabomatic_1_1_saved_config_xhtml_a87190e0ef86890f51d972f3d2f024aa0"><div class="ttname"><a href="classfabomatic_1_1_saved_config.xhtml#a87190e0ef86890f51d972f3d2f024aa0">fabomatic::SavedConfig::cachedRfid</a></div><div class="ttdeci">CachedCards cachedRfid</div><div class="ttdoc">list of cached RFID cards</div><div class="ttdef"><b>Definition</b> <a href="_saved_config_8hpp_source.xhtml#l00051">SavedConfig.hpp:51</a></div></div>
+<div class="ttc" id="aclassfabomatic_1_1_saved_config_xhtml_a8cc620b09cef7aceaf7ec87e72dfcdc0"><div class="ttname"><a href="classfabomatic_1_1_saved_config.xhtml#a8cc620b09cef7aceaf7ec87e72dfcdc0">fabomatic::SavedConfig::mqtt_user</a></div><div class="ttdeci">std::string mqtt_user</div><div class="ttdoc">MQTT username.</div><div class="ttdef"><b>Definition</b> <a href="_saved_config_8hpp_source.xhtml#l00063">SavedConfig.hpp:63</a></div></div>
+<div class="ttc" id="aclassfabomatic_1_1_saved_config_xhtml_a8de320beb3e706c35582c049d3681c42"><div class="ttname"><a href="classfabomatic_1_1_saved_config.xhtml#a8de320beb3e706c35582c049d3681c42">fabomatic::SavedConfig::mqtt_server</a></div><div class="ttdeci">std::string mqtt_server</div><div class="ttdoc">MQTT server.</div><div class="ttdef"><b>Definition</b> <a href="_saved_config_8hpp_source.xhtml#l00060">SavedConfig.hpp:60</a></div></div>
+<div class="ttc" id="aclassfabomatic_1_1_saved_config_xhtml_a8f7b5fba524d14a66ed1eaeda08a7e0d"><div class="ttname"><a href="classfabomatic_1_1_saved_config.xhtml#a8f7b5fba524d14a66ed1eaeda08a7e0d">fabomatic::SavedConfig::password</a></div><div class="ttdeci">std::string password</div><div class="ttdoc">WiFi password.</div><div class="ttdef"><b>Definition</b> <a href="_saved_config_8hpp_source.xhtml#l00057">SavedConfig.hpp:57</a></div></div>
+<div class="ttc" id="aclassfabomatic_1_1_saved_config_xhtml_a9429975f9694b85cf53cc364cd135ac5"><div class="ttname"><a href="classfabomatic_1_1_saved_config.xhtml#a9429975f9694b85cf53cc364cd135ac5">fabomatic::SavedConfig::magic_number</a></div><div class="ttdeci">uint8_t magic_number</div><div class="ttdef"><b>Definition</b> <a href="_saved_config_8hpp_source.xhtml#l00048">SavedConfig.hpp:48</a></div></div>
+<div class="ttc" id="aclassfabomatic_1_1_saved_config_xhtml_abccca47e85f3214c2ce780230bfe7f49"><div class="ttname"><a href="classfabomatic_1_1_saved_config.xhtml#abccca47e85f3214c2ce780230bfe7f49">fabomatic::SavedConfig::ssid</a></div><div class="ttdeci">std::string ssid</div><div class="ttdoc">WiFi SSID.</div><div class="ttdef"><b>Definition</b> <a href="_saved_config_8hpp_source.xhtml#l00054">SavedConfig.hpp:54</a></div></div>
 <div class="ttc" id="astructfabomatic_1_1_cached_cards_xhtml_a128c3db6758b1e630855e673a44c585f"><div class="ttname"><a href="structfabomatic_1_1_cached_cards.xhtml#a128c3db6758b1e630855e673a44c585f">fabomatic::CachedCards::size</a></div><div class="ttdeci">constexpr auto size() const -&gt; size_t</div><div class="ttdef"><b>Definition</b> <a href="_cached_cards_8hpp_source.xhtml#l00057">CachedCards.hpp:57</a></div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="_saved_config_8hpp_source.xhtml#l00069">bootCount</a>, <a class="el" href="_saved_config_8hpp_source.xhtml#l00044">cachedRfid</a>, <a class="el" href="_saved_config_8hpp_source.xhtml#l00072">disablePortal</a>, <a class="el" href="_saved_config_8hpp_source.xhtml#l00066">machine_id</a>, <a class="el" href="_saved_config_8hpp_source.xhtml#l00038">MAGIC_NUMBER</a>, <a class="el" href="_saved_config_8hpp_source.xhtml#l00041">magic_number</a>, <a class="el" href="_saved_config_8hpp_source.xhtml#l00074">message_buffer</a>, <a class="el" href="_saved_config_8hpp_source.xhtml#l00059">mqtt_password</a>, <a class="el" href="_saved_config_8hpp_source.xhtml#l00053">mqtt_server</a>, <a class="el" href="_saved_config_8hpp_source.xhtml#l00062">mqtt_switch_topic</a>, <a class="el" href="_saved_config_8hpp_source.xhtml#l00056">mqtt_user</a>, <a class="el" href="_saved_config_8hpp_source.xhtml#l00050">password</a>, <a class="el" href="_cached_cards_8hpp_source.xhtml#l00057">fabomatic::CachedCards::size()</a>, <a class="el" href="_saved_config_8hpp_source.xhtml#l00047">ssid</a>, and <a class="el" href="_buffered_msg_8cpp_source.xhtml#l00068">fabomatic::Buffer::toJson()</a>.</p>
+<p class="reference">References <a class="el" href="_saved_config_8hpp_source.xhtml#l00080">bootCount</a>, <a class="el" href="_saved_config_8hpp_source.xhtml#l00051">cachedRfid</a>, <a class="el" href="_saved_config_8hpp_source.xhtml#l00083">disablePortal</a>, <a class="el" href="_saved_config_8hpp_source.xhtml#l00073">machine_id</a>, <a class="el" href="_saved_config_8hpp_source.xhtml#l00077">machine_name</a>, <a class="el" href="_saved_config_8hpp_source.xhtml#l00042">MAGIC_NUMBER</a>, <a class="el" href="_saved_config_8hpp_source.xhtml#l00048">magic_number</a>, <a class="el" href="_saved_config_8hpp_source.xhtml#l00085">message_buffer</a>, <a class="el" href="_saved_config_8hpp_source.xhtml#l00066">mqtt_password</a>, <a class="el" href="_saved_config_8hpp_source.xhtml#l00060">mqtt_server</a>, <a class="el" href="_saved_config_8hpp_source.xhtml#l00069">mqtt_switch_topic</a>, <a class="el" href="_saved_config_8hpp_source.xhtml#l00063">mqtt_user</a>, <a class="el" href="_saved_config_8hpp_source.xhtml#l00057">password</a>, <a class="el" href="_cached_cards_8hpp_source.xhtml#l00057">fabomatic::CachedCards::size()</a>, <a class="el" href="_saved_config_8hpp_source.xhtml#l00054">ssid</a>, and <a class="el" href="_buffered_msg_8cpp_source.xhtml#l00068">fabomatic::Buffer::toJson()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="_saved_config_8cpp_source.xhtml#l00172">SaveToEEPROM()</a>, and <a class="el" href="_saved_config_8cpp_source.xhtml#l00211">toString()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_saved_config_8cpp_source.xhtml#l00262">jsonSize()</a>, <a class="el" href="_saved_config_8cpp_source.xhtml#l00215">SaveToEEPROM()</a>, and <a class="el" href="_saved_config_8cpp_source.xhtml#l00267">toString()</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -740,13 +953,13 @@ Here is the call graph for this function:</div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" frameborder="0" src="classfabomatic_1_1_saved_config_ae0af7670707ed5a51c69197eb6fadbe5_icgraph.svg" width="100%" height="473"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" frameborder="0" src="classfabomatic_1_1_saved_config_ae0af7670707ed5a51c69197eb6fadbe5_icgraph.svg" width="100%" height="542"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>
 </div>
-<a id="ad1d484179f439b28d608a9c6737bdc26" name="ad1d484179f439b28d608a9c6737bdc26"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ad1d484179f439b28d608a9c6737bdc26">&#9670;&#160;</a></span>toString()</h2>
+<a id="a6b51700940533ddfd51a552c151d01a3" name="a6b51700940533ddfd51a552c151d01a3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6b51700940533ddfd51a552c151d01a3">&#9670;&#160;</a></span>toString()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -755,26 +968,33 @@ Here is the caller graph for this function:</div>
           <td class="memname">auto fabomatic::SavedConfig::toString </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
-          <td> const -&gt; const std::string</td>
+          <td> const -&gt; std::string</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 <p>Returns a json-prettified fragment for logging. </p>
 
-<p class="definition">Definition at line <a class="el" href="_saved_config_8cpp_source.xhtml#l00211">211</a> of file <a class="el" href="_saved_config_8cpp_source.xhtml">SavedConfig.cpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  212</span>  {</div>
-<div class="line"><span class="lineno">  213</span>    <span class="keyword">const</span> <span class="keyword">auto</span> &amp;doc = <a class="code hl_function" href="classfabomatic_1_1_saved_config.xhtml#ae0af7670707ed5a51c69197eb6fadbe5">toJsonDocument</a>();</div>
-<div class="line"><span class="lineno">  214</span>    std::string result;</div>
-<div class="line"><span class="lineno">  215</span>    serializeJsonPretty(doc, result);</div>
-<div class="line"><span class="lineno">  216</span>    <span class="keywordflow">return</span> result;</div>
-<div class="line"><span class="lineno">  217</span>  }</div>
+<p class="definition">Definition at line <a class="el" href="_saved_config_8cpp_source.xhtml#l00267">267</a> of file <a class="el" href="_saved_config_8cpp_source.xhtml">SavedConfig.cpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  268</span>  {</div>
+<div class="line"><span class="lineno">  269</span>    <span class="keyword">const</span> <span class="keyword">auto</span> &amp;doc = <a class="code hl_function" href="classfabomatic_1_1_saved_config.xhtml#ae0af7670707ed5a51c69197eb6fadbe5">toJsonDocument</a>();</div>
+<div class="line"><span class="lineno">  270</span>    std::string result;</div>
+<div class="line"><span class="lineno">  271</span>    serializeJsonPretty(doc, result);</div>
+<div class="line"><span class="lineno">  272</span>    <span class="keywordflow">return</span> result;</div>
+<div class="line"><span class="lineno">  273</span>  }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="_saved_config_8cpp_source.xhtml#l00088">toJsonDocument()</a>.</p>
+<p class="reference">References <a class="el" href="_saved_config_8cpp_source.xhtml#l00124">toJsonDocument()</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="test__savedconfig_8cpp_source.xhtml#l00168">fabomatic::tests::config_with_magic()</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classfabomatic_1_1_saved_config_ad1d484179f439b28d608a9c6737bdc26_cgraph.svg" width="584" height="118"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classfabomatic_1_1_saved_config_a6b51700940533ddfd51a552c151d01a3_cgraph.svg" width="584" height="118"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="classfabomatic_1_1_saved_config_a6b51700940533ddfd51a552c151d01a3_icgraph.svg" width="660" height="52"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
@@ -794,10 +1014,10 @@ Here is the call graph for this function:</div>
 
 <p>number of boot cycles </p>
 
-<p class="definition">Definition at line <a class="el" href="_saved_config_8hpp_source.xhtml#l00069">69</a> of file <a class="el" href="_saved_config_8hpp_source.xhtml">SavedConfig.hpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   69</span>{0};</div>
+<p class="definition">Definition at line <a class="el" href="_saved_config_8hpp_source.xhtml#l00080">80</a> of file <a class="el" href="_saved_config_8hpp_source.xhtml">SavedConfig.hpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   80</span>{0};</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="_saved_config_8cpp_source.xhtml#l00119">fromJsonDocument()</a>, and <a class="el" href="_saved_config_8cpp_source.xhtml#l00088">toJsonDocument()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_saved_config_8cpp_source.xhtml#l00156">fromJsonDocument()</a>, and <a class="el" href="_saved_config_8cpp_source.xhtml#l00124">toJsonDocument()</a>.</p>
 
 </div>
 </div>
@@ -823,7 +1043,7 @@ Here is the call graph for this function:</div>
 
 <p class="definition">Definition at line <a class="el" href="_saved_config_8hpp_source.xhtml#l00026">26</a> of file <a class="el" href="_saved_config_8hpp_source.xhtml">SavedConfig.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="_saved_config_8cpp_source.xhtml#l00052">LoadFromEEPROM()</a>, and <a class="el" href="_saved_config_8cpp_source.xhtml#l00172">SaveToEEPROM()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_saved_config_8cpp_source.xhtml#l00082">LoadFromEEPROM()</a>, and <a class="el" href="_saved_config_8cpp_source.xhtml#l00215">SaveToEEPROM()</a>.</p>
 
 </div>
 </div>
@@ -841,9 +1061,9 @@ Here is the call graph for this function:</div>
 
 <p>list of cached RFID cards </p>
 
-<p class="definition">Definition at line <a class="el" href="_saved_config_8hpp_source.xhtml#l00044">44</a> of file <a class="el" href="_saved_config_8hpp_source.xhtml">SavedConfig.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_saved_config_8hpp_source.xhtml#l00051">51</a> of file <a class="el" href="_saved_config_8hpp_source.xhtml">SavedConfig.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="_saved_config_8cpp_source.xhtml#l00119">fromJsonDocument()</a>, <a class="el" href="_auth_provider_8cpp_source.xhtml#l00188">fabomatic::AuthProvider::saveCache()</a>, and <a class="el" href="_saved_config_8cpp_source.xhtml#l00088">toJsonDocument()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_saved_config_8cpp_source.xhtml#l00156">fromJsonDocument()</a>, <a class="el" href="_auth_provider_8cpp_source.xhtml#l00182">fabomatic::AuthProvider::saveCache()</a>, and <a class="el" href="_saved_config_8cpp_source.xhtml#l00124">toJsonDocument()</a>.</p>
 
 </div>
 </div>
@@ -861,10 +1081,10 @@ Here is the call graph for this function:</div>
 
 <p>if true, the FORCE_OPEN_PORTAL flag will be ignored </p>
 
-<p class="definition">Definition at line <a class="el" href="_saved_config_8hpp_source.xhtml#l00072">72</a> of file <a class="el" href="_saved_config_8hpp_source.xhtml">SavedConfig.hpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   72</span>{<span class="keyword">false</span>};</div>
+<p class="definition">Definition at line <a class="el" href="_saved_config_8hpp_source.xhtml#l00083">83</a> of file <a class="el" href="_saved_config_8hpp_source.xhtml">SavedConfig.hpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   83</span>{<span class="keyword">false</span>};</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="_saved_config_8cpp_source.xhtml#l00028">DefaultConfig()</a>, <a class="el" href="_saved_config_8cpp_source.xhtml#l00119">fromJsonDocument()</a>, and <a class="el" href="_saved_config_8cpp_source.xhtml#l00088">toJsonDocument()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_saved_config_8cpp_source.xhtml#l00058">DefaultConfig()</a>, <a class="el" href="_saved_config_8cpp_source.xhtml#l00156">fromJsonDocument()</a>, and <a class="el" href="_saved_config_8cpp_source.xhtml#l00124">toJsonDocument()</a>.</p>
 
 </div>
 </div>
@@ -890,7 +1110,7 @@ Here is the call graph for this function:</div>
 
 <p class="definition">Definition at line <a class="el" href="_saved_config_8hpp_source.xhtml#l00025">25</a> of file <a class="el" href="_saved_config_8hpp_source.xhtml">SavedConfig.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="_saved_config_8cpp_source.xhtml#l00052">LoadFromEEPROM()</a>, and <a class="el" href="_saved_config_8cpp_source.xhtml#l00172">SaveToEEPROM()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_saved_config_8cpp_source.xhtml#l00082">LoadFromEEPROM()</a>, and <a class="el" href="_saved_config_8cpp_source.xhtml#l00215">SaveToEEPROM()</a>.</p>
 
 </div>
 </div>
@@ -916,7 +1136,7 @@ Here is the call graph for this function:</div>
 
 <p class="definition">Definition at line <a class="el" href="_saved_config_8hpp_source.xhtml#l00023">23</a> of file <a class="el" href="_saved_config_8hpp_source.xhtml">SavedConfig.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="_saved_config_8cpp_source.xhtml#l00172">SaveToEEPROM()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_saved_config_8cpp_source.xhtml#l00215">SaveToEEPROM()</a>.</p>
 
 </div>
 </div>
@@ -935,10 +1155,32 @@ Here is the call graph for this function:</div>
 <p><a class="el" href="classfabomatic_1_1_machine.xhtml" title="Represents the FabLab machine connected to the board.">Machine</a> ID connected to the board. </p>
 <p>This is a string to allow for easier integration with WiFiManager parameter </p>
 
-<p class="definition">Definition at line <a class="el" href="_saved_config_8hpp_source.xhtml#l00066">66</a> of file <a class="el" href="_saved_config_8hpp_source.xhtml">SavedConfig.hpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   66</span>{<span class="stringliteral">&quot;&quot;</span>};</div>
+<p class="definition">Definition at line <a class="el" href="_saved_config_8hpp_source.xhtml#l00073">73</a> of file <a class="el" href="_saved_config_8hpp_source.xhtml">SavedConfig.hpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   73</span>{<span class="stringliteral">&quot;&quot;</span>};</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="_fab_backend_8cpp_source.xhtml#l00021">fabomatic::FabBackend::configure()</a>, <a class="el" href="_saved_config_8cpp_source.xhtml#l00119">fromJsonDocument()</a>, <a class="el" href="_saved_config_8cpp_source.xhtml#l00023">getMachineID()</a>, <a class="el" href="test__savedconfig_8cpp_source.xhtml#l00048">fabomatic::tests::test_changes()</a>, and <a class="el" href="_saved_config_8cpp_source.xhtml#l00088">toJsonDocument()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_fab_backend_8cpp_source.xhtml#l00033">fabomatic::FabBackend::configure()</a>, <a class="el" href="_saved_config_8cpp_source.xhtml#l00156">fromJsonDocument()</a>, <a class="el" href="_saved_config_8cpp_source.xhtml#l00023">getMachineID()</a>, <a class="el" href="test__savedconfig_8cpp_source.xhtml#l00048">fabomatic::tests::test_changes()</a>, and <a class="el" href="_saved_config_8cpp_source.xhtml#l00124">toJsonDocument()</a>.</p>
+
+</div>
+</div>
+<a id="a1579c34c0d2394e0c17d82c6779ad7d9" name="a1579c34c0d2394e0c17d82c6779ad7d9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1579c34c0d2394e0c17d82c6779ad7d9">&#9670;&#160;</a></span>machine_name</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string fabomatic::SavedConfig::machine_name {&quot;&quot;}</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Last machine name received from the backend, shown at boot until the backend answers. </p>
+<p>Empty if the backend never answered: the compile-time default name is used then. </p>
+
+<p class="definition">Definition at line <a class="el" href="_saved_config_8hpp_source.xhtml#l00077">77</a> of file <a class="el" href="_saved_config_8hpp_source.xhtml">SavedConfig.hpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   77</span>{<span class="stringliteral">&quot;&quot;</span>};</div>
+</div><!-- fragment -->
+<p class="reference">Referenced by <a class="el" href="test__savedconfig_8cpp_source.xhtml#l00226">fabomatic::tests::test_machine_name()</a>, and <a class="el" href="_saved_config_8cpp_source.xhtml#l00124">toJsonDocument()</a>.</p>
 
 </div>
 </div>
@@ -952,7 +1194,7 @@ Here is the call graph for this function:</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">constexpr auto fabomatic::SavedConfig::MAGIC_NUMBER = 0x51</td>
+          <td class="memname">constexpr auto fabomatic::SavedConfig::MAGIC_NUMBER = 0x52</td>
         </tr>
       </table>
   </td>
@@ -962,9 +1204,12 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_saved_config_8hpp_source.xhtml#l00038">38</a> of file <a class="el" href="_saved_config_8hpp_source.xhtml">SavedConfig.hpp</a>.</p>
+<p>Version of the persisted layout: increment when changing the persisted fields. </p>
+<dl class="section note"><dt>Note</dt><dd>Settings saved by an older version are still loaded (fields they lack keep their default value); settings saved by a newer version are replaced by the defaults, except the machine ID which is always kept. </dd></dl>
 
-<p class="reference">Referenced by <a class="el" href="test__savedconfig_8cpp_source.xhtml#l00048">fabomatic::tests::test_changes()</a>, <a class="el" href="test__savedconfig_8cpp_source.xhtml#l00022">fabomatic::tests::test_defaults()</a>, <a class="el" href="test__savedconfig_8cpp_source.xhtml#l00152">fabomatic::tests::test_magic_number()</a>, and <a class="el" href="_saved_config_8cpp_source.xhtml#l00088">toJsonDocument()</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_saved_config_8hpp_source.xhtml#l00042">42</a> of file <a class="el" href="_saved_config_8hpp_source.xhtml">SavedConfig.hpp</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="test__savedconfig_8cpp_source.xhtml#l00048">fabomatic::tests::test_changes()</a>, <a class="el" href="test__savedconfig_8cpp_source.xhtml#l00022">fabomatic::tests::test_defaults()</a>, <a class="el" href="test__savedconfig_8cpp_source.xhtml#l00182">fabomatic::tests::test_magic_number()</a>, and <a class="el" href="_saved_config_8cpp_source.xhtml#l00124">toJsonDocument()</a>.</p>
 
 </div>
 </div>
@@ -988,10 +1233,38 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_saved_config_8hpp_source.xhtml#l00041">41</a> of file <a class="el" href="_saved_config_8hpp_source.xhtml">SavedConfig.hpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   41</span>{0};</div>
+<p class="definition">Definition at line <a class="el" href="_saved_config_8hpp_source.xhtml#l00048">48</a> of file <a class="el" href="_saved_config_8hpp_source.xhtml">SavedConfig.hpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   48</span>{0};</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="_saved_config_8cpp_source.xhtml#l00028">DefaultConfig()</a>, <a class="el" href="_saved_config_8cpp_source.xhtml#l00119">fromJsonDocument()</a>, and <a class="el" href="_saved_config_8cpp_source.xhtml#l00088">toJsonDocument()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_saved_config_8cpp_source.xhtml#l00058">DefaultConfig()</a>, <a class="el" href="_saved_config_8cpp_source.xhtml#l00156">fromJsonDocument()</a>, and <a class="el" href="_saved_config_8cpp_source.xhtml#l00124">toJsonDocument()</a>.</p>
+
+</div>
+</div>
+<a id="a1e85b1083cee2bfc9de376b5d39d37be" name="a1e85b1083cee2bfc9de376b5d39d37be"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1e85b1083cee2bfc9de376b5d39d37be">&#9670;&#160;</a></span>MAX_JSON_SIZE</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">constexpr size_t fabomatic::SavedConfig::MAX_JSON_SIZE = <a class="el" href="classfabomatic_1_1_saved_config.xhtml#aaa3197d962aace1f5548a5586bcc97c4">JSON_DOC_SIZE</a> - 1</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Largest JSON text which fits in the flash area (one byte is kept for the terminator) </p>
+
+<p class="definition">Definition at line <a class="el" href="_saved_config_8hpp_source.xhtml#l00045">45</a> of file <a class="el" href="_saved_config_8hpp_source.xhtml">SavedConfig.hpp</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="_fab_backend_8cpp_source.xhtml#l00731">fabomatic::FabBackend::saveBuffer()</a>, <a class="el" href="_saved_config_8cpp_source.xhtml#l00215">SaveToEEPROM()</a>, <a class="el" href="test__savedconfig_8cpp_source.xhtml#l00458">fabomatic::tests::test_buffer_trimmed_on_save()</a>, <a class="el" href="test__savedconfig_8cpp_source.xhtml#l00429">fabomatic::tests::test_oversized_config()</a>, and <a class="el" href="test__savedconfig_8cpp_source.xhtml#l00153">fabomatic::tests::write_raw_config()</a>.</p>
 
 </div>
 </div>
@@ -1007,9 +1280,9 @@ Here is the call graph for this function:</div>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_saved_config_8hpp_source.xhtml#l00074">74</a> of file <a class="el" href="_saved_config_8hpp_source.xhtml">SavedConfig.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_saved_config_8hpp_source.xhtml#l00085">85</a> of file <a class="el" href="_saved_config_8hpp_source.xhtml">SavedConfig.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="_fab_backend_8cpp_source.xhtml#l00021">fabomatic::FabBackend::configure()</a>, <a class="el" href="_saved_config_8cpp_source.xhtml#l00119">fromJsonDocument()</a>, and <a class="el" href="_saved_config_8cpp_source.xhtml#l00088">toJsonDocument()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_fab_backend_8cpp_source.xhtml#l00033">fabomatic::FabBackend::configure()</a>, <a class="el" href="_saved_config_8cpp_source.xhtml#l00156">fromJsonDocument()</a>, and <a class="el" href="_saved_config_8cpp_source.xhtml#l00124">toJsonDocument()</a>.</p>
 
 </div>
 </div>
@@ -1027,10 +1300,10 @@ Here is the call graph for this function:</div>
 
 <p>MQTT password. </p>
 
-<p class="definition">Definition at line <a class="el" href="_saved_config_8hpp_source.xhtml#l00059">59</a> of file <a class="el" href="_saved_config_8hpp_source.xhtml">SavedConfig.hpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   59</span>{<span class="stringliteral">&quot;&quot;</span>};</div>
+<p class="definition">Definition at line <a class="el" href="_saved_config_8hpp_source.xhtml#l00066">66</a> of file <a class="el" href="_saved_config_8hpp_source.xhtml">SavedConfig.hpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   66</span>{<span class="stringliteral">&quot;&quot;</span>};</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="_fab_backend_8cpp_source.xhtml#l00021">fabomatic::FabBackend::configure()</a>, <a class="el" href="_saved_config_8cpp_source.xhtml#l00028">DefaultConfig()</a>, <a class="el" href="_saved_config_8cpp_source.xhtml#l00119">fromJsonDocument()</a>, <a class="el" href="test__savedconfig_8cpp_source.xhtml#l00048">fabomatic::tests::test_changes()</a>, and <a class="el" href="_saved_config_8cpp_source.xhtml#l00088">toJsonDocument()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_fab_backend_8cpp_source.xhtml#l00033">fabomatic::FabBackend::configure()</a>, <a class="el" href="_saved_config_8cpp_source.xhtml#l00058">DefaultConfig()</a>, <a class="el" href="_saved_config_8cpp_source.xhtml#l00156">fromJsonDocument()</a>, <a class="el" href="test__savedconfig_8cpp_source.xhtml#l00048">fabomatic::tests::test_changes()</a>, and <a class="el" href="_saved_config_8cpp_source.xhtml#l00124">toJsonDocument()</a>.</p>
 
 </div>
 </div>
@@ -1048,10 +1321,10 @@ Here is the call graph for this function:</div>
 
 <p>MQTT server. </p>
 
-<p class="definition">Definition at line <a class="el" href="_saved_config_8hpp_source.xhtml#l00053">53</a> of file <a class="el" href="_saved_config_8hpp_source.xhtml">SavedConfig.hpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   53</span>{<span class="stringliteral">&quot;&quot;</span>};</div>
+<p class="definition">Definition at line <a class="el" href="_saved_config_8hpp_source.xhtml#l00060">60</a> of file <a class="el" href="_saved_config_8hpp_source.xhtml">SavedConfig.hpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   60</span>{<span class="stringliteral">&quot;&quot;</span>};</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="_fab_backend_8cpp_source.xhtml#l00021">fabomatic::FabBackend::configure()</a>, <a class="el" href="_saved_config_8cpp_source.xhtml#l00028">DefaultConfig()</a>, <a class="el" href="_saved_config_8cpp_source.xhtml#l00119">fromJsonDocument()</a>, <a class="el" href="test__savedconfig_8cpp_source.xhtml#l00048">fabomatic::tests::test_changes()</a>, and <a class="el" href="_saved_config_8cpp_source.xhtml#l00088">toJsonDocument()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_fab_backend_8cpp_source.xhtml#l00033">fabomatic::FabBackend::configure()</a>, <a class="el" href="_saved_config_8cpp_source.xhtml#l00058">DefaultConfig()</a>, <a class="el" href="_saved_config_8cpp_source.xhtml#l00156">fromJsonDocument()</a>, <a class="el" href="test__savedconfig_8cpp_source.xhtml#l00048">fabomatic::tests::test_changes()</a>, and <a class="el" href="_saved_config_8cpp_source.xhtml#l00124">toJsonDocument()</a>.</p>
 
 </div>
 </div>
@@ -1069,10 +1342,10 @@ Here is the call graph for this function:</div>
 
 <p>MQTT topic for mqtt switch (if available) </p>
 
-<p class="definition">Definition at line <a class="el" href="_saved_config_8hpp_source.xhtml#l00062">62</a> of file <a class="el" href="_saved_config_8hpp_source.xhtml">SavedConfig.hpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   62</span>{<span class="stringliteral">&quot;&quot;</span>};</div>
+<p class="definition">Definition at line <a class="el" href="_saved_config_8hpp_source.xhtml#l00069">69</a> of file <a class="el" href="_saved_config_8hpp_source.xhtml">SavedConfig.hpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   69</span>{<span class="stringliteral">&quot;&quot;</span>};</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="_saved_config_8cpp_source.xhtml#l00028">DefaultConfig()</a>, <a class="el" href="_saved_config_8cpp_source.xhtml#l00119">fromJsonDocument()</a>, <a class="el" href="test__savedconfig_8cpp_source.xhtml#l00048">fabomatic::tests::test_changes()</a>, and <a class="el" href="_saved_config_8cpp_source.xhtml#l00088">toJsonDocument()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_saved_config_8cpp_source.xhtml#l00058">DefaultConfig()</a>, <a class="el" href="_saved_config_8cpp_source.xhtml#l00156">fromJsonDocument()</a>, <a class="el" href="test__savedconfig_8cpp_source.xhtml#l00048">fabomatic::tests::test_changes()</a>, and <a class="el" href="_saved_config_8cpp_source.xhtml#l00124">toJsonDocument()</a>.</p>
 
 </div>
 </div>
@@ -1090,10 +1363,10 @@ Here is the call graph for this function:</div>
 
 <p>MQTT username. </p>
 
-<p class="definition">Definition at line <a class="el" href="_saved_config_8hpp_source.xhtml#l00056">56</a> of file <a class="el" href="_saved_config_8hpp_source.xhtml">SavedConfig.hpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   56</span>{<span class="stringliteral">&quot;&quot;</span>};</div>
+<p class="definition">Definition at line <a class="el" href="_saved_config_8hpp_source.xhtml#l00063">63</a> of file <a class="el" href="_saved_config_8hpp_source.xhtml">SavedConfig.hpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   63</span>{<span class="stringliteral">&quot;&quot;</span>};</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="_fab_backend_8cpp_source.xhtml#l00021">fabomatic::FabBackend::configure()</a>, <a class="el" href="_saved_config_8cpp_source.xhtml#l00028">DefaultConfig()</a>, <a class="el" href="_saved_config_8cpp_source.xhtml#l00119">fromJsonDocument()</a>, <a class="el" href="test__savedconfig_8cpp_source.xhtml#l00048">fabomatic::tests::test_changes()</a>, and <a class="el" href="_saved_config_8cpp_source.xhtml#l00088">toJsonDocument()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_fab_backend_8cpp_source.xhtml#l00033">fabomatic::FabBackend::configure()</a>, <a class="el" href="_saved_config_8cpp_source.xhtml#l00058">DefaultConfig()</a>, <a class="el" href="_saved_config_8cpp_source.xhtml#l00156">fromJsonDocument()</a>, <a class="el" href="test__savedconfig_8cpp_source.xhtml#l00048">fabomatic::tests::test_changes()</a>, and <a class="el" href="_saved_config_8cpp_source.xhtml#l00124">toJsonDocument()</a>.</p>
 
 </div>
 </div>
@@ -1111,10 +1384,10 @@ Here is the call graph for this function:</div>
 
 <p>WiFi password. </p>
 
-<p class="definition">Definition at line <a class="el" href="_saved_config_8hpp_source.xhtml#l00050">50</a> of file <a class="el" href="_saved_config_8hpp_source.xhtml">SavedConfig.hpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   50</span>{<span class="stringliteral">&quot;&quot;</span>};</div>
+<p class="definition">Definition at line <a class="el" href="_saved_config_8hpp_source.xhtml#l00057">57</a> of file <a class="el" href="_saved_config_8hpp_source.xhtml">SavedConfig.hpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   57</span>{<span class="stringliteral">&quot;&quot;</span>};</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="_fab_backend_8cpp_source.xhtml#l00021">fabomatic::FabBackend::configure()</a>, <a class="el" href="_saved_config_8cpp_source.xhtml#l00028">DefaultConfig()</a>, <a class="el" href="_saved_config_8cpp_source.xhtml#l00119">fromJsonDocument()</a>, <a class="el" href="test__savedconfig_8cpp_source.xhtml#l00048">fabomatic::tests::test_changes()</a>, and <a class="el" href="_saved_config_8cpp_source.xhtml#l00088">toJsonDocument()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_fab_backend_8cpp_source.xhtml#l00033">fabomatic::FabBackend::configure()</a>, <a class="el" href="_saved_config_8cpp_source.xhtml#l00058">DefaultConfig()</a>, <a class="el" href="_saved_config_8cpp_source.xhtml#l00156">fromJsonDocument()</a>, <a class="el" href="test__savedconfig_8cpp_source.xhtml#l00048">fabomatic::tests::test_changes()</a>, and <a class="el" href="_saved_config_8cpp_source.xhtml#l00124">toJsonDocument()</a>.</p>
 
 </div>
 </div>
@@ -1132,10 +1405,10 @@ Here is the call graph for this function:</div>
 
 <p>WiFi SSID. </p>
 
-<p class="definition">Definition at line <a class="el" href="_saved_config_8hpp_source.xhtml#l00047">47</a> of file <a class="el" href="_saved_config_8hpp_source.xhtml">SavedConfig.hpp</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   47</span>{<span class="stringliteral">&quot;&quot;</span>};</div>
+<p class="definition">Definition at line <a class="el" href="_saved_config_8hpp_source.xhtml#l00054">54</a> of file <a class="el" href="_saved_config_8hpp_source.xhtml">SavedConfig.hpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   54</span>{<span class="stringliteral">&quot;&quot;</span>};</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="_fab_backend_8cpp_source.xhtml#l00021">fabomatic::FabBackend::configure()</a>, <a class="el" href="_saved_config_8cpp_source.xhtml#l00028">DefaultConfig()</a>, <a class="el" href="_saved_config_8cpp_source.xhtml#l00119">fromJsonDocument()</a>, <a class="el" href="test__savedconfig_8cpp_source.xhtml#l00048">fabomatic::tests::test_changes()</a>, and <a class="el" href="_saved_config_8cpp_source.xhtml#l00088">toJsonDocument()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_fab_backend_8cpp_source.xhtml#l00033">fabomatic::FabBackend::configure()</a>, <a class="el" href="_saved_config_8cpp_source.xhtml#l00058">DefaultConfig()</a>, <a class="el" href="_saved_config_8cpp_source.xhtml#l00156">fromJsonDocument()</a>, <a class="el" href="test__savedconfig_8cpp_source.xhtml#l00048">fabomatic::tests::test_changes()</a>, and <a class="el" href="_saved_config_8cpp_source.xhtml#l00124">toJsonDocument()</a>.</p>
 
 </div>
 </div>
@@ -1146,7 +1419,7 @@ Here is the call graph for this function:</div>
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Thu Feb 27 2025 22:22:29 for Fab-O-Matic by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
+Generated on Sun Dec 6 2026 14:24:44 for Fab-O-Matic by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
 </small></address>
 </body>
 </html>

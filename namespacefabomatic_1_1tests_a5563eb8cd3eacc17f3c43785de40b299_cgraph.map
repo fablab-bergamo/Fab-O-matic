@@ -1,0 +1,29 @@
+<map id="fabomatic::tests::test_backend_assign" name="fabomatic::tests::test_backend_assign">
+<area shape="rect" id="Node000001" title="The backend gives a machine to a board with a request addressed by serial number." alt="" coords="5,238,147,279"/>
+<area shape="rect" id="Node000002" href="$namespacefabomatic_1_1tests.xhtml#a225ff05e4b787d9faae285c48e13e335" title=" " alt="" coords="195,24,367,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="81,237,96,199,119,151,152,102,193,60,200,55,203,59,196,64,156,106,124,154,101,201,86,239"/>
+<area shape="rect" id="Node000007" href="$namespacefabomatic_1_1esp32.xhtml#ac0a659acbaddb070646484d540b2404b" title="Returns the ESP32 serial number as a string." alt="" coords="208,74,354,115"/>
+<area shape="poly" id="edge8_Node000001_Node000007" title=" " alt="" coords="89,236,132,182,161,152,193,125,202,120,205,124,196,130,164,156,136,185,93,239"/>
+<area shape="rect" id="Node000008" href="$classfabomatic_1_1_board_logic.xhtml#a164e40105242d0b7c56c6b4f21155101" title="Gets the current machine." alt="" coords="206,139,356,180"/>
+<area shape="poly" id="edge9_Node000001_Node000008" title=" " alt="" coords="111,235,193,190,208,184,210,189,196,195,113,240"/>
+<area shape="rect" id="Node000009" href="$classfabomatic_1_1_board_logic.xhtml#a46fd65258102b559ca9599bd4d3c1fc1" title=" " alt="" coords="206,205,356,245"/>
+<area shape="poly" id="edge10_Node000001_Node000009" title=" " alt="" coords="146,244,190,237,191,242,147,249"/>
+<area shape="rect" id="Node000010" href="$classfabomatic_1_1_board_logic.xhtml#ac2feade03b2a74a1998dcec282a8eacb" title=" " alt="" coords="206,270,356,311"/>
+<area shape="poly" id="edge11_Node000001_Node000010" title=" " alt="" coords="147,267,191,273,190,279,146,272"/>
+<area shape="rect" id="Node000011" href="$classfabomatic_1_1_saved_config.xhtml#aca3fe97dfa74c005d47ffef700392d99" title="Loads the configuration from EEPROM." alt="" coords="202,335,360,376"/>
+<area shape="poly" id="edge12_Node000001_Node000011" title=" " alt="" coords="114,277,196,320,210,326,208,331,193,325,111,281"/>
+<area shape="rect" id="Node000012" href="$classfabomatic_1_1_saved_config.xhtml#ad9978bdc671ea8d626ee042f0f498664" title="Persists the machine ID in the saved configuration, leaving the other settings untouched." alt="" coords="202,401,360,441"/>
+<area shape="poly" id="edge13_Node000001_Node000012" title=" " alt="" coords="93,277,136,330,164,360,196,385,205,391,202,395,193,390,161,364,132,334,89,280"/>
+<area shape="rect" id="Node000013" href="$classfabomatic_1_1_board_logic.xhtml#a8e96c827d26aa04175d58d34d3f74e71" title=" " alt="" coords="206,466,356,507"/>
+<area shape="poly" id="edge14_Node000001_Node000013" title=" " alt="" coords="87,278,102,315,126,361,157,409,196,451,202,455,199,460,193,455,153,412,121,363,97,317,82,280"/>
+<area shape="rect" id="Node000003" href="$namespacefabomatic_1_1_tasks.xhtml#adc67d1313c6695d813feb935eafdaf60" title=" " alt="" coords="852,5,1047,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="367,32,836,19,836,24,368,37"/>
+<area shape="rect" id="Node000004" href="$classfabomatic_1_1_tasks_1_1_scheduler.xhtml#aff9b0c44cc0bef222932a681ace0d406" title="Execute all tasks that are ready to run." alt="" coords="415,50,599,91"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="368,47,400,52,399,57,367,52"/>
+<area shape="rect" id="Node000005" href="$namespacefabomatic_1_1_tasks.xhtml#a5c20f560f5934822d39ba116a16f3ab6" title="Wait for a delay, allowing OTA updates." alt="" coords="647,67,804,92"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="600,71,632,73,632,78,600,77"/>
+<area shape="poly" id="edge5_Node000005_Node000003" title=" " alt="" coords="775,63,884,33,886,38,776,69"/>
+<area shape="poly" id="edge6_Node000005_Node000005" title=" " alt="" coords="689,68,682,58,686,48,701,42,726,40,752,43,766,50,763,54,751,48,725,45,702,47,690,52,687,57,693,65"/>
+<area shape="rect" id="Node000006" href="$namespacefabomatic_1_1_diag.xhtml#ada47125dc26ca07ee1fc848740dd0a7d" title="Answers a waiting client, if any. Does nothing before begin(). Never blocks." alt="" coords="872,67,1027,92"/>
+<area shape="poly" id="edge7_Node000005_Node000006" title=" " alt="" coords="804,77,857,77,857,82,804,82"/>
+</map>

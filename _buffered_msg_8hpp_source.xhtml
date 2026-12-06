@@ -22,7 +22,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="fablab.jpg"/></td>
   <td id="projectalign">
-   <div id="projectname">Fab-O-Matic<span id="projectnumber">&#160;0.9</span>
+   <div id="projectname">Fab-O-Matic<span id="projectnumber">&#160;1.0</span>
    </div>
    <div id="projectbrief">RFID-based ESP32 project to control equipment in a FabLab environment</div>
   </td>
@@ -151,7 +151,7 @@ $(document).ready(function() { init_codefold(0); });
 </div>
 <div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span> </div>
 <div class="foldopen" id="foldopen00064" data-start="{" data-end="}">
-<div class="line"><a id="l00064" name="l00064"></a><span class="lineno"><a class="line" href="classfabomatic_1_1_buffered_query.xhtml#a8c0d8f34db11c0bd16d3fcb2433b47e2">   64</a></span>    [[nodiscard]] <span class="keyword">auto</span> <a class="code hl_function" href="classfabomatic_1_1_buffered_query.xhtml#a8c0d8f34db11c0bd16d3fcb2433b47e2">payload</a>() const -&gt; const std::<span class="keywordtype">string</span><span class="keyword"> override</span></div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno"><a class="line" href="classfabomatic_1_1_buffered_query.xhtml#a3cf0c212f2c0658c346ee15a5bf144f0">   64</a></span>    [[nodiscard]] <span class="keyword">auto</span> <a class="code hl_function" href="classfabomatic_1_1_buffered_query.xhtml#a3cf0c212f2c0658c346ee15a5bf144f0">payload</a>() const -&gt; std::<span class="keywordtype">string</span><span class="keyword"> override</span></div>
 <div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span><span class="keyword">    </span>{</div>
 <div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>      <span class="keyword">auto</span> value = std::string{<a class="code hl_variable" href="classfabomatic_1_1_buffered_query.xhtml#aba7437ac8cd821313cb13bb1e9bf90dd">mqtt_value</a>};</div>
 <div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>      <span class="keywordflow">if</span> (value.find(<span class="stringliteral">&quot;}&quot;</span>) == value.size() - 1 &amp;&amp;</div>
@@ -207,9 +207,9 @@ $(document).ready(function() { init_codefold(0); });
 <div class="ttc" id="aclassfabomatic_1_1_buffer_xhtml_ae55d0197a2b50d55d1d762569b9c56da"><div class="ttname"><a href="classfabomatic_1_1_buffer.xhtml#ae55d0197a2b50d55d1d762569b9c56da">fabomatic::Buffer::hasChanged</a></div><div class="ttdeci">auto hasChanged() const -&gt; bool</div><div class="ttdef"><b>Definition</b> <a href="_buffered_msg_8hpp_source.xhtml#l00041">BufferedMsg.hpp:41</a></div></div>
 <div class="ttc" id="aclassfabomatic_1_1_buffered_query_xhtml"><div class="ttname"><a href="classfabomatic_1_1_buffered_query.xhtml">fabomatic::BufferedQuery</a></div><div class="ttdoc">Query to be replayed.</div><div class="ttdef"><b>Definition</b> <a href="_buffered_msg_8hpp_source.xhtml#l00049">BufferedMsg.hpp:50</a></div></div>
 <div class="ttc" id="aclassfabomatic_1_1_buffered_query_xhtml_a1bafc8debf65717dcf377491b2f5cb04"><div class="ttname"><a href="classfabomatic_1_1_buffered_query.xhtml#a1bafc8debf65717dcf377491b2f5cb04">fabomatic::BufferedQuery::waitForReply</a></div><div class="ttdeci">auto waitForReply() const -&gt; bool override</div><div class="ttdef"><b>Definition</b> <a href="_buffered_msg_8hpp_source.xhtml#l00076">BufferedMsg.hpp:76</a></div></div>
+<div class="ttc" id="aclassfabomatic_1_1_buffered_query_xhtml_a3cf0c212f2c0658c346ee15a5bf144f0"><div class="ttname"><a href="classfabomatic_1_1_buffered_query.xhtml#a3cf0c212f2c0658c346ee15a5bf144f0">fabomatic::BufferedQuery::payload</a></div><div class="ttdeci">auto payload() const -&gt; std::string override</div><div class="ttdef"><b>Definition</b> <a href="_buffered_msg_8hpp_source.xhtml#l00064">BufferedMsg.hpp:64</a></div></div>
 <div class="ttc" id="aclassfabomatic_1_1_buffered_query_xhtml_a59b82415355badf80a7044773139ebe5"><div class="ttname"><a href="classfabomatic_1_1_buffered_query.xhtml#a59b82415355badf80a7044773139ebe5">fabomatic::BufferedQuery::buffered</a></div><div class="ttdeci">auto buffered() const -&gt; bool override</div><div class="ttdef"><b>Definition</b> <a href="_buffered_msg_8hpp_source.xhtml#l00081">BufferedMsg.hpp:81</a></div></div>
 <div class="ttc" id="aclassfabomatic_1_1_buffered_query_xhtml_a85f1a2490c3e92ff70deb6226634d6c5"><div class="ttname"><a href="classfabomatic_1_1_buffered_query.xhtml#a85f1a2490c3e92ff70deb6226634d6c5">fabomatic::BufferedQuery::topic</a></div><div class="ttdeci">auto topic() const -&gt; std::string</div><div class="ttdef"><b>Definition</b> <a href="_buffered_msg_8hpp_source.xhtml#l00086">BufferedMsg.hpp:86</a></div></div>
-<div class="ttc" id="aclassfabomatic_1_1_buffered_query_xhtml_a8c0d8f34db11c0bd16d3fcb2433b47e2"><div class="ttname"><a href="classfabomatic_1_1_buffered_query.xhtml#a8c0d8f34db11c0bd16d3fcb2433b47e2">fabomatic::BufferedQuery::payload</a></div><div class="ttdeci">auto payload() const -&gt; const std::string override</div><div class="ttdef"><b>Definition</b> <a href="_buffered_msg_8hpp_source.xhtml#l00064">BufferedMsg.hpp:64</a></div></div>
 <div class="ttc" id="aclassfabomatic_1_1_buffered_query_xhtml_ab79dc2dc1491da2424cae1d226cfc084"><div class="ttname"><a href="classfabomatic_1_1_buffered_query.xhtml#ab79dc2dc1491da2424cae1d226cfc084">fabomatic::BufferedQuery::BufferedQuery</a></div><div class="ttdeci">BufferedQuery()=delete</div></div>
 <div class="ttc" id="aclassfabomatic_1_1_buffered_query_xhtml_ab97558c0fc507f0c0c4da32252a0a063"><div class="ttname"><a href="classfabomatic_1_1_buffered_query.xhtml#ab97558c0fc507f0c0c4da32252a0a063">fabomatic::BufferedQuery::mqtt_topic</a></div><div class="ttdeci">std::string_view mqtt_topic</div><div class="ttdef"><b>Definition</b> <a href="_buffered_msg_8hpp_source.xhtml#l00053">BufferedMsg.hpp:53</a></div></div>
 <div class="ttc" id="aclassfabomatic_1_1_buffered_query_xhtml_aba7437ac8cd821313cb13bb1e9bf90dd"><div class="ttname"><a href="classfabomatic_1_1_buffered_query.xhtml#aba7437ac8cd821313cb13bb1e9bf90dd">fabomatic::BufferedQuery::mqtt_value</a></div><div class="ttdeci">std::string_view mqtt_value</div><div class="ttdef"><b>Definition</b> <a href="_buffered_msg_8hpp_source.xhtml#l00052">BufferedMsg.hpp:52</a></div></div>
@@ -228,7 +228,7 @@ $(document).ready(function() { init_codefold(0); });
 </div><!-- fragment --></div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Thu Feb 27 2025 22:22:28 for Fab-O-Matic by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
+Generated on Sun Dec 6 2026 14:24:44 for Fab-O-Matic by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
 </small></address>
 </body>
 </html>

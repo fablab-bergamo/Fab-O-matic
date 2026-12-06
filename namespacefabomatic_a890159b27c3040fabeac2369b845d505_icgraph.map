@@ -1,5 +1,8 @@
 <map id="fabomatic::configure_pins_esp32" name="fabomatic::configure_pins_esp32">
-<area shape="rect" id="Node000001" title="Returns configuration for an ESP32 dev board used in HW revision 0.1." alt="" coords="221,5,357,46"/>
+<area shape="rect" id="Node000001" title="Returns configuration for an ESP32 dev board used in HW revision 0.1." alt="" coords="405,5,541,46"/>
 <area shape="rect" id="Node000002" href="$namespacefabomatic.xhtml#a0cc836ff46f9b7fee6b8df16257344bb" title="Returns the actual pins configuration to be used depending on preprocessor constants." alt="" coords="5,13,173,39"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="205,28,173,28,173,23,205,23"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="389,25,357,24,221,24,173,25,173,20,221,19,357,19,389,20"/>
+<area shape="rect" id="Node000003" href="$namespacefabomatic.xhtml#aac0e86f81e9ccbea02826ab03eacd8c3" title="Returns configuration for the QEMU ESP32 emulator: same wiring as the ESP32 dev board,..." alt="" coords="221,33,357,74"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="390,41,358,46,357,41,389,36"/>
+<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="205,45,173,40,173,35,206,39"/>
 </map>

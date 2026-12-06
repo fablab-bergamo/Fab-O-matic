@@ -1,9 +1,11 @@
 <map id="fabomatic::FabBackend::publishWithReply" name="fabomatic::FabBackend::publishWithReply">
-<area shape="rect" id="Node000001" title="Posts a query to the MQTT server and waits for a reply." alt="" coords="5,5,163,46"/>
-<area shape="rect" id="Node000002" href="$namespacefabomatic_1_1_tasks.xhtml#adc67d1313c6695d813feb935eafdaf60" title=" " alt="" coords="415,13,610,39"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="163,14,211,11,289,9,367,11,399,13,399,18,367,16,289,14,211,16,163,20"/>
-<area shape="rect" id="Node000003" href="$namespacefabomatic_1_1_tasks.xhtml#a5c20f560f5934822d39ba116a16f3ab6" title="Wait for a delay, allowing OTA updates." alt="" coords="211,50,367,76"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="163,37,200,44,199,49,162,43"/>
-<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="367,47,416,39,417,44,368,53"/>
-<area shape="poly" id="edge4_Node000003_Node000003" title=" " alt="" coords="255,51,248,42,252,32,266,26,289,24,314,26,327,33,324,38,312,31,289,29,267,31,256,36,253,41,259,48"/>
+<area shape="rect" id="Node000001" title="Posts a query to the MQTT server and waits for a reply." alt="" coords="5,22,163,63"/>
+<area shape="rect" id="Node000002" href="$namespacefabomatic_1_1_tasks.xhtml#adc67d1313c6695d813feb935eafdaf60" title=" " alt="" coords="415,5,610,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="163,31,210,28,399,18,399,24,211,33,163,37"/>
+<area shape="rect" id="Node000003" href="$namespacefabomatic_1_1_tasks.xhtml#a5c20f560f5934822d39ba116a16f3ab6" title="Wait for a delay, allowing OTA updates." alt="" coords="211,67,367,92"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="163,54,200,61,199,66,162,59"/>
+<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="338,63,448,33,449,38,339,69"/>
+<area shape="poly" id="edge4_Node000003_Node000003" title=" " alt="" coords="255,68,248,58,252,48,266,42,289,40,314,43,327,50,324,54,312,48,289,45,267,47,256,52,253,57,259,65"/>
+<area shape="rect" id="Node000004" href="$namespacefabomatic_1_1_diag.xhtml#ada47125dc26ca07ee1fc848740dd0a7d" title="Answers a waiting client, if any. Does nothing before begin(). Never blocks." alt="" coords="436,67,590,92"/>
+<area shape="poly" id="edge5_Node000003_Node000004" title=" " alt="" coords="368,77,420,77,420,82,368,82"/>
 </map>

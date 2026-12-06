@@ -22,7 +22,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="fablab.jpg"/></td>
   <td id="projectalign">
-   <div id="projectname">Fab-O-Matic<span id="projectnumber">&#160;0.9</span>
+   <div id="projectname">Fab-O-Matic<span id="projectnumber">&#160;1.0</span>
    </div>
    <div id="projectbrief">RFID-based ESP32 project to control equipment in a FabLab environment</div>
   </td>
@@ -106,8 +106,8 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:a45f6de38960563dcd6b15223269348f2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aea32ee8b5dd88615dc96eece0cd7d9e8" id="r_aea32ee8b5dd88615dc96eece0cd7d9e8"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classfabomatic_1_1_m_q_t_t_interface_1_1_user_query.xhtml#aea32ee8b5dd88615dc96eece0cd7d9e8">waitForReply</a> () const -&gt; bool override</td></tr>
 <tr class="separator:aea32ee8b5dd88615dc96eece0cd7d9e8"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a8d8c104e8cb21f327a8555afffb86ec6" id="r_a8d8c104e8cb21f327a8555afffb86ec6"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classfabomatic_1_1_m_q_t_t_interface_1_1_user_query.xhtml#a8d8c104e8cb21f327a8555afffb86ec6">payload</a> () const -&gt; const std::string override</td></tr>
-<tr class="separator:a8d8c104e8cb21f327a8555afffb86ec6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aea3e748ab5abd460fa4079c25f4dd55a" id="r_aea3e748ab5abd460fa4079c25f4dd55a"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classfabomatic_1_1_m_q_t_t_interface_1_1_user_query.xhtml#aea3e748ab5abd460fa4079c25f4dd55a">payload</a> () const -&gt; std::string override</td></tr>
+<tr class="separator:aea3e748ab5abd460fa4079c25f4dd55a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aaa8f3df73a877481e71497e78ee24aa7" id="r_aaa8f3df73a877481e71497e78ee24aa7"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classfabomatic_1_1_m_q_t_t_interface_1_1_user_query.xhtml#aaa8f3df73a877481e71497e78ee24aa7">buffered</a> () const -&gt; bool override</td></tr>
 <tr class="separator:aaa8f3df73a877481e71497e78ee24aa7"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
@@ -207,8 +207,8 @@ Public Attributes</h2></td></tr>
 </div><!-- fragment -->
 </div>
 </div>
-<a id="a8d8c104e8cb21f327a8555afffb86ec6" name="a8d8c104e8cb21f327a8555afffb86ec6"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a8d8c104e8cb21f327a8555afffb86ec6">&#9670;&#160;</a></span>payload()</h2>
+<a id="aea3e748ab5abd460fa4079c25f4dd55a" name="aea3e748ab5abd460fa4079c25f4dd55a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aea3e748ab5abd460fa4079c25f4dd55a">&#9670;&#160;</a></span>payload()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -220,7 +220,7 @@ Public Attributes</h2></td></tr>
           <td class="memname">auto fabomatic::MQTTInterface::UserQuery::payload </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
-          <td> const -&gt; const std::string</td>
+          <td> const -&gt; std::string</td>
         </tr>
       </table>
   </td>
@@ -230,23 +230,23 @@ Public Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Implements <a class="el" href="classfabomatic_1_1_m_q_t_t_interface_1_1_query.xhtml#aac990a882596738260f866d996c7b002">fabomatic::MQTTInterface::Query</a>.</p>
+<p>Implements <a class="el" href="classfabomatic_1_1_m_q_t_t_interface_1_1_query.xhtml#a84734f5ac398e42ec570571b7c548c93">fabomatic::MQTTInterface::Query</a>.</p>
 
 <p class="definition">Definition at line <a class="el" href="_m_q_t_ttypes_8cpp_source.xhtml#l00020">20</a> of file <a class="el" href="_m_q_t_ttypes_8cpp_source.xhtml">MQTTtypes.cpp</a>.</p>
 <div class="fragment"><div class="line"><span class="lineno">   21</span>  {</div>
 <div class="line"><span class="lineno">   22</span>    std::stringstream ss{};</div>
 <div class="line"><span class="lineno">   23</span>    ss &lt;&lt; <span class="stringliteral">&quot;{\&quot;action\&quot;:\&quot;checkuser\&quot;,&quot;</span></div>
-<div class="line"><span class="lineno">   24</span>       &lt;&lt; <span class="stringliteral">&quot;\&quot;uid\&quot;:\&quot;&quot;</span> &lt;&lt; <a class="code hl_function" href="namespacefabomatic_1_1card.xhtml#aef091ec171625c69f9d4eab20ebaefec">card::uid_str</a>(<a class="code hl_variable" href="classfabomatic_1_1_m_q_t_t_interface_1_1_user_query.xhtml#a3d74e43aa4ccbab83cca60a837712e88">uid</a>) &lt;&lt; <span class="stringliteral">&quot;\&quot;&quot;</span></div>
+<div class="line"><span class="lineno">   24</span>       &lt;&lt; <span class="stringliteral">&quot;\&quot;uid\&quot;:\&quot;&quot;</span> &lt;&lt; <a class="code hl_function" href="namespacefabomatic_1_1card.xhtml#ae2840656e67d4bc36469f62b5128f30a">card::uid_str</a>(<a class="code hl_variable" href="classfabomatic_1_1_m_q_t_t_interface_1_1_user_query.xhtml#a3d74e43aa4ccbab83cca60a837712e88">uid</a>) &lt;&lt; <span class="stringliteral">&quot;\&quot;&quot;</span></div>
 <div class="line"><span class="lineno">   25</span>       &lt;&lt; <span class="stringliteral">&quot;}&quot;</span>;</div>
 <div class="line"><span class="lineno">   26</span>    <span class="keywordflow">return</span> ss.str();</div>
 <div class="line"><span class="lineno">   27</span>  }</div>
-<div class="ttc" id="anamespacefabomatic_1_1card_xhtml_aef091ec171625c69f9d4eab20ebaefec"><div class="ttname"><a href="namespacefabomatic_1_1card.xhtml#aef091ec171625c69f9d4eab20ebaefec">fabomatic::card::uid_str</a></div><div class="ttdeci">auto uid_str(const card::uid_t uid) -&gt; const std::string</div><div class="ttdoc">Returns a string representation of the UID.</div><div class="ttdef"><b>Definition</b> <a href="card_8hpp_source.xhtml#l00022">card.hpp:22</a></div></div>
+<div class="ttc" id="anamespacefabomatic_1_1card_xhtml_ae2840656e67d4bc36469f62b5128f30a"><div class="ttname"><a href="namespacefabomatic_1_1card.xhtml#ae2840656e67d4bc36469f62b5128f30a">fabomatic::card::uid_str</a></div><div class="ttdeci">auto uid_str(const card::uid_t uid) -&gt; std::string</div><div class="ttdoc">Returns a string representation of the UID.</div><div class="ttdef"><b>Definition</b> <a href="card_8hpp_source.xhtml#l00022">card.hpp:22</a></div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="_m_q_t_ttypes_8hpp_source.xhtml#l00029">uid</a>, and <a class="el" href="card_8hpp_source.xhtml#l00022">fabomatic::card::uid_str()</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classfabomatic_1_1_m_q_t_t_interface_1_1_user_query_a8d8c104e8cb21f327a8555afffb86ec6_cgraph.svg" width="386" height="52"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classfabomatic_1_1_m_q_t_t_interface_1_1_user_query_aea3e748ab5abd460fa4079c25f4dd55a_cgraph.svg" width="386" height="52"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
@@ -307,7 +307,7 @@ Here is the call graph for this function:</div>
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Thu Feb 27 2025 22:22:29 for Fab-O-Matic by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
+Generated on Sun Dec 6 2026 14:24:44 for Fab-O-Matic by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
 </small></address>
 </body>
 </html>

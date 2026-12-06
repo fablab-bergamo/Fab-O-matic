@@ -1,0 +1,73 @@
+<map id="fabomatic::FabUser::toString" name="fabomatic::FabUser::toString">
+<area shape="rect" id="Node000001" title=" " alt="" coords="1579,300,1713,341"/>
+<area shape="rect" id="Node000002" href="$classfabomatic_1_1_machine.xhtml#af4d4be1885bd9dc771c35df5b59b4dd4" title=" " alt="" coords="1385,235,1518,275"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1568,297,1513,278,1515,273,1570,292"/>
+<area shape="rect" id="Node000023" href="$classfabomatic_1_1_auth_provider.xhtml#aeae9923535dcf6cfa9eaf9e5f90e5e64" title="Verifies the card ID against the server (if available) or the whitelist." alt="" coords="1372,332,1531,373"/>
+<area shape="poly" id="edge34_Node000001_Node000023" title=" " alt="" coords="1564,336,1532,342,1531,337,1563,331"/>
+<area shape="rect" id="Node000003" href="$classfabomatic_1_1_board_logic.xhtml#aa0d3d3aa742eba1ffd00b97868ce7edc" title="connects and polls the server for up&#45;to&#45;date machine information" alt="" coords="1173,88,1324,129"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="1408,228,1276,131,1280,127,1411,223"/>
+<area shape="rect" id="Node000004" href="$classfabomatic_1_1_board_logic.xhtml#a983c8de8b9c8881fc0a4e60dddc7f0c6" title="Called when a RFID tag has been detected." alt="" coords="972,120,1122,161"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="1158,125,1123,131,1122,126,1158,120"/>
+<area shape="rect" id="Node000020" href="$namespacefabomatic.xhtml#ae7de89faffd3bb8805727b8a1092a198" title="Opens WiFi and server connection and updates board state accordingly." alt="" coords="968,70,1125,96"/>
+<area shape="poly" id="edge31_Node000003_Node000020" title=" " alt="" coords="1158,100,1126,96,1126,90,1158,94"/>
+<area shape="rect" id="Node000022" href="$namespacefabomatic_1_1tests.xhtml#a88a4242d48bfa4a0337df522d303c367" title="Opens WiFi and server connection and updates board state accordingly." alt="" coords="976,5,1117,46"/>
+<area shape="poly" id="edge33_Node000003_Node000022" title=" " alt="" coords="1182,84,1124,60,1098,49,1100,44,1126,55,1184,79"/>
+<area shape="rect" id="Node000005" href="$classfabomatic_1_1_board_logic.xhtml#a25bdc3a49d850aa49f92faf951b68efb" title="Checks if a new card is present." alt="" coords="770,120,920,161"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="956,143,920,143,920,138,956,138"/>
+<area shape="rect" id="Node000006" href="$namespacefabomatic_1_1tests.xhtml#a2600320f41c9fa343c66058ecb12b5ee" title="Simulates RFID card tap." alt="" coords="553,393,722,434"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="821,175,656,395,652,391,816,172"/>
+<area shape="rect" id="Node000013" href="$namespacefabomatic_1_1tests.xhtml#aab0f4e1439b281ffef8be51db9a81f9d" title=" " alt="" coords="111,203,261,243"/>
+<area shape="poly" id="edge30_Node000005_Node000013" title=" " alt="" coords="754,128,721,124,605,115,514,114,425,125,314,156,263,179,219,205,216,200,260,174,312,151,424,120,514,108,606,110,722,119,755,122"/>
+<area shape="rect" id="Node000018" href="$namespacefabomatic.xhtml#a3e5c190499522bddad3f3cc69274f16c" title="periodic check for new RFID card" alt="" coords="553,134,722,160"/>
+<area shape="poly" id="edge28_Node000005_Node000018" title=" " alt="" coords="754,146,722,147,722,142,754,141"/>
+<area shape="rect" id="Node000019" href="$namespacefabomatic_1_1tests.xhtml#a294b4767ecf1e1d11cc31dafb2541d23" title="periodic check for new RFID card" alt="" coords="567,19,708,59"/>
+<area shape="poly" id="edge29_Node000005_Node000019" title=" " alt="" coords="777,115,768,111,720,80,685,62,687,57,723,75,771,106,780,111"/>
+<area shape="rect" id="Node000007" href="$namespacefabomatic_1_1tests.xhtml#a6a7645a865dc822746f972ea6f43224d" title="Resets machine to initial state, clearing flags." alt="" coords="313,376,505,401"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="538,405,505,402,506,396,538,400"/>
+<area shape="rect" id="Node000008" href="$namespacefabomatic_1_1tests.xhtml#a558e2287db01a4622581246a19dac397" title=" " alt="" coords="115,383,257,423"/>
+<area shape="poly" id="edge19_Node000006_Node000008" title=" " alt="" coords="538,418,313,416,257,413,257,407,313,411,538,413"/>
+<area shape="rect" id="Node000010" href="$namespacefabomatic_1_1tests.xhtml#a9a34631c2dc01cbdbbce146895c94e12" title=" " alt="" coords="107,448,265,489"/>
+<area shape="poly" id="edge20_Node000006_Node000010" title=" " alt="" coords="538,428,266,461,265,456,538,423"/>
+<area shape="rect" id="Node000011" href="$namespacefabomatic_1_1tests.xhtml#a6f3dff17fd964aba76c35c514957a0a5" title=" " alt="" coords="113,513,259,554"/>
+<area shape="poly" id="edge23_Node000006_Node000011" title=" " alt="" coords="562,442,506,459,376,493,260,520,258,515,374,488,505,454,560,437"/>
+<area shape="rect" id="Node000012" href="$namespacefabomatic_1_1tests.xhtml#afa92fef9250d918ee02c79dbf2de2546" title=" " alt="" coords="115,317,257,358"/>
+<area shape="poly" id="edge26_Node000006_Node000012" title=" " alt="" coords="577,389,505,366,440,354,374,346,257,340,257,335,374,341,441,348,506,360,579,384"/>
+<area shape="poly" id="edge27_Node000006_Node000013" title=" " alt="" coords="618,381,599,348,573,312,542,278,504,251,444,227,380,216,317,213,261,215,261,210,317,208,381,211,445,222,507,246,545,274,578,309,603,345,622,378"/>
+<area shape="rect" id="Node000014" href="$namespacefabomatic_1_1tests.xhtml#a0b99fa5582e6b0ecb416f4ed348e5606" title=" " alt="" coords="335,643,483,683"/>
+<area shape="poly" id="edge17_Node000006_Node000014" title=" " alt="" coords="626,449,608,491,583,540,549,589,507,632,485,645,482,641,504,628,545,586,578,537,604,488,621,447"/>
+<area shape="rect" id="Node000016" href="$namespacefabomatic_1_1tests.xhtml#af8fa7ace86309b5f699540d8898660c7" title=" " alt="" coords="339,577,480,618"/>
+<area shape="poly" id="edge21_Node000006_Node000016" title=" " alt="" coords="616,448,569,505,539,535,507,561,475,579,472,574,504,557,536,531,565,501,611,445"/>
+<area shape="rect" id="Node000017" href="$namespacefabomatic_1_1tests.xhtml#ad27babcdc5e047e48a11be69fdfcff01" title="A board which has not been given a machine keeps it locked, even for the whitelisted admins." alt="" coords="339,260,480,301"/>
+<area shape="poly" id="edge24_Node000006_Node000017" title=" " alt="" coords="598,385,554,353,504,321,467,304,469,299,507,317,557,348,601,381"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="298,398,257,401,256,396,298,393"/>
+<area shape="poly" id="edge9_Node000007_Node000010" title=" " alt="" coords="358,409,246,450,244,445,356,404"/>
+<area shape="poly" id="edge11_Node000007_Node000011" title=" " alt="" coords="384,414,331,458,266,503,242,515,240,510,264,498,328,453,380,410"/>
+<area shape="poly" id="edge13_Node000007_Node000012" title=" " alt="" coords="334,374,256,356,258,351,335,369"/>
+<area shape="poly" id="edge15_Node000007_Node000013" title=" " alt="" coords="376,368,214,246,217,242,380,364"/>
+<area shape="rect" id="Node000009" href="$test__logic_8cpp.xhtml#a4fc01d736fe50cf5b977f755b675f11d" title=" " alt="" coords="5,390,59,416"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="99,406,59,406,59,400,99,400"/>
+<area shape="poly" id="edge10_Node000010_Node000009" title=" " alt="" coords="120,444,106,437,58,417,60,412,108,433,122,439"/>
+<area shape="poly" id="edge12_Node000011_Node000009" title=" " alt="" coords="111,507,105,502,83,482,64,459,38,418,43,415,69,456,87,478,108,498,115,503"/>
+<area shape="poly" id="edge14_Node000012_Node000009" title=" " alt="" coords="122,367,108,373,60,394,58,389,106,369,120,362"/>
+<area shape="poly" id="edge16_Node000013_Node000009" title=" " alt="" coords="120,254,109,264,83,295,63,331,40,391,35,389,58,329,78,292,105,260,116,250"/>
+<area shape="rect" id="Node000015" href="$test__mqtt_8cpp.xhtml#a4fc01d736fe50cf5b977f755b675f11d" title=" " alt="" coords="159,708,213,733"/>
+<area shape="poly" id="edge18_Node000014_Node000015" title=" " alt="" coords="321,688,214,716,212,711,319,683"/>
+<area shape="poly" id="edge22_Node000016_Node000009" title=" " alt="" coords="323,613,270,614,213,609,157,595,130,583,105,568,87,552,72,533,51,490,38,449,32,417,38,416,43,447,56,488,77,530,91,548,108,564,132,578,158,590,214,604,271,609,323,607"/>
+<area shape="poly" id="edge25_Node000017_Node000009" title=" " alt="" coords="323,272,272,271,216,275,160,287,108,308,85,326,66,348,41,391,37,388,61,345,81,322,105,303,159,282,215,270,272,266,323,267"/>
+<area shape="rect" id="Node000021" href="$main_8cpp.xhtml#a4fc01d736fe50cf5b977f755b675f11d" title=" " alt="" coords="818,70,872,96"/>
+<area shape="poly" id="edge32_Node000020_Node000021" title=" " alt="" coords="953,86,872,86,872,80,953,80"/>
+<area shape="rect" id="Node000024" href="$classfabomatic_1_1_board_logic.xhtml#a51390e6bf10c4de427abd7f175a2e6a8" title="Checks if the card UID is valid, and tries to check the user in to the machine." alt="" coords="1173,177,1324,218"/>
+<area shape="poly" id="edge35_Node000023_Node000024" title=" " alt="" coords="1409,324,1275,220,1278,216,1413,320"/>
+<area shape="rect" id="Node000025" href="$namespacefabomatic_1_1tests.xhtml#a24369d35ba4a370e236b987ff7cb5637" title=" " alt="" coords="774,715,916,755"/>
+<area shape="poly" id="edge38_Node000023_Node000025" title=" " alt="" coords="1425,386,1381,435,1325,484,1211,560,1093,626,984,679,899,716,897,712,981,674,1090,621,1209,555,1322,480,1377,431,1422,383"/>
+<area shape="rect" id="Node000026" href="$namespacefabomatic_1_1tests.xhtml#a438b9060c27d36e89506199205b342cb" title=" " alt="" coords="774,604,916,645"/>
+<area shape="poly" id="edge40_Node000023_Node000026" title=" " alt="" coords="1391,382,894,606,892,601,1389,377"/>
+<area shape="rect" id="Node000027" href="$namespacefabomatic_1_1tests.xhtml#aeb3e51f6d2841cd2869df4c0629f694d" title=" " alt="" coords="1178,332,1319,373"/>
+<area shape="poly" id="edge42_Node000023_Node000027" title=" " alt="" coords="1356,355,1320,355,1320,350,1356,350"/>
+<area shape="poly" id="edge36_Node000024_Node000004" title=" " alt="" coords="1159,175,1120,164,1121,159,1161,170"/>
+<area shape="poly" id="edge37_Node000024_Node000013" title=" " alt="" coords="1158,199,790,198,553,202,313,212,262,217,261,211,313,207,552,197,790,192,1158,193"/>
+<area shape="poly" id="edge39_Node000025_Node000015" title=" " alt="" coords="759,743,556,748,434,747,313,742,213,728,213,723,313,736,434,742,556,743,759,737"/>
+<area shape="poly" id="edge41_Node000026_Node000015" title=" " alt="" coords="760,648,640,674,506,698,339,715,213,722,213,717,339,710,505,692,639,669,759,642"/>
+<area shape="rect" id="Node000028" href="$test__savedconfig_8cpp.xhtml#a4fc01d736fe50cf5b977f755b675f11d" title=" " alt="" coords="1020,340,1073,365"/>
+<area shape="poly" id="edge43_Node000027_Node000028" title=" " alt="" coords="1163,355,1074,355,1074,350,1163,350"/>
+</map>

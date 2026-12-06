@@ -1,39 +1,43 @@
 <map id="fabomatic::BoardLogic::updateLCD" name="fabomatic::BoardLogic::updateLCD">
-<area shape="rect" id="Node000001" title="Updates the LCD screen as per the current status." alt="" coords="5,419,156,459"/>
-<area shape="rect" id="Node000002" href="$classfabomatic_1_1_machine.xhtml#a39c30eaa242d5cc2ce784dbafeef87e8" title=" " alt="" coords="216,5,349,46"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="80,418,87,351,105,255,121,203,141,151,168,102,202,57,205,54,209,58,206,61,173,104,146,153,126,205,110,257,92,352,85,419"/>
-<area shape="rect" id="Node000003" href="$classfabomatic_1_1_board_logic.xhtml#a462b4b6149ca7bf33b699eb3181c969f" title=" " alt="" coords="207,71,358,111"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="82,418,92,361,113,282,129,240,148,198,173,158,202,123,205,119,209,123,206,126,177,161,153,200,133,242,118,284,97,362,87,418"/>
-<area shape="rect" id="Node000006" href="$classfabomatic_1_1_board_logic.xhtml#a164e40105242d0b7c56c6b4f21155101" title="Gets the current machine." alt="" coords="207,136,358,177"/>
-<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="84,418,98,371,121,310,155,246,177,215,202,188,206,184,210,188,206,192,181,218,160,248,126,313,103,373,89,419"/>
-<area shape="rect" id="Node000007" href="$classfabomatic_1_1_machine.xhtml#a1637e99f2d70262d2ab26f69ed4f0e47" title=" " alt="" coords="216,201,349,242"/>
-<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="88,417,130,339,163,293,202,253,208,248,211,252,205,257,167,297,135,342,93,420"/>
-<area shape="rect" id="Node000008" href="$classfabomatic_1_1_machine.xhtml#ad511c567c7cb7487d19019550c9a4e32" title=" " alt="" coords="212,267,353,307"/>
-<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="97,416,142,368,202,318,211,313,214,317,205,322,146,372,101,420"/>
-<area shape="rect" id="Node000009" href="$classfabomatic_1_1_machine.xhtml#a3c5304fd80e0cc1c2118a59c64222d6d" title="Returns the current power state of the machine." alt="" coords="216,332,349,373"/>
-<area shape="poly" id="edge9_Node000001_Node000009" title=" " alt="" coords="129,416,218,377,220,382,131,420"/>
-<area shape="rect" id="Node000010" href="$classfabomatic_1_1_machine.xhtml#a9c845a163660550fa779516a8be8681a" title="Duration of the current usage, or 0s." alt="" coords="421,389,554,430"/>
-<area shape="poly" id="edge10_Node000001_Node000010" title=" " alt="" coords="156,431,405,413,406,418,156,436"/>
-<area shape="rect" id="Node000011" href="$classfabomatic_1_1_machine.xhtml#a4b40dcb31af466acc85f66c845516c82" title=" " alt="" coords="216,447,349,487"/>
-<area shape="poly" id="edge12_Node000001_Node000011" title=" " alt="" coords="156,447,201,453,200,458,156,452"/>
-<area shape="rect" id="Node000012" href="$classfabomatic_1_1_machine.xhtml#a9fd614d86b6108a5a7b54fc9eee0d9a6" title="Indicates if the machine has been configured." alt="" coords="216,512,349,553"/>
-<area shape="poly" id="edge13_Node000001_Node000012" title=" " alt="" coords="124,457,205,497,218,503,216,508,203,501,122,462"/>
-<area shape="rect" id="Node000013" href="$classfabomatic_1_1_machine.xhtml#a34b0deb04494137cf321e94d50dedf90" title=" " alt="" coords="204,577,361,618"/>
-<area shape="poly" id="edge14_Node000001_Node000013" title=" " alt="" coords="100,458,144,509,173,537,205,562,213,567,210,572,202,567,170,541,140,513,96,461"/>
-<area shape="rect" id="Node000014" href="$classfabomatic_1_1_fab_backend.xhtml#aef092e0e1db0c3539d5474fad2456255" title="Indicates if the MQTT client is connected to the broker and backend is responsive." alt="" coords="204,643,361,683"/>
-<area shape="poly" id="edge15_Node000001_Node000014" title=" " alt="" coords="93,459,109,494,134,539,166,586,205,628,211,632,208,636,202,632,162,590,129,542,104,497,88,461"/>
-<area shape="rect" id="Node000015" href="$classfabomatic_1_1_fab_backend.xhtml#aacd5dfac21bd4b6ed71912198a038529" title="Indicates if backend answers are received." alt="" coords="409,664,566,705"/>
-<area shape="poly" id="edge17_Node000001_Node000015" title=" " alt="" coords="87,459,97,510,117,575,133,609,152,641,176,670,205,693,229,705,254,713,308,720,361,716,410,706,412,712,362,721,308,725,253,718,227,710,202,697,173,673,148,644,128,612,112,577,92,511,82,460"/>
-<area shape="rect" id="Node000016" href="$classfabomatic_1_1_machine.xhtml#a871958cc57845c8651cf1058ed9b30e4" title="Indicates if the machine will power down in less than BEEP_REMAINING_MINUTES." alt="" coords="413,740,562,781"/>
-<area shape="poly" id="edge18_Node000001_Node000016" title=" " alt="" coords="86,460,95,515,115,588,130,626,150,663,175,697,205,725,250,749,299,763,350,769,398,769,398,774,350,774,298,769,248,754,202,729,171,700,146,666,126,628,110,590,90,516,81,460"/>
-<area shape="rect" id="Node000017" href="$namespacefabomatic_1_1card.xhtml#aef091ec171625c69f9d4eab20ebaefec" title="Returns a string representation of the UID." alt="" coords="205,809,360,835"/>
-<area shape="poly" id="edge20_Node000001_Node000017" title=" " alt="" coords="86,459,94,522,113,609,129,657,149,704,174,748,206,788,219,799,216,803,202,792,170,751,144,706,124,659,108,611,89,523,81,460"/>
-<area shape="rect" id="Node000004" href="$namespacefabomatic_1_1_tasks.xhtml#a5c20f560f5934822d39ba116a16f3ab6" title="Wait for a delay, allowing OTA updates." alt="" coords="410,209,566,235"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="338,109,362,122,417,159,462,196,459,200,414,164,360,127,336,114"/>
-<area shape="poly" id="edge5_Node000004_Node000004" title=" " alt="" coords="453,210,447,200,451,190,465,184,488,182,513,185,526,192,523,196,511,190,488,187,466,189,454,194,452,200,458,207"/>
-<area shape="rect" id="Node000005" href="$namespacefabomatic_1_1_tasks.xhtml#adc67d1313c6695d813feb935eafdaf60" title=" " alt="" coords="614,397,810,423"/>
-<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="506,233,685,385,682,389,503,237"/>
-<area shape="poly" id="edge11_Node000010_Node000005" title=" " alt="" coords="555,407,599,407,599,412,555,412"/>
-<area shape="poly" id="edge16_Node000014_Node000015" title=" " alt="" coords="362,669,394,672,393,677,361,674"/>
-<area shape="poly" id="edge19_Node000016_Node000005" title=" " alt="" coords="535,737,564,714,592,681,617,644,656,566,684,493,701,437,706,438,689,494,661,568,621,646,596,684,568,718,538,742"/>
+<area shape="rect" id="Node000001" title="Updates the LCD screen as per the current status." alt="" coords="5,455,156,495"/>
+<area shape="rect" id="Node000002" href="$namespacefabomatic_1_1esp32.xhtml#ac0a659acbaddb070646484d540b2404b" title="Returns the ESP32 serial number as a string." alt="" coords="209,5,356,46"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="79,454,84,381,101,276,116,219,138,161,166,106,202,57,205,54,209,58,206,61,170,109,142,163,121,220,106,278,89,382,85,455"/>
+<area shape="rect" id="Node000003" href="$classfabomatic_1_1_machine.xhtml#a39c30eaa242d5cc2ce784dbafeef87e8" title=" " alt="" coords="216,71,349,111"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="81,454,89,391,108,303,124,256,144,208,170,163,202,123,205,119,209,123,206,126,175,166,149,210,129,258,114,305,94,392,86,455"/>
+<area shape="rect" id="Node000004" href="$classfabomatic_1_1_board_logic.xhtml#a462b4b6149ca7bf33b699eb3181c969f" title=" " alt="" coords="207,136,358,177"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="83,454,94,401,116,331,151,255,175,220,202,188,206,184,210,188,206,192,179,223,156,258,121,333,99,403,88,455"/>
+<area shape="rect" id="Node000008" href="$classfabomatic_1_1_board_logic.xhtml#a164e40105242d0b7c56c6b4f21155101" title="Gets the current machine." alt="" coords="207,201,358,242"/>
+<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="86,454,101,412,125,359,159,303,202,253,207,249,210,253,206,257,163,306,130,362,106,414,91,455"/>
+<area shape="rect" id="Node000009" href="$classfabomatic_1_1_machine.xhtml#ae1de7bc1557ae3029cbf526762a880a4" title=" " alt="" coords="216,267,349,307"/>
+<area shape="poly" id="edge9_Node000001_Node000009" title=" " alt="" coords="91,453,135,388,166,351,202,318,209,313,212,318,205,322,170,355,139,391,96,456"/>
+<area shape="rect" id="Node000010" href="$classfabomatic_1_1_machine.xhtml#a80bcd616a41426fec9ee15558b42998a" title=" " alt="" coords="212,332,353,373"/>
+<area shape="poly" id="edge10_Node000001_Node000010" title=" " alt="" coords="105,452,149,418,202,383,213,377,216,382,205,388,152,422,108,456"/>
+<area shape="rect" id="Node000011" href="$classfabomatic_1_1_machine.xhtml#a3c5304fd80e0cc1c2118a59c64222d6d" title="Returns the current power state of the machine." alt="" coords="216,397,349,438"/>
+<area shape="poly" id="edge11_Node000001_Node000011" title=" " alt="" coords="154,452,200,438,202,443,155,457"/>
+<area shape="rect" id="Node000012" href="$classfabomatic_1_1_machine.xhtml#a9c845a163660550fa779516a8be8681a" title="Duration of the current usage, or 0s." alt="" coords="421,455,554,495"/>
+<area shape="poly" id="edge12_Node000001_Node000012" title=" " alt="" coords="156,472,406,472,406,478,156,478"/>
+<area shape="rect" id="Node000013" href="$classfabomatic_1_1_machine.xhtml#a4b40dcb31af466acc85f66c845516c82" title=" " alt="" coords="216,512,349,553"/>
+<area shape="poly" id="edge14_Node000001_Node000013" title=" " alt="" coords="155,493,202,507,200,512,154,498"/>
+<area shape="rect" id="Node000014" href="$classfabomatic_1_1_machine.xhtml#a9fd614d86b6108a5a7b54fc9eee0d9a6" title="Indicates if the machine has been configured." alt="" coords="216,577,349,618"/>
+<area shape="poly" id="edge15_Node000001_Node000014" title=" " alt="" coords="108,494,152,528,205,562,216,568,213,573,202,567,149,532,105,498"/>
+<area shape="rect" id="Node000015" href="$classfabomatic_1_1_machine.xhtml#a34b0deb04494137cf321e94d50dedf90" title=" " alt="" coords="204,643,361,683"/>
+<area shape="poly" id="edge16_Node000001_Node000015" title=" " alt="" coords="96,494,139,559,170,595,205,628,212,632,209,637,202,632,166,599,135,562,91,497"/>
+<area shape="rect" id="Node000016" href="$classfabomatic_1_1_fab_backend.xhtml#aef092e0e1db0c3539d5474fad2456255" title="Indicates if the MQTT client is connected to the broker and backend is responsive." alt="" coords="204,708,361,749"/>
+<area shape="poly" id="edge17_Node000001_Node000016" title=" " alt="" coords="91,495,106,536,130,588,163,644,206,693,210,697,207,701,202,697,159,647,125,591,101,538,86,496"/>
+<area shape="rect" id="Node000017" href="$classfabomatic_1_1_fab_backend.xhtml#aacd5dfac21bd4b6ed71912198a038529" title="Indicates if backend answers are received." alt="" coords="409,729,566,770"/>
+<area shape="poly" id="edge19_Node000001_Node000017" title=" " alt="" coords="86,495,94,551,113,625,128,663,149,699,174,732,205,758,229,771,254,779,308,786,362,782,412,772,413,777,363,787,308,791,253,784,227,776,202,763,170,735,144,702,124,665,108,626,89,552,81,496"/>
+<area shape="rect" id="Node000018" href="$classfabomatic_1_1_machine.xhtml#a871958cc57845c8651cf1058ed9b30e4" title="Indicates if the machine will power down in less than BEEP_REMAINING_MINUTES." alt="" coords="413,805,562,846"/>
+<area shape="poly" id="edge20_Node000001_Node000018" title=" " alt="" coords="85,495,92,555,110,637,126,680,146,722,173,760,205,792,249,816,299,830,349,836,397,835,397,841,349,841,298,836,247,821,202,796,168,763,142,725,121,682,105,639,87,556,80,496"/>
+<area shape="rect" id="Node000019" href="$namespacefabomatic_1_1card.xhtml#ae2840656e67d4bc36469f62b5128f30a" title="Returns a string representation of the UID." alt="" coords="205,874,360,900"/>
+<area shape="poly" id="edge22_Node000001_Node000019" title=" " alt="" coords="85,495,92,563,110,658,125,710,146,761,172,810,206,853,219,864,216,869,202,857,168,813,141,763,120,711,105,659,86,563,80,496"/>
+<area shape="rect" id="Node000005" href="$namespacefabomatic_1_1_tasks.xhtml#a5c20f560f5934822d39ba116a16f3ab6" title="Wait for a delay, allowing OTA updates." alt="" coords="410,274,566,300"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="338,175,362,187,417,225,462,262,459,266,414,229,360,192,336,180"/>
+<area shape="poly" id="edge6_Node000005_Node000005" title=" " alt="" coords="453,275,447,266,451,256,465,250,488,248,513,250,526,257,523,262,511,255,488,253,466,255,454,260,452,265,458,272"/>
+<area shape="rect" id="Node000006" href="$namespacefabomatic_1_1_tasks.xhtml#adc67d1313c6695d813feb935eafdaf60" title=" " alt="" coords="614,462,810,488"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="506,298,685,450,682,454,503,302"/>
+<area shape="rect" id="Node000007" href="$namespacefabomatic_1_1_diag.xhtml#ada47125dc26ca07ee1fc848740dd0a7d" title="Answers a waiting client, if any. Does nothing before begin(). Never blocks." alt="" coords="635,274,789,300"/>
+<area shape="poly" id="edge7_Node000005_Node000007" title=" " alt="" coords="566,284,619,284,619,290,566,290"/>
+<area shape="poly" id="edge13_Node000012_Node000006" title=" " alt="" coords="555,472,599,472,599,478,555,478"/>
+<area shape="poly" id="edge18_Node000016_Node000017" title=" " alt="" coords="362,734,394,737,393,743,361,739"/>
+<area shape="poly" id="edge21_Node000018_Node000006" title=" " alt="" coords="535,803,564,780,592,746,617,709,656,631,684,558,701,502,706,504,689,560,661,633,621,712,596,749,568,784,538,807"/>
 </map>
