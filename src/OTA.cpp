@@ -48,6 +48,7 @@ namespace fabomatic
   {
     WiFiManager wifiManager;
     auto config = getConfig(force_reset);
+    const auto previous_id = config.getMachineID();
 
     // We are using config as a buffer for the WiFiManager parameters, make sure it can hold the content
     config.mqtt_server.resize(conf::common::STR_MAX_LENGTH);
@@ -111,6 +112,11 @@ namespace fabomatic
       config.mqtt_server.assign(custom_mqtt_server.getValue());
       config.mqtt_switch_topic.assign(custom_mqtt_topic.getValue());
       config.machine_id.assign(custom_machine_id.getValue());
+      if (config.getMachineID().id != previous_id.id)
+      {
+        // The saved name belongs to the previous machine
+        config.machine_name.clear();
+      }
 
       config.disablePortal = true;
 

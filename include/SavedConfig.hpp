@@ -21,7 +21,7 @@ namespace fabomatic
   {
   private:
     static constexpr auto JSON_DOC_SIZE = 4096;
-    static_assert(JSON_DOC_SIZE > (conf::common::STR_MAX_LENGTH * 7 + sizeof(bool) + sizeof(size_t) + sizeof(CachedCards) + (sizeof(Buffer) + 40) * 40), "JSON_DOC_SIZE must be larger than SavedConfig size in JSON");
+    static_assert(JSON_DOC_SIZE > (conf::common::STR_MAX_LENGTH * 8 + sizeof(bool) + sizeof(size_t) + sizeof(CachedCards) + (sizeof(Buffer) + 40) * 40), "JSON_DOC_SIZE must be larger than SavedConfig size in JSON");
     static std::string json_buffer;
     static std::mutex buffer_mutex;
 
@@ -38,7 +38,7 @@ namespace fabomatic
     /// @brief Version of the persisted layout: increment when changing the persisted fields.
     /// @note Settings saved by an older version are still loaded (fields they lack keep their
     ///       default value); only settings saved by a newer version are discarded.
-    static constexpr auto MAGIC_NUMBER = 0x51;
+    static constexpr auto MAGIC_NUMBER = 0x52;
 
     /// @brief Largest JSON text which fits in the flash area (one byte is kept for the terminator)
     static constexpr size_t MAX_JSON_SIZE = JSON_DOC_SIZE - 1;
@@ -71,6 +71,10 @@ namespace fabomatic
     /// @details This is a string to allow for easier integration with WiFiManager parameter
     std::string machine_id{""};
 
+    /// @brief Last machine name received from the backend, shown at boot until the backend answers
+    /// @details Empty if the backend never answered: the compile-time default name is used then.
+    std::string machine_name{""};
+
     /// @brief number of boot cycles
     size_t bootCount{0};
 
@@ -95,6 +99,13 @@ namespace fabomatic
 
     /// @brief Gets the machine ID (converting from string)
     [[nodiscard]] auto getMachineID() const -> MachineID;
+
+    /// @brief Sets the machine name, shortened to conf::common::STR_MAX_LENGTH bytes if needed
+    auto setMachineName(const std::string &name) -> void;
+
+    /// @brief Persists the machine name in the saved configuration, leaving the other settings untouched
+    /// @return true if the name is saved
+    [[nodiscard]] static auto SaveMachineName(const std::string &name) -> bool;
 
     /// @brief Returns a json-prettified fragment for logging
     [[nodiscard]] auto toString() const -> std::string;

@@ -210,6 +210,45 @@ namespace fabomatic::tests
     TEST_ASSERT_TRUE_MESSAGE(loaded.SaveToEEPROM(), "Restoring the config failed");
   }
 
+  void test_machine_name()
+  {
+    auto result1 = SavedConfig::LoadFromEEPROM();
+    TEST_ASSERT_TRUE_MESSAGE(result1.has_value(), "Loaded config is empty");
+    const auto initial = result1.value();
+
+    // The name is saved without touching the other settings
+    TEST_ASSERT_TRUE_MESSAGE(SavedConfig::SaveMachineName("LASER 1"), "Machine name save failed");
+    auto result2 = SavedConfig::LoadFromEEPROM();
+    TEST_ASSERT_TRUE_MESSAGE(result2.has_value(), "Config with a machine name is not loaded");
+    TEST_ASSERT_EQUAL_STRING_MESSAGE("LASER 1", result2.value().machine_name.c_str(), "Machine name is not kept");
+    TEST_ASSERT_TRUE_MESSAGE(initial.machine_id == result2.value().machine_id, "Machine id changed with the name");
+    TEST_ASSERT_TRUE_MESSAGE(initial.ssid == result2.value().ssid, "SSID changed with the name");
+
+    // A name which is too long is shortened, without cutting a UTF-8 character
+    SavedConfig long_name;
+    long_name.setMachineName(std::string(conf::common::STR_MAX_LENGTH - 1, 'A') + "\xC3\xA8" + "BCD");
+    TEST_ASSERT_EQUAL_MESSAGE(conf::common::STR_MAX_LENGTH - 1, long_name.machine_name.size(), "Long machine name is not shortened at a character boundary");
+
+    // Settings saved by a firmware without this field: the name stays empty, the rest is kept
+    JsonDocument doc;
+    std::string json_text;
+    TEST_ASSERT_TRUE_MESSAGE(deserializeJson(doc, result2.value().toString()) == DeserializationError::Ok, "Cannot parse the config");
+    doc.remove("machine_name");
+    doc["magic_number"] = 0x51;
+    serializeJson(doc, json_text);
+    TEST_ASSERT_TRUE_MESSAGE(write_raw_config(json_text), "Cannot write the config without a name");
+    auto result3 = SavedConfig::LoadFromEEPROM();
+    TEST_ASSERT_TRUE_MESSAGE(result3.has_value(), "Config without a machine name is discarded");
+    TEST_ASSERT_EQUAL_STRING_MESSAGE("", result3.value().machine_name.c_str(), "Missing machine name is not empty");
+    TEST_ASSERT_TRUE_MESSAGE(initial.machine_id == result3.value().machine_id, "Machine id lost with the older layout");
+
+    // The compile-time defaults carry no name
+    TEST_ASSERT_TRUE_MESSAGE(SavedConfig::DefaultConfig().machine_name.empty(), "Default config has a machine name");
+
+    // Leave the configuration as it was
+    TEST_ASSERT_TRUE_MESSAGE(initial.SaveToEEPROM(), "Restoring the config failed");
+  }
+
   bool test_deserialization(Buffer &buff)
   {
     JsonDocument json_doc;
@@ -441,6 +480,7 @@ void setup()
   RUN_TEST(fabomatic::tests::test_defaults);
   RUN_TEST(fabomatic::tests::test_changes);
   RUN_TEST(fabomatic::tests::test_magic_number);
+  RUN_TEST(fabomatic::tests::test_machine_name);
   RUN_TEST(fabomatic::tests::test_rfid_cache);
   RUN_TEST(fabomatic::tests::test_buffered_msg);
   RUN_TEST(fabomatic::tests::test_oversized_config);
