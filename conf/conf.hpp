@@ -20,9 +20,10 @@ namespace fabomatic
     /// @brief Default MachineID for backend: 0 means "not configured".
     /// @details A board is given its machine once, through the WiFi portal or by the backend (System page),
     ///          and keeps it in flash across firmware updates. Until then it keeps the machine locked.
-    ///          Simulated builds (Wokwi, QEMU) have no backend to configure them: they are machine 1.
-#if defined(MQTT_SIMULATION) && (MQTT_SIMULATION)
-    inline constexpr MachineID machine_id{0};
+    ///          In the Wokwi demo the simulated backend gives machine 1 (see MockMQTTBroker::assignRequest).
+    ///          The test suites need a board which already has its machine: test builds are machine 1.
+#if defined(PIO_UNIT_TESTING)
+    inline constexpr MachineID machine_id{1};
 #else
     inline constexpr MachineID machine_id{MachineID::NOT_ASSIGNED};
 #endif

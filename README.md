@@ -213,7 +213,7 @@ Which machine a board drives is a setting of the board, saved in flash, not of t
 * Give it its machine either from the backend (System page, "Boards to configure": the board must be online), or in the "Machine ID" field of the WiFi configuration portal.
 * The machine ID is then kept across firmware updates, including a downgrade which discards the other saved settings, and the board works with it when the backend is offline. A factory reset clears it.
 * The backend request is `{"request_type":"assign","serial":"<serial>","machine_id":N}` on `machine/<current id>/request`; only the board with that serial applies it, then restarts. It is no more protected than the other MQTT requests: whoever can publish on the broker can send it.
-* Simulated builds (Wokwi, QEMU) are machine 1.
+* Simulated builds start without a machine too: in the Wokwi demo the simulated backend gives machine 1 to the board, which restarts with it. Only the test images are built as machine 1.
 
 ## Firmware OTA procedure
 
