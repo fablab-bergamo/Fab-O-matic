@@ -3,11 +3,6 @@
 .vscode/c_cpp_properties.json
 .vscode/launch.json
 .vscode/ipch
-log.txt
-rfid-arduino.code-workspace
-secrets.hpp
-tools/__pycache__/
-build/
-managed_components/
-# Per-user Claude Code settings
-.claude/settings.local.json
+/temp
+/tools/__pycache__
+conf/secrets.hpp
