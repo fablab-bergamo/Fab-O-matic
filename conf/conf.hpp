@@ -22,7 +22,7 @@ namespace fabomatic
     ///          and keeps it in flash across firmware updates. Until then it keeps the machine locked.
     ///          Simulated builds (Wokwi, QEMU) have no backend to configure them: they are machine 1.
 #if defined(MQTT_SIMULATION) && (MQTT_SIMULATION)
-    inline constexpr MachineID machine_id{1};
+    inline constexpr MachineID machine_id{0};
 #else
     inline constexpr MachineID machine_id{MachineID::NOT_ASSIGNED};
 #endif
@@ -174,7 +174,7 @@ namespace fabomatic
     inline constexpr auto PORT_NUMBER{1883};
 
     /// @brief Name of the default server for Backend. Will be resolved through mDNS
-    inline constexpr std::string_view mqtt_server{"fabpi2.local"};
+    inline constexpr std::string_view mqtt_server{"FabPi2.local"};
 
     /// @brief In case Shelly is used, name of the topic on MQTT Broker
     inline constexpr std::string_view mqtt_switch_topic{""};
