@@ -71,6 +71,13 @@ restarts in a loop, and only the serial console shows why).
   1 PoweredOn, 2 WaitingPowerOff, 3 PoweredOff). `machine_name` is `MACHINE1` until the
   backend has answered once.
 - `free_heap`: free memory in bytes. A value which keeps falling between readings is a leak.
+- `diag_started_s`: uptime at which the network setup of the board was finished. A large value
+  means the board spent that long joining Wi-Fi or in its configuration portal.
+- `tasks`: one line per periodic task, with how many times it ran, the total time it took and
+  when it runs next. `Wifi/MQTT` sends `checkmachine` every 30 seconds and `IsAlive` sends the
+  alive message every 2 minutes. A task with a large total run time is where the board spends
+  its time; a negative `next_run_in_ms` which keeps growing means the board is stuck in
+  another task.
 
 ## How to reason
 

@@ -498,7 +498,7 @@ void setup()
   }
 
   fabomatic::setupOTA();
-  fabomatic::Diag::begin(hw_init);
+  fabomatic::Diag::begin(hw_init, scheduler);
 
   if (!hw_init)
   {

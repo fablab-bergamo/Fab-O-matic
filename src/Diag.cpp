@@ -29,6 +29,8 @@ namespace fabomatic
       // Built in begin(), not at static initialization: see Mrfc522Driver
       std::optional<WiFiServer> server;
       bool hw_ok{false};
+      const Tasks::Scheduler *tasks{nullptr};
+      unsigned long started_ms{0};
 
       auto report() -> std::string
       {
@@ -76,14 +78,40 @@ namespace fabomatic
           ss << "machine: not configured\r\n";
         }
 
-        ss << "free_heap: " << esp32::getFreeHeap() << "\r\n";
+        ss << "free_heap: " << esp32::getFreeHeap() << "\r\n"
+           << "diag_started_s: " << started_ms / 1000 << " (network setup done at that uptime)\r\n";
+
+        if (tasks != nullptr)
+        {
+          // A task which never ran, or whose next run is far in the past, tells where the board is stuck
+          const auto now = Tasks::arduinoNow();
+          ss << "tasks: name, active, runs, total_runtime_ms, next_run_in_ms\r\n";
+          for (const auto &task_ref : tasks->getTasks())
+          {
+            const auto &task = task_ref.get();
+            const auto next_run = task.getNextRun();
+            ss << "  " << task.getId() << ", " << task.isActive() << ", " << task.getRunCounter()
+               << ", " << task.getTotalRuntime().count() << ", ";
+            if (next_run == Tasks::time_point::max())
+            {
+              ss << "never";
+            }
+            else
+            {
+              ss << std::chrono::duration_cast<std::chrono::milliseconds>(next_run - now).count();
+            }
+            ss << "\r\n";
+          }
+        }
         return ss.str();
       }
     } // namespace
 
-    auto begin(bool hardware_ok) -> void
+    auto begin(bool hardware_ok, const Tasks::Scheduler &scheduler) -> void
     {
       hw_ok = hardware_ok;
+      tasks = &scheduler;
+      started_ms = millis();
       if constexpr (conf::debug::DIAG_PORT == 0)
       {
         return;
