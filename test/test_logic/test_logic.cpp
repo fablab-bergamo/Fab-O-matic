@@ -6,6 +6,7 @@
 #include <vector>
 
 #include "BoardLogic.hpp"
+#include "Espressif.hpp"
 #include "FabBackend.hpp"
 #include "LCDWrapper.hpp"
 #include "RFIDWrapper.hpp"
@@ -86,7 +87,8 @@ namespace fabomatic::tests
                          BoardLogic::Status::MaintenanceNeeded, BoardLogic::Status::MaintenanceQuery,
                          BoardLogic::Status::MaintenanceDone, BoardLogic::Status::PortalStarting, BoardLogic::Status::PortalFailed,
                          BoardLogic::Status::PortalSuccess, BoardLogic::Status::Booting, BoardLogic::Status::ShuttingDown,
-                         BoardLogic::Status::OTAStarting, BoardLogic::Status::FactoryDefaults};
+                         BoardLogic::Status::OTAStarting, BoardLogic::Status::FactoryDefaults,
+                         BoardLogic::Status::OTAError, BoardLogic::Status::NotConfigured};
 
     for (const auto status : statuses)
     {
@@ -305,6 +307,56 @@ namespace fabomatic::tests
     simulate_rfid_card(rfid, logic, std::nullopt);
   }
 
+  /// @brief A board which has not been given a machine keeps it locked, even for the whitelisted admins
+  void test_unassigned_board()
+  {
+    TEST_ASSERT_TRUE_MESSAGE(logic.isAssigned(), "Board of the tests has no machine");
+
+    TEST_ASSERT_TRUE_MESSAGE(SavedConfig::SaveMachineID(MachineID{}), "Machine ID save failed");
+    TEST_ASSERT_TRUE_MESSAGE(logic.reconfigure(), "BoardLogic reconfigure failed");
+    // Disable MQTT for tests
+    if (auto server_config = fabomatic::SavedConfig::LoadFromEEPROM(); server_config.has_value())
+    {
+      auto conf = server_config.value();
+      conf.mqtt_server.assign("INVALID_SERVER");
+      logic.getServer().configure(conf);
+    }
+
+    TEST_ASSERT_FALSE_MESSAGE(logic.isAssigned(), "Board without machine ID is assigned");
+    const std::string serial{fabomatic::esp32::esp_serial_str()};
+    TEST_ASSERT_TRUE_MESSAGE(logic.getHostname().find(serial) != std::string::npos, "Hostname of a board without machine is not unique");
+
+    simulate_rfid_card(rfid, logic, std::nullopt);
+    TEST_ASSERT_EQUAL_UINT16_MESSAGE(BoardLogic::Status::NotConfigured, logic.getStatus(), "Status not NotConfigured");
+
+    for (const auto card : {get_test_uid(0), get_test_uid(1), get_test_uid(2), get_test_uid(3)})
+    {
+      simulate_rfid_card(rfid, logic, card);
+      TEST_ASSERT_EQUAL_UINT16_MESSAGE(BoardLogic::Status::NotConfigured, logic.getStatus(), "Status not NotConfigured after a card");
+      TEST_ASSERT_TRUE_MESSAGE(logic.getMachine().isFree(), "Machine without ID is in use");
+      TEST_ASSERT_TRUE_MESSAGE(logic.getMachine().getPowerState() == Machine::PowerState::PoweredOff, "Machine without ID is powered");
+      simulate_rfid_card(rfid, logic, std::nullopt);
+    }
+
+    // A request for another board is ignored, as is a machine which does not exist
+    TEST_ASSERT_FALSE_MESSAGE(logic.assignMachine("000000000000", MachineID{5}), "Board took the machine of another board");
+    TEST_ASSERT_FALSE_MESSAGE(logic.assignMachine(serial, MachineID{}), "Board accepted machine 0");
+    TEST_ASSERT_FALSE_MESSAGE(logic.getRebootRequest(), "Restart requested without a new machine");
+
+    // The right request is saved and takes effect at the restart
+    TEST_ASSERT_TRUE_MESSAGE(logic.assignMachine(serial, MachineID{5}), "Board refused its machine");
+    TEST_ASSERT_TRUE_MESSAGE(logic.getRebootRequest(), "No restart requested after the assignment");
+    logic.setRebootRequest(false);
+    auto saved = SavedConfig::LoadFromEEPROM();
+    TEST_ASSERT_TRUE_MESSAGE(saved.has_value(), "No saved config after the assignment");
+    TEST_ASSERT_EQUAL_UINT16_MESSAGE(5, saved.value().getMachineID().id, "Machine ID not saved");
+
+    TEST_ASSERT_TRUE_MESSAGE(logic.reconfigure(), "BoardLogic reconfigure failed");
+    TEST_ASSERT_TRUE_MESSAGE(logic.isAssigned(), "Board is not assigned after the restart");
+    TEST_ASSERT_EQUAL_UINT16_MESSAGE(5, logic.getMachine().getMachineId().id, "Wrong machine after the restart");
+    // setUp() of the next test restores the default configuration
+  }
+
   void test_messages_buffered()
   {
     auto card_admin = get_test_uid(0);
@@ -362,6 +414,7 @@ void setup()
   RUN_TEST(fabomatic::tests::test_one_user_at_a_time);
   RUN_TEST(fabomatic::tests::test_user_autologoff);
   RUN_TEST(fabomatic::tests::test_messages_buffered);
+  RUN_TEST(fabomatic::tests::test_unassigned_board);
   UNITY_END(); // stop unit testing
   if (config.has_value())
   {

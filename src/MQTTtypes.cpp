@@ -151,6 +151,16 @@ namespace fabomatic::MQTTInterface
 
   auto BackendRequest::fromJson(const JsonDocument &doc) -> std::optional<std::unique_ptr<BackendRequest>>
   {
+    if (doc.containsKey("request_type") && doc["request_type"].as<std::string>() == ASSIGN)
+    {
+      const auto new_id = doc["machine_id"].is<long>() ? doc["machine_id"].as<long>() : 0L;
+      if (doc["serial"].is<const char *>() && new_id > 0 && new_id <= UINT16_MAX)
+      {
+        return std::make_unique<BackendRequest>(doc["serial"].as<std::string>(), MachineID{static_cast<uint16_t>(new_id)});
+      }
+      ESP_LOGW(TAG, "Assign request without a serial number or a valid machine ID");
+      return std::nullopt;
+    }
     if (doc.containsKey("request_type") && doc.containsKey("uid"))
     {
       const auto request = doc["request_type"].as<std::string>();
