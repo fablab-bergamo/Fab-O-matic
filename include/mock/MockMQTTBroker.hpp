@@ -6,6 +6,8 @@
 #include <queue>
 #include <string>
 
+#include <cstdint>
+
 #include "BaseRfidWrapper.hpp"
 #include "sMQTTBroker.h"
 
@@ -21,6 +23,16 @@ namespace fabomatic
     auto start() -> void;
     auto onEvent(sMQTTEvent *event) -> bool override;
     auto defaultReplies(const std::string &query) const -> std::string;
+
+    /// @brief Machine given to a board which announces itself without one
+    static constexpr uint16_t ASSIGNED_MACHINE_ID = 1;
+
+    /// @brief Plays the backend for a board without a machine: builds the request giving it a machine
+    /// @param topic topic of the received message
+    /// @param query received message
+    /// @return the assign request to publish on the request topic of the board, or an empty
+    ///         string if the message is not the alive message of a board without a machine
+    auto assignRequest(const std::string &topic, const std::string &query) const -> std::string;
 
     /// @brief set the reply generation function. May be called from a different thread
     /// @param callback

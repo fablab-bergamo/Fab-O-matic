@@ -198,6 +198,29 @@ namespace fabomatic
     return std::string{"{\"request_ok\":true}"};
   }
 
+  auto MockMQTTBroker::assignRequest(const std::string &topic, const std::string &query) const -> std::string
+  {
+    // Boards without a machine all use the topic of machine 0, and tell who they are in the alive message
+    std::stringstream unassigned_topic{};
+    unassigned_topic << conf::mqtt::topic << "/" << MachineID::NOT_ASSIGNED;
+    if (topic != unassigned_topic.str() || query.find("alive") == std::string::npos)
+    {
+      return "";
+    }
+
+    JsonDocument doc;
+    if (deserializeJson(doc, query) != DeserializationError::Ok || !doc["serial"].is<const char *>())
+    {
+      ESP_LOGE(TAG2, "Alive message without a serial number, no machine given");
+      return "";
+    }
+
+    std::stringstream ss{};
+    ss << "{\"request_type\":\"assign\",\"serial\":\"" << doc["serial"].as<std::string>()
+       << "\",\"machine_id\":" << ASSIGNED_MACHINE_ID << "}";
+    return ss.str();
+  }
+
   /**
    * @brief Configures custom replies for MQTT queries.
    *
@@ -232,6 +255,14 @@ namespace fabomatic
       {
         ESP_LOGI(TAG2, "MQTT BROKER: Sending %s -> %s", reply_topic.c_str(), response.c_str());
         publish(reply_topic, response);
+      }
+
+      // A board without a machine gets one, as the System page of the backend would do
+      if (const auto request = assignRequest(topic, query); !request.empty() && generate_replies)
+      {
+        const auto request_topic = topic + std::string{conf::mqtt::request_topic};
+        ESP_LOGI(TAG2, "MQTT BROKER: Sending %s -> %s", request_topic.c_str(), request.c_str());
+        publish(request_topic, request);
       }
     }
     return queries.size();
