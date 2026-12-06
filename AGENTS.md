@@ -53,7 +53,7 @@ When `RFID_SIMULATION` is set, `RFIDWrapper<MockMrfc522>` replaces the real driv
 
 ## Machine ID
 
-`conf::default_config::machine_id` is 0 (`MachineID::NOT_ASSIGNED`) in every firmware build, simulated ones included, and 1 in test builds only (`PIO_UNIT_TESTING`): the test suites need a board which already has its machine. In the Wokwi demo the mock broker plays the backend and gives machine 1 to the board (`MockMQTTBroker::assignRequest`). A board with ID 0 stays in `Status::NotConfigured` and refuses every login (`BoardLogic::isAssigned()`). The ID is set by the WiFi portal or by an `assign` backend request (`BoardLogic::assignMachine`, `SavedConfig::SaveMachineID`) and must survive every path which replaces the saved settings by defaults (see `SavedConfig::LoadFromEEPROM`). `conf::debug::LOAD_EEPROM_DEFAULTS` still wipes it at every boot: never ship it enabled.
+`conf::default_config::machine_id` is 0 (`MachineID::NOT_ASSIGNED`) in every firmware build, simulated ones included, and 1 in test builds only (`PIO_UNIT_TESTING`): the test suites need a board which already has its machine. In the Wokwi demo the mock broker plays the backend and gives machine 1 to the board (`MockMQTTBroker::assignRequest`). A board with ID 0 stays in `Status::NotConfigured` and refuses every login (`BoardLogic::isAssigned()`). The ID is set by the WiFi portal or by an `assign` backend request (`BoardLogic::assignMachine`, `SavedConfig::SaveMachineID`) and must survive every path which replaces the saved settings by defaults (see `SavedConfig::LoadFromEEPROM`). `conf::debug::LOAD_EEPROM_DEFAULTS` resets the other settings at every boot but keeps the ID (`SavedConfig::DefaultConfigKeepingMachineID`); only the factory-defaults button clears it.
 
 ## Gotchas
 

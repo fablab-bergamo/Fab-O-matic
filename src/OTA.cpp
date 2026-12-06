@@ -32,8 +32,14 @@ namespace fabomatic
 
   auto getConfig(ForceReset force_reset) -> SavedConfig
   {
+    if (force_reset == ForceReset::True)
+    {
+      // The factory reset has already cleared the machine ID in flash; LOAD_EEPROM_DEFAULTS keeps it
+      return SavedConfig::DefaultConfigKeepingMachineID();
+    }
+
     const auto &opt_settings = SavedConfig::LoadFromEEPROM();
-    if (force_reset == ForceReset::True || !opt_settings)
+    if (!opt_settings)
     {
       return SavedConfig::DefaultConfig();
     }

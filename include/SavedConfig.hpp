@@ -124,6 +124,11 @@ namespace fabomatic
     /// @brief Returns the default configuration built from conf.hpp and secrets.hpp
     [[nodiscard]] static auto DefaultConfig() -> SavedConfig;
 
+    /// @brief Returns the default configuration, with the machine ID saved in flash if the board has one
+    /// @details Which machine the board drives is not a setting to reset: it is used wherever the saved
+    ///          settings are replaced by the defaults, except the factory reset which clears it on purpose.
+    [[nodiscard]] static auto DefaultConfigKeepingMachineID() -> SavedConfig;
+
     /// @brief Increments the boot count and saves it to EEPROM
     [[maybe_unused]] static auto IncrementBootCount() -> size_t;
   };

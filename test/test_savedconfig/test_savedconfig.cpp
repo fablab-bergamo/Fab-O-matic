@@ -287,6 +287,21 @@ namespace fabomatic::tests
     TEST_ASSERT_TRUE_MESSAGE(initial.ssid == result3.value().ssid, "SSID changed with the machine ID");
     TEST_ASSERT_TRUE_MESSAGE(initial.mqtt_server == result3.value().mqtt_server, "Broker changed with the machine ID");
 
+    // Going back to the default settings (LOAD_EEPROM_DEFAULTS) keeps the machine of the board
+    auto changed = result3.value();
+    changed.mqtt_server = "other.local";
+    TEST_ASSERT_TRUE_MESSAGE(changed.SaveToEEPROM(), "Changed config save failed");
+    const auto defaults = SavedConfig::DefaultConfigKeepingMachineID();
+    TEST_ASSERT_EQUAL_UINT16_MESSAGE(4321, defaults.getMachineID().id, "Machine ID lost with the default settings");
+    TEST_ASSERT_TRUE_MESSAGE(defaults.mqtt_server == SavedConfig::DefaultConfig().mqtt_server, "Broker is not the default one");
+
+    // A board without a machine gets the default ID, as after a factory reset
+    TEST_ASSERT_TRUE_MESSAGE(SavedConfig::DefaultConfig().SaveToEEPROM(), "Default config save failed");
+    TEST_ASSERT_TRUE_MESSAGE(SavedConfig::SaveMachineID(MachineID{}), "Clearing the machine ID failed");
+    TEST_ASSERT_FALSE_MESSAGE(SavedConfig::DefaultConfigKeepingMachineID().getMachineID().isAssigned() &&
+                                  !conf::default_config::machine_id.isAssigned(),
+                              "Board without a machine got one from the default settings");
+
     // Leave the configuration as it was
     TEST_ASSERT_TRUE_MESSAGE(initial.SaveToEEPROM(), "Restoring the config failed");
   }
