@@ -175,6 +175,7 @@ namespace fabomatic
         }, // relay
         {
             .pin = 15U,
+            .tone_hz = 4000U, // BOM: SFN-12055PA6.5, passive piezo, 4 kHz
         }, // buzzer
         {
             .pin = 18U,
@@ -261,6 +262,15 @@ namespace fabomatic
 
   static_assert(no_duplicates(pins), "Duplicate pin definition, check pins.hpp");
   static_assert(!(pins.led.is_neopixel && pins.led.is_rgb), "Neopixel and RGB led cannot be used at the same time");
+
+#if defined(PINS_HARDWARE_REV0)
+  // The PCB has an ESP32-S3-WROOM-1-N4R8, whose 8 MB octal PSRAM is wired inside the module to
+  // GPIO35, 36 and 37: the PCB uses these for the RFID reader, so the PSRAM must stay off.
+  // An "opi" memory type starts it at boot whatever the firmware does (CONFIG_SPIRAM_BOOT_INIT).
+#if defined(BOARD_HAS_PSRAM) || defined(CONFIG_SPIRAM_MODE_OCT)
+#error "PSRAM must stay disabled on this PCB: the octal PSRAM of the N4R8 module shares GPIO35-37 with the RFID reader. Remove BOARD_HAS_PSRAM and any opi memory_type."
+#endif
+#endif
 
 } // namespace fabomatic
 #endif // PINS_H_

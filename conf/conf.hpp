@@ -61,6 +61,10 @@ namespace fabomatic
     /// @brief How much time shall we wait for a short message on LCD for user
     inline constexpr auto SHORT_MESSAGE_DELAY{1s};
 
+    /// @brief The display controller is initialised again at this period: a glitch on its lines can
+    ///        leave it in a wrong mode, which cannot be read back. Blanks the display for about 70 ms.
+    inline constexpr auto REINIT_PERIOD{60s};
+
   } // namespace conf::lcd
 
   /// @brief Configuration for connected machine
@@ -148,6 +152,12 @@ namespace fabomatic
     /// @brief Board announcement on the MQTT server (default: 2min)
     inline constexpr auto MQTT_ALIVE_PERIOD{2min};
 
+    /// @brief How often the factory defaults button is read (default: 500ms)
+    inline constexpr auto FACTORY_DEFAULTS_POLL_PERIOD{500ms};
+
+    /// @brief How long the factory defaults button must be held before the settings are erased (default: 3s)
+    inline constexpr auto FACTORY_DEFAULTS_HOLD_TIME{3s};
+
   } // namespace conf::tasks
 
   /// @brief Configuration regarding MQTT broker, topics
@@ -203,6 +213,9 @@ namespace fabomatic
   static_assert(conf::buzzer::STANDARD_BEEP_DURATION <= 1s, "STANDARD_BEEP_DURATION must be <= 1s");
   static_assert(conf::mqtt::TIMEOUT_REPLY_SERVER > 500ms, "TIMEOUT_REPLY_SERVER must be > 500ms");
   static_assert(conf::mqtt::MAX_TRIES > 0, "MAX_TRIES must be > 0");
+  static_assert(conf::tasks::FACTORY_DEFAULTS_POLL_PERIOD > 0ms &&
+                    conf::tasks::FACTORY_DEFAULTS_HOLD_TIME >= conf::tasks::FACTORY_DEFAULTS_POLL_PERIOD * 4,
+                "FACTORY_DEFAULTS_HOLD_TIME must span several readings of the button");
 
   // Make sure the hardware watchdog period is not too short considering we're blocking tasks for some operations
   static_assert(conf::tasks::WATCHDOG_TIMEOUT == 0s ||

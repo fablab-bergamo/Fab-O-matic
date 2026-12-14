@@ -273,12 +273,7 @@ namespace fabomatic
     auto success = getLcd().begin();
     success &= getRfid().rfidInit();
 
-    // Setup buzzer pin for ESP32
-    if constexpr (pins.buzzer.pin != NO_PIN)
-    {
-      pinMode(pins.buzzer.pin, OUTPUT);
-      gpio_set_drive_capability(static_cast<gpio_num_t>(pins.buzzer.pin), GPIO_DRIVE_CAP_2);
-    }
+    // The buzzer pin is set up by Buzzer::configure(): pinMode() here would detach its tone generator
 
     ESP_LOGI(TAG, "Board initialization complete, success = %d", success);
 

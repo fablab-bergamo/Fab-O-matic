@@ -19,6 +19,8 @@ namespace fabomatic
     using DisplayBuffer = std::array<std::array<char, conf::lcd::COLS>, conf::lcd::ROWS>;
 
     auto begin() -> bool;
+    /// @brief Initialises the display controller again and writes the current contents back
+    auto reinit() -> void;
     auto clear() -> void;
     auto showConnection(bool show) -> void;
     auto showPower(bool show) -> void;
@@ -53,6 +55,7 @@ namespace fabomatic
     DisplayBuffer current;
     BoardInfo boardInfo;
 
+    auto initController() -> void;
     auto backlightOn() const -> void;
     auto backlightOff() const -> void;
     auto prettyPrint(const DisplayBuffer &buffer, const BoardInfo &bi) const -> void;
