@@ -1,7 +1,8 @@
 # Hardware revision 2.0 — design specification
 
 Status: **specification only**. No schematic, layout or Gerber files exist for this revision yet.
-This document lists what must change from rev 1.3 and why, so the board can be redrawn in KiCad.
+This document lists what must change from rev 1.3 and why. Rev 1.3 has been converted to KiCad as
+the starting point (see [KiCad migration](#kicad-migration)); the changes below are still to be drawn.
 
 It comes from a review of rev 1.3 (August 2024 design files) against the component datasheets
 and against the copper measured from the Gerbers. The problems found in rev 1.3 are listed as
@@ -15,7 +16,7 @@ errata in [`../README.md`](../README.md).
 | Copper | **2 oz** outer copper, to be ordered explicitly (JLCPCB default is 1 oz, and the rev 1.3 design rules were the 1 oz set). |
 | LCD | The LCD module sits about 15 mm above the bottom side on its pin headers. That gap is the clearance between the module and the solder joints under it. |
 | Buzzer | Common low-cost 12 mm **active** buzzer (built-in oscillator), not the passive piezo of the rev 1.3 BOM. |
-| Design tool | KiCad 9, replacing EasyEDA Pro. |
+| Design tool | KiCad 10, replacing EasyEDA Pro. |
 | Relay output | Mains-capable (230 VAC), with reinforced insulation to the low-voltage side. A board built to that is also correct for 24 V and signal-level use. |
 
 ## Ratings to print on the board
@@ -129,12 +130,45 @@ checked again when ordering.
 
 ## KiCad migration
 
-`../rev 1.3/kicad/FAB-O-MATIC-rev1.3.kicad_pcb` is the rev 1.3 board converted from the EasyEDA Pro
-project by `tools/epro_to_kicad_pcb.py` (57 footprints, 597 tracks and vias, 5 zones, 47 nets).
-It is a reference for placement and outline, not a manufacturable file:
+`../rev 1.3/kicad/` is rev 1.3 as a KiCad 10 project: schematic (two sheets, as in EasyEDA), board,
+and the symbols and footprints of the EasyEDA project as project libraries (`fabomatic-rev1.3`).
+Open `FAB-O-MATIC-rev1.3.kicad_pro`. It is rev 1.3 **as built**: none of the changes of this
+document is in it.
 
-- The milled slot around the relay common pin was not imported.
-- The USB connector shell pads lost their GND net.
-- KiCad's default rules report 164 DRC items, mostly footprint-library links and the 0.152 mm USB gap.
-- There is no schematic: KiCad cannot import one from a script. Use
-  File > Import > Non-KiCad Project > EasyEDA (JLCEDA) Pro Project to import schematic and board together.
+It was made with KiCad's own importer followed by `tools/epro_to_kicad.py`, which repairs what the
+importer loses and is the place to read how to repeat the conversion. Its result was checked this way:
+
+- The nets of the schematic and of the board hold the same pins: 57 components, 46 nets, plus the
+  28 pins left open. KiCad's schematic parity check reports nothing.
+- The bill of materials exported from the schematic lists the same parts, manufacturer and LCSC
+  numbers as the EasyEDA project; test pads are excluded from it, as they were.
+- The slot around the relay common pin and the two mounting holes are board cut-outs again (the
+  importer had turned them into zones), and the shell of the USB connector is on GND.
+
+What the checks of KiCad still report is how rev 1.3 is drawn, and was left alone:
+
+| Check | Count | What it is |
+|---|---|---|
+| ERC | 9 | A net label and a net port with the same name on the same wire. |
+| ERC | 8 | Wire stubs which end on a "not connected" cross instead of the pin. |
+| ERC | 4 | Power nets without a `PWR_FLAG`: KiCad has no way to know that a regulator drives them. |
+| DRC | 100 + 35 | The 0.128 mm tracks and 0.152 mm gap of the USB pair, against KiCad's default 0.2 mm (rule 6.2). |
+| DRC | 14 | Copper about 0.4 mm from the board edge, against 0.5 mm. |
+| DRC | 23 + 2 | Parts and test pads under the LCD and RFID modules, by design. |
+| DRC | 41 | Silkscreen over pads, over the edge or smaller than 0.8 mm. |
+| DRC | 1 | A via on SPARE3 which joins nothing on the bottom layer. |
+| DRC | 9 | The ground pad of the ESP32 module is nine separate copper squares and no track or pour reaches them: they are grounded through the module only. A point for rev 2.0. |
+| DRC | 9 | Footprints which differ from the library: the EasyEDA project has two footprints called `R0603`, and the LED was edited on the board. The board has the right ones; do not update them from the library. |
+
+Limits of the conversion:
+
+- **Not a manufacturing file.** KiCad filled the ground pours again, so the copper is not identical
+  to the Gerbers of August 2024, which stay the reference for rev 1.3.
+- The design rules are KiCad's defaults, not those of the EasyEDA project.
+- The frame and title block are the EasyEDA ones, imported as a symbol. "Company" and "Drawn By"
+  are empty: EasyEDA filled them from the user account when printing.
+- The test pads and the RFID and LCD footprints keep the names EasyEDA gave them (`footprint_662d`,
+  `footprint_17af`, `footprint_8a57`); there are no 3D models.
+- The front panel (second board of the EasyEDA project) was not converted.
+- Pin types are "passive" everywhere except on power symbols: the EasyEDA libraries declare every
+  pin an input, which is of no use to the ERC. Real pin types come with the rev 2.0 symbols.

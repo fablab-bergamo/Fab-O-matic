@@ -19,7 +19,7 @@ This folder contains info about PCB (Gerber file, BOM, schematics) and enclosure
 
 ### Revision 2.0 (in design)
 
-No board exists yet. [`rev 2.0/README.md`](rev%202.0/README.md) is the specification: what changes from rev 1.3 and why. The design moves from EasyEDA Pro to KiCad.
+No board exists yet. [`rev 2.0/README.md`](rev%202.0/README.md) is the specification: what changes from rev 1.3 and why. The design moves from EasyEDA Pro to KiCad 10; rev 1.3 has been converted as it is (`rev 1.3/kicad/`), none of the changes is drawn yet.
 
 ### Revision 1.3
 
@@ -56,7 +56,7 @@ Other:
 * Do not close J1 when a cable is connected to EXT: the cable then goes straight to a GPIO.
 * The 3D render shows R4 and R5, which are not in the design.
 
-A conversion of this board to KiCad is in `rev 1.3/kicad/` (reference only, see the notes at the end of [`rev 2.0/README.md`](rev%202.0/README.md)).
+This revision is also available as a KiCad 10 project in `rev 1.3/kicad/` (schematic and board, converted from the EasyEDA Pro project). It is the starting point for rev 2.0, not a set of manufacturing files: see the notes at the end of [`rev 2.0/README.md`](rev%202.0/README.md).
 
 ### Revision 1.2
 
