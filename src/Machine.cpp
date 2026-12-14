@@ -5,6 +5,7 @@
 #include "Tasks.hpp"
 #include "pins.hpp"
 #include "secrets.hpp"
+#include "driver/gpio.h"
 #include <chrono>
 #include <cstdint>
 #include <sstream>
@@ -31,8 +32,13 @@ namespace fabomatic
 
     if (config.value().hasRelay())
     {
-      const auto pin = config.value().relay_config.ch1_pin;
+      const auto &relay = config.value().relay_config;
+      const auto pin = relay.ch1_pin;
 
+      // The "off" level goes into the output latch before the pin becomes an output: an output starts
+      // low, which is "on" for an active-low relay. digitalWrite() ignores a pin which pinMode() has
+      // not seen yet, hence the ESP-IDF call.
+      gpio_set_level(static_cast<gpio_num_t>(pin), relay.active_low ? 1 : 0);
       pinMode(pin, OUTPUT);
       power_relay(false);
     }

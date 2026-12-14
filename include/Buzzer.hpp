@@ -10,6 +10,7 @@ namespace fabomatic
   {
   private:
     mutable uint16_t beepCount{0};
+    bool configured{false};
 
   public:
     auto configure() -> void;

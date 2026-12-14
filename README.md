@@ -85,7 +85,7 @@ The Github action "tests_qemu.yml" uses this mechanism. QEMU has no WiFi and no 
 * See <code>conf/conf.hpp</code> to configure LCD dimensions, timeouts, debug logs and some behaviours (e.g. time before to power off the machine). Default configuration should be fine. Some default configuration settings may be overriden by the backend (like grace period or auto-logout delay).
 * See <code>conf/secrets.hpp</code> to configure network SSID/Password credentials, MQTT credentials and whitelisted RFID tags. You must copy secrets.hpp.example as secrets.hpp for the first compilation.
 
-* A configuration portal based on WiFiManager allows to configure WiFi credentials, MQTT Broker address and Shelly topic. This makes editing <code>conf/secrets.hpp</code> required only for MQTT Broker credentials settings. To open the configuration portal, press the CONFIG button when the system is running. Beware that this first restores the factory defaults: the saved settings, the cached RFID cards and the events waiting to be sent to the backend are erased.
+* A configuration portal based on WiFiManager allows to configure WiFi credentials, MQTT Broker address and Shelly topic. This makes editing <code>conf/secrets.hpp</code> required only for MQTT Broker credentials settings. To open the configuration portal, hold the CONFIG button for 3 seconds when the system is running. Beware that this first restores the factory defaults: the saved settings, the cached RFID cards and the events waiting to be sent to the backend are erased.
 
 > To add white-listed RFID cards, edit the tuples list <code>whitelist</code>. These RFID tags will be authorized when backend cannot be contacted.
 

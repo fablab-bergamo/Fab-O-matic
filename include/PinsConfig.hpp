@@ -48,6 +48,9 @@ namespace fabomatic
     struct buzzer_config
     {
       uint8_t pin;
+      /// @brief Frequency of the square wave for a passive buzzer (no oscillator inside), in Hz.
+      ///        0 for an active buzzer, which sounds with a constant level.
+      uint16_t tone_hz{0};
     };
     /// @brief Configuration of the LED/NeoPixel/RGB led
     struct led_config

@@ -32,7 +32,8 @@ namespace fabomatic
       row.fill({0});
   }
 
-  bool LCDWrapper::begin()
+  /// @brief Sets the controller mode (4 bits, lines, cursor) and loads the custom characters
+  void LCDWrapper::initController()
   {
     lcd.begin(conf::lcd::COLS, conf::lcd::ROWS);
 
@@ -42,6 +43,11 @@ namespace fabomatic
     lcd.createChar(CHAR_POWERED_OFF, powered_off_char.data());
     lcd.createChar(CHAR_POWERED_ON, powered_on_char.data());
     lcd.createChar(CHAR_POWERING_OFF, powering_off_char.data());
+  }
+
+  bool LCDWrapper::begin()
+  {
+    initController();
 
     if (config.bl_pin != NO_PIN)
       pinMode(config.bl_pin, OUTPUT);
@@ -53,6 +59,14 @@ namespace fabomatic
              config.en_pin, config.rs_pin, config.bl_pin);
 
     return true;
+  }
+
+  void LCDWrapper::reinit()
+  {
+    initController();
+    // The controller is now blank: write back what was displayed
+    const auto displayed = boardInfo;
+    update(displayed, true);
   }
 
   void LCDWrapper::clear()

@@ -220,6 +220,12 @@ namespace fabomatic
     }
   }
 
+  /// @brief initialises the LCD controller again, in case a glitch corrupted its state
+  void taskLcdReinit()
+  {
+    Board::lcd.reinit();
+  }
+
   void taskFactoryReset()
   {
     if constexpr (pins.buttons.factory_defaults_pin == NO_PIN)
@@ -243,9 +249,31 @@ namespace fabomatic
       return;
     }
 
-    if (digitalRead(pins.buttons.factory_defaults_pin) == LOW)
+    // The button must be held: every reading over FACTORY_DEFAULTS_HOLD_TIME must find it pressed.
+    // Both the number of readings and the time are checked, because a blocking task delays the
+    // readings: two noisy samples far apart are not a long press.
+    static constexpr auto required_samples = conf::tasks::FACTORY_DEFAULTS_HOLD_TIME / conf::tasks::FACTORY_DEFAULTS_POLL_PERIOD;
+    static Tasks::time_point pressed_since{};
+    static auto pressed_samples = 0;
+
+    if (digitalRead(pins.buttons.factory_defaults_pin) != LOW)
     {
-      ESP_LOGI(TAG, "Factory reset button pressed");
+      pressed_samples = 0;
+      return;
+    }
+
+    const auto now = Tasks::arduinoNow();
+    if (pressed_samples == 0)
+    {
+      pressed_since = now;
+      ESP_LOGI(TAG, "Factory reset button pressed, keep it pressed to confirm");
+    }
+    pressed_samples++;
+
+    if (pressed_samples > required_samples && now - pressed_since >= conf::tasks::FACTORY_DEFAULTS_HOLD_TIME)
+    {
+      pressed_samples = 0;
+      ESP_LOGI(TAG, "Factory reset button held");
       if (!SavedConfig::DefaultConfig().SaveToEEPROM())
       {
         ESP_LOGE(TAG, "Cannot restore default factory settings!");
@@ -331,7 +359,8 @@ namespace fabomatic
   Task t_warn("PoweroffWarning", conf::machine::DELAY_BETWEEN_BEEPS, &taskPoweroffWarning, Board::scheduler, true);
   Task t_mqtt("MQTT client loop", 1s, &taskMQTTClientLoop, Board::scheduler, true);
   Task t_led("LED", 1s, &taskBlink, Board::scheduler, true);
-  Task t_rst("FactoryReset", 500ms, &taskFactoryReset, Board::scheduler, pins.buttons.factory_defaults_pin != NO_PIN);
+  Task t_rst("FactoryReset", conf::tasks::FACTORY_DEFAULTS_POLL_PERIOD, &taskFactoryReset, Board::scheduler, pins.buttons.factory_defaults_pin != NO_PIN);
+  Task t_lcd("LCD reinit", conf::lcd::REINIT_PERIOD, &taskLcdReinit, Board::scheduler, true, conf::lcd::REINIT_PERIOD);
   Task t_alive("IsAlive", conf::tasks::MQTT_ALIVE_PERIOD, &taskIsAlive, Board::scheduler, true, conf::tasks::MQTT_ALIVE_PERIOD);
 #if (RFID_SIMULATION)
   Task t_sim("RFIDCardsSim", 1s, &taskRFIDCardSim, Board::scheduler, true, 30s);
