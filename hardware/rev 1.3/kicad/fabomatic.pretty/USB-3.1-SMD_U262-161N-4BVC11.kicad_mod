@@ -818,15 +818,15 @@
 		(uuid "246321b3-6941-4313-b78a-38a438273723")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/EASYEDA_MODELS/USB-3.1-SMD_16P-L8.9-W7.3-H3.3-P0.5.step"
+	(model "${KICAD10_3DMODEL_DIR}/Connector_USB.3dshapes/USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal.step"
 		(offset
-			(xyz 0 -1.128 -0.9)
+			(xyz 0 -1.2185 0)
 		)
 		(scale
 			(xyz 1 1 1)
 		)
 		(rotate
-			(xyz -0 -0 -180)
+			(xyz 0 0 0)
 		)
 	)
 )

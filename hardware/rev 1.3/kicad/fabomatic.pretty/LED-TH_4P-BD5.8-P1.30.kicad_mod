@@ -319,15 +319,15 @@
 		(uuid "1c3c5a0c-6ba6-4290-858b-01bb2f5f6b73")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/EASYEDA_MODELS/LED-TH_4P-BD5.8-P1.30-RGB.step"
+	(model "${KICAD10_3DMODEL_DIR}/LED_THT.3dshapes/LED_D5.0mm-4_RGB.step"
 		(offset
-			(xyz -0.2 0 -3.5)
+			(xyz 1.92 0 0)
 		)
 		(scale
 			(xyz 1 1 1)
 		)
 		(rotate
-			(xyz -0 -0 -0)
+			(xyz 0 0 180)
 		)
 	)
 )

@@ -200,15 +200,15 @@
 		(uuid "a77731fb-6737-4c42-9026-136561520ac8")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/EASYEDA_MODELS/BUZ-TH_D12.5-H5.5-P6.5.step"
+	(model "${KICAD10_3DMODEL_DIR}/Buzzer_Beeper.3dshapes/Buzzer_TDK_PS1240P02BT_D12.2mm_H6.5mm.step"
 		(offset
-			(xyz 0 0 -4.5)
+			(xyz -2.5 0 0)
 		)
 		(scale
 			(xyz 1 1 1)
 		)
 		(rotate
-			(xyz -0 -0 -90)
+			(xyz 0 0 0)
 		)
 	)
 )

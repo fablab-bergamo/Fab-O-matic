@@ -445,15 +445,15 @@
 		(uuid "62721c40-4026-499f-8507-1cb4eee94e90")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/EASYEDA_MODELS/3362P.step"
+	(model "${KICAD10_3DMODEL_DIR}/Potentiometer_THT.3dshapes/Potentiometer_Bourns_3266W_Vertical.step"
 		(offset
-			(xyz 0 -1.265 -5.9)
+			(xyz -2.54 -1.27 0)
 		)
 		(scale
 			(xyz 1 1 1)
 		)
 		(rotate
-			(xyz -0 -0 -0)
+			(xyz 0 0 180)
 		)
 	)
 )

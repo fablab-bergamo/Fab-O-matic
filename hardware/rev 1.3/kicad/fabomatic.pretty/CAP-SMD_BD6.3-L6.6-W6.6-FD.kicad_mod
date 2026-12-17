@@ -335,15 +335,15 @@
 		(uuid "b6495b57-d1f2-4af3-9b97-969702ff0f92")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/EASYEDA_MODELS/CAP-SMD_BD6.3-L6.6-W6.6-FD.step"
+	(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/CP_Elec_6.3x7.7.step"
 		(offset
-			(xyz 0 0 0)
+			(xyz 0.03 0 0)
 		)
 		(scale
 			(xyz 1 1 1)
 		)
 		(rotate
-			(xyz -0 -0 -180)
+			(xyz 0 0 0)
 		)
 	)
 )

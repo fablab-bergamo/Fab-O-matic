@@ -391,4 +391,26 @@
 		(uuid "b7e1088a-a790-44b9-80bf-86e2365bb916")
 	)
 	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Connector_PinSocket_2.54mm.3dshapes/PinSocket_1x16_P2.54mm_Vertical.step"
+		(offset
+			(xyz -22.4535 13.9955 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 270)
+		)
+	)
+	(model "${KICAD10_3DMODEL_DIR}/Display.3dshapes/WC1602A.step"
+		(offset
+			(xyz -22.4535 13.9955 10.5)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )
