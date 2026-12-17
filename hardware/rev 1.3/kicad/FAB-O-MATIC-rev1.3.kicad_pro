@@ -243,7 +243,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": ""
+      "sch_revision": "1.3"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -653,7 +653,7 @@
     "meta": {
       "version": 1
     },
-    "page_layout_descr_file": "empty.kicad_wks",
+    "page_layout_descr_file": "",
     "plot_directory": "",
     "reuse_designators": true,
     "subpart_first_id": 65,
@@ -670,16 +670,36 @@
   },
   "sheets": [
     [
-      "812e12a7-fbaa-4fac-90a7-c4d00130cfd3",
-      "Schematics"
-    ],
-    [
-      "846a0f3f-1625-4b32-b6c2-f518beebf4e1",
-      "Notes"
-    ],
-    [
       "1e1d7591-0da6-413a-99b8-9594e29c343a",
       "FAB-O-MATIC"
+    ],
+    [
+      "80c29486-57ee-45d6-9481-86c7acd36b06",
+      "Connectors"
+    ],
+    [
+      "7f090534-b97f-4e19-91eb-8efbe16b5621",
+      "Power"
+    ],
+    [
+      "6e6b9172-8406-430a-8947-dc7b95009f8e",
+      "MCU"
+    ],
+    [
+      "fac0d7c6-31ae-43a3-a940-ee102989ebc6",
+      "Machine control"
+    ],
+    [
+      "52c96c77-036a-4bb9-b9a0-e37752040914",
+      "User interface"
+    ],
+    [
+      "e188c8b8-7d64-43ac-8610-4bdd7e344935",
+      "Modules"
+    ],
+    [
+      "0d4d7742-6914-495a-baac-5db909434cfc",
+      "Notes"
     ]
   ],
   "text_variables": {},

@@ -4,10 +4,978 @@
 	(generator_version "10.0")
 	(uuid "1e1d7591-0da6-413a-99b8-9594e29c343a")
 	(paper "A4")
+	(title_block
+		(title "Fab-O-matic RFID reader")
+		(date "2024-08-18")
+		(rev "1.3")
+		(company "Fab Lab Bergamo")
+		(comment 1 "As built: the Gerbers of 2024-08-18 remain the manufacturing reference")
+		(comment 2 "Converted from EasyEDA Pro, see hardware/rev 2.0/README.md")
+	)
 	(lib_symbols)
+	(wire
+		(pts
+			(xy 165.1 58.42) (xy 170.18 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "02df9b7a-d2ef-4cb2-a877-3c690099276e")
+	)
+	(wire
+		(pts
+			(xy 165.1 71.12) (xy 170.18 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "09d34021-6067-498a-8cc9-d7153b48edd5")
+	)
+	(wire
+		(pts
+			(xy 215.9 38.1) (xy 210.82 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1241ea64-b6d0-49f0-af05-7f0522b8cff8")
+	)
+	(wire
+		(pts
+			(xy 165.1 40.64) (xy 170.18 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "16123347-efc2-4dd2-8cfb-b934f6f65228")
+	)
+	(wire
+		(pts
+			(xy 215.9 43.18) (xy 210.82 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2cee88e7-2fa9-4bc3-855a-9e2132422686")
+	)
+	(wire
+		(pts
+			(xy 165.1 35.56) (xy 170.18 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3025bd40-0407-4bcc-9d38-52836fc72258")
+	)
+	(wire
+		(pts
+			(xy 165.1 53.34) (xy 170.18 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "33adeb48-e690-4e7f-8dca-d6a59904f76d")
+	)
+	(wire
+		(pts
+			(xy 165.1 38.1) (xy 170.18 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "35b5f849-dbd7-4b1b-94d8-a566048fce03")
+	)
+	(wire
+		(pts
+			(xy 215.9 33.02) (xy 210.82 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3695cb24-2576-40ce-ba4f-5f3748780b4c")
+	)
+	(wire
+		(pts
+			(xy 127 40.64) (xy 121.92 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "51959ebb-2e69-42c4-9a1a-92f9d8d23645")
+	)
+	(wire
+		(pts
+			(xy 165.1 33.02) (xy 170.18 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52169803-e60a-447c-b240-d0ee0ee19ab5")
+	)
+	(wire
+		(pts
+			(xy 60.96 109.22) (xy 66.04 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "55cbbb59-9a62-42ee-b0f6-560443632e4d")
+	)
+	(wire
+		(pts
+			(xy 215.9 35.56) (xy 210.82 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5aa856c3-3092-4b74-b137-192ea33da21c")
+	)
+	(wire
+		(pts
+			(xy 215.9 81.28) (xy 210.82 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "67aa2fe2-e5fb-4328-9c09-13aac6fdadcf")
+	)
+	(wire
+		(pts
+			(xy 215.9 66.04) (xy 210.82 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7284dc2f-6679-4f68-80ea-13e16006f388")
+	)
+	(wire
+		(pts
+			(xy 165.1 60.96) (xy 170.18 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7f2d516e-e3a6-4cfc-b32a-347f8c54903f")
+	)
+	(wire
+		(pts
+			(xy 165.1 48.26) (xy 170.18 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8301e72f-da78-4f7b-9e62-6dac98d8b8c3")
+	)
+	(wire
+		(pts
+			(xy 215.9 83.82) (xy 210.82 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8510eb8d-089c-4ca6-a637-fff7c61583f5")
+	)
+	(wire
+		(pts
+			(xy 165.1 43.18) (xy 170.18 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "88adeee9-06a2-4c74-87fd-0922f2260cbc")
+	)
+	(wire
+		(pts
+			(xy 60.96 35.56) (xy 66.04 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "88e0fb55-867c-43ad-ac0c-908227e7fb45")
+	)
+	(wire
+		(pts
+			(xy 215.9 71.12) (xy 210.82 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8a8036db-0201-47f8-bfca-0dae8e963e46")
+	)
+	(wire
+		(pts
+			(xy 165.1 55.88) (xy 170.18 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "91fe4fd7-8068-4b14-a48e-89b84025be05")
+	)
+	(wire
+		(pts
+			(xy 165.1 66.04) (xy 170.18 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "952db788-2875-49be-8fc9-3f1eebcee4bf")
+	)
+	(wire
+		(pts
+			(xy 127 35.56) (xy 121.92 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "96a248ee-6473-44db-b810-d0d429f6a9aa")
+	)
+	(wire
+		(pts
+			(xy 60.96 33.02) (xy 66.04 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9aea1093-f8a4-49bf-bf7a-c5bd9a659289")
+	)
+	(wire
+		(pts
+			(xy 165.1 68.58) (xy 170.18 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a35d050a-c6a6-44d2-8bf4-3646797e4f35")
+	)
+	(wire
+		(pts
+			(xy 60.96 48.26) (xy 66.04 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a68deeea-7c0f-4387-8924-a94dbea842f8")
+	)
+	(wire
+		(pts
+			(xy 215.9 86.36) (xy 210.82 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a9827513-823c-485f-b5e1-0f5be9b5fc84")
+	)
+	(wire
+		(pts
+			(xy 60.96 45.72) (xy 66.04 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b1c8ddab-a682-4fa7-881a-3db4e5f53b03")
+	)
+	(wire
+		(pts
+			(xy 60.96 38.1) (xy 66.04 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b288fce9-0fee-4ee4-92da-91980f230768")
+	)
+	(wire
+		(pts
+			(xy 215.9 73.66) (xy 210.82 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b79b30b2-6677-4031-92e5-709a8b3fc6a5")
+	)
+	(wire
+		(pts
+			(xy 215.9 78.74) (xy 210.82 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bef67c20-8338-4186-b79a-c09cddf1b0a8")
+	)
+	(wire
+		(pts
+			(xy 60.96 78.74) (xy 66.04 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bf7140f2-55c4-4e07-a1a8-cffba9beb655")
+	)
+	(wire
+		(pts
+			(xy 215.9 68.58) (xy 210.82 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bf7cf9f4-5ccf-4bb9-8b2f-574f9f5a4bd3")
+	)
+	(wire
+		(pts
+			(xy 60.96 111.76) (xy 66.04 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ca6356f8-f78c-4283-84cf-da9407cff73c")
+	)
+	(wire
+		(pts
+			(xy 165.1 63.5) (xy 170.18 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cebe8d9b-8428-4f16-acb5-12a02d50dd15")
+	)
+	(wire
+		(pts
+			(xy 215.9 63.5) (xy 210.82 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d1442744-6283-4527-be51-61871ae45485")
+	)
+	(wire
+		(pts
+			(xy 215.9 40.64) (xy 210.82 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d26cf000-79eb-4bc4-a9ed-51a595bdea0c")
+	)
+	(wire
+		(pts
+			(xy 215.9 88.9) (xy 210.82 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ddfa15e7-258c-497d-bbe5-c870e6141fb9")
+	)
+	(wire
+		(pts
+			(xy 127 33.02) (xy 121.92 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e8b58d95-f6a4-4497-acb6-d0c1ab54e4de")
+	)
+	(wire
+		(pts
+			(xy 127 38.1) (xy 121.92 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e9224dae-b0e4-43f6-bd85-a81a554f05c5")
+	)
+	(wire
+		(pts
+			(xy 60.96 43.18) (xy 66.04 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eda02db8-791d-45a2-b6cb-234ffae0a222")
+	)
+	(wire
+		(pts
+			(xy 165.1 45.72) (xy 170.18 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ef3c62a2-f44f-4cd6-a26a-2c39927f9a1a")
+	)
+	(wire
+		(pts
+			(xy 60.96 106.68) (xy 66.04 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ef6ac763-4cb2-4631-8d97-1ba963294e54")
+	)
+	(wire
+		(pts
+			(xy 165.1 50.8) (xy 170.18 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f60f34a7-dcfd-4924-b581-40af28b3edf9")
+	)
+	(wire
+		(pts
+			(xy 60.96 104.14) (xy 66.04 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f74cef41-a5f7-47a0-a289-63935f224960")
+	)
+	(wire
+		(pts
+			(xy 215.9 76.2) (xy 210.82 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f8c7d91f-4406-420d-8014-613c15df6694")
+	)
+	(wire
+		(pts
+			(xy 60.96 40.64) (xy 66.04 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f8d72ae4-6293-423d-b4d6-03d748a3932f")
+	)
+	(label "LCD_RS"
+		(at 170.18 53.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "040fde91-9357-44bf-93bb-3a5198478c24")
+	)
+	(label "BOOT"
+		(at 170.18 33.02 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "07aeadb5-ef33-4ade-ab5f-151afd253ab0")
+	)
+	(label "BOOT"
+		(at 210.82 33.02 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "09a1b207-73b8-4ec9-ad8d-83bba2f4e2f0")
+	)
+	(label "RFID_RST"
+		(at 170.18 66.04 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0d3de7b3-7835-45fa-9787-99ac247339e2")
+	)
+	(label "CONFIG"
+		(at 170.18 38.1 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "103d6351-5676-4056-a9a2-680b30116aeb")
+	)
+	(label "OUT_NO"
+		(at 66.04 38.1 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "12fa245e-b8ad-4d88-b0f7-7cae6498d644")
+	)
+	(label "RFID_SCK"
+		(at 210.82 86.36 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "15d24f04-cec2-4b35-825e-abcd2495b4ca")
+	)
+	(label "RFID_MOSI"
+		(at 170.18 63.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1cec2e32-0799-488f-a19b-89ee6191b372")
+	)
+	(label "CMD"
+		(at 121.92 33.02 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "2efd8cfd-adf1-4aeb-bd28-cf789bf5faad")
+	)
+	(label "LCD_RS"
+		(at 210.82 76.2 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "323a9a6f-b82d-48b3-9296-604e67a28570")
+	)
+	(label "OUT_COMMON"
+		(at 66.04 33.02 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3969f6ee-7ff1-41c1-b938-cd9b3060a8a9")
+	)
+	(label "NEO"
+		(at 170.18 58.42 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3cdd63e5-5f4e-42f4-8d74-c8a56f1c4902")
+	)
+	(label "LCD_D4"
+		(at 210.82 63.5 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "48e8cd5c-488f-4de5-9714-51561cb8cf2f")
+	)
+	(label "LCD_D6"
+		(at 210.82 68.58 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "49984ca8-feb2-4c32-8743-bfe37eed4e34")
+	)
+	(label "RFID_MISO"
+		(at 170.18 60.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5067254b-a77b-4014-867c-a3aa4645d6e9")
+	)
+	(label "LCD_D5"
+		(at 210.82 66.04 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "52d72890-0828-4005-b5cb-e7d33a5ab4b0")
+	)
+	(label "RFID_SCK"
+		(at 170.18 68.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "546b4f8e-47cb-480d-9b77-b0634f3743f9")
+	)
+	(label "OUT_NC"
+		(at 66.04 35.56 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5597270f-2d51-4263-8ee1-d0e17f8e0611")
+	)
+	(label "USB-D-"
+		(at 121.92 40.64 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "58fe7095-96aa-4be8-b554-0bcfe07bd686")
+	)
+	(label "MCU_RESET"
+		(at 170.18 55.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "59a4262e-24c2-43fa-8e99-019d3b885d0c")
+	)
+	(label "LCD_D4"
+		(at 170.18 40.64 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7982a316-b33c-48c2-9a2c-df13a911a6ff")
+	)
+	(label "BUZ"
+		(at 210.82 35.56 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "79c66bba-54e3-4961-9f06-fd29114daf2e")
+	)
+	(label "BUZ"
+		(at 170.18 35.56 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7b1a948f-58cd-44a2-a26e-f79924caba76")
+	)
+	(label "POW+"
+		(at 66.04 78.74 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7ee6fa10-6e52-48e5-8709-6eed24617f15")
+	)
+	(label "RFID_RST"
+		(at 210.82 83.82 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "89ac3346-504c-413a-b622-21022cdcaf6d")
+	)
+	(label "LCD_EN"
+		(at 170.18 50.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8c86c38d-b00e-449b-8657-d5bcf3e5f8fd")
+	)
+	(label "USB-D+"
+		(at 121.92 38.1 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "98ac4eb1-26c8-469f-ba9c-ff6a3cdebb4d")
+	)
+	(label "POW+"
+		(at 66.04 40.64 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9a874b71-0dd4-4567-8a15-87fd4f9e4928")
+	)
+	(label "OUT_NC"
+		(at 66.04 109.22 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a07c1dd5-5b81-4ce5-8273-da9214615e62")
+	)
+	(label "USB-D+"
+		(at 66.04 45.72 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a3472dc8-0c12-4b2b-8ab8-a0ab9c00d3c0")
+	)
+	(label "SPARE3"
+		(at 121.92 35.56 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a6a11e0e-5d7a-4d82-b3a6-df35f2ad813f")
+	)
+	(label "LCD_D5"
+		(at 170.18 43.18 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "aeb21659-6347-4f6e-906c-d697dfa7139d")
+	)
+	(label "LCD_D6"
+		(at 170.18 45.72 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b71beb4e-866d-432f-9684-22a5b02937e1")
+	)
+	(label "SPARE3"
+		(at 66.04 43.18 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ba7fc95e-a63b-4fc6-a3e3-04c38c0db1f8")
+	)
+	(label "CMD"
+		(at 66.04 104.14 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c2c9dd8d-ad58-46d9-a27a-30ad817d36a4")
+	)
+	(label "OUT_COMMON"
+		(at 66.04 106.68 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c499e418-353e-4fa7-804e-859860a54ef3")
+	)
+	(label "LCD_EN"
+		(at 210.82 73.66 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "c678077f-7604-48f8-913e-27c4102b0ef1")
+	)
+	(label "LCD_D7"
+		(at 210.82 71.12 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "c7da6eba-7ad7-4d3a-b9f5-d17a610c3a7a")
+	)
+	(label "LCD_D7"
+		(at 170.18 48.26 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "cdf1ca61-bcb0-46e5-b0b0-1137ac26e5c7")
+	)
+	(label "RFID_SDA"
+		(at 210.82 88.9 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "cf94ae85-8d88-4114-b12d-a36920dffd91")
+	)
+	(label "USB-D-"
+		(at 66.04 48.26 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d0617245-b555-4ad3-98c6-46484793e15a")
+	)
+	(label "OUT_NO"
+		(at 66.04 111.76 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d3e61f3f-cf33-4cf0-bf1d-5e43cb40972a")
+	)
+	(label "RFID_MOSI"
+		(at 210.82 81.28 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d5d8b92c-1006-43b6-9892-37ffd5ff4169")
+	)
+	(label "RFID_MISO"
+		(at 210.82 78.74 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "da1551f3-1d17-4b6d-b4d1-9dcde84ce0ca")
+	)
+	(label "RFID_SDA"
+		(at 170.18 71.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e602268d-6948-4593-849d-48ef90319f18")
+	)
+	(label "NEO"
+		(at 210.82 43.18 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "ebd4a3c4-a55e-4f7b-b406-012725f3de78")
+	)
+	(label "CONFIG"
+		(at 210.82 38.1 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "ee3b3080-4958-4f44-9f76-dc71b5f1d627")
+	)
+	(label "MCU_RESET"
+		(at 210.82 40.64 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "ef268a90-eec1-4387-8048-115146ac35b3")
+	)
 	(sheet
-		(at 5.08 5.08)
-		(size 12.7 3.81)
+		(at 30.48 139.7)
+		(size 30.48 10.16)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -20,9 +988,9 @@
 		(fill
 			(color 0 0 0 0)
 		)
-		(uuid "812e12a7-fbaa-4fac-90a7-c4d00130cfd3")
-		(property "Sheetname" "Schematics"
-			(at 5.08 4.3684 0)
+		(uuid "0d4d7742-6914-495a-baac-5db909434cfc")
+		(property "Sheetname" "Notes"
+			(at 30.48 138.9884 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -32,8 +1000,8 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "1_Schematics.kicad_sch"
-			(at 5.08 9.4746 0)
+		(property "Sheetfile" "Notes.kicad_sch"
+			(at 30.48 150.4474 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -46,14 +1014,14 @@
 		(instances
 			(project "FAB-O-MATIC-rev1.3"
 				(path "/1e1d7591-0da6-413a-99b8-9594e29c343a"
-					(page "1")
+					(page "8")
 				)
 			)
 		)
 	)
 	(sheet
-		(at 5.08 13.97)
-		(size 12.7 3.81)
+		(at 215.9 30.48)
+		(size 30.48 15.24)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -66,9 +1034,9 @@
 		(fill
 			(color 0 0 0 0)
 		)
-		(uuid "846a0f3f-1625-4b32-b6c2-f518beebf4e1")
-		(property "Sheetname" "Notes"
-			(at 5.08 13.2584 0)
+		(uuid "52c96c77-036a-4bb9-b9a0-e37752040914")
+		(property "Sheetname" "User interface"
+			(at 215.9 29.7684 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -78,8 +1046,8 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "2_Notes.kicad_sch"
-			(at 5.08 18.3646 0)
+		(property "Sheetfile" "User_interface.kicad_sch"
+			(at 215.9 46.3074 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -87,6 +1055,474 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "BOOT" output
+			(at 215.9 33.02 180)
+			(uuid "0cb0d59f-ec20-4ef9-9ee2-a0c3282d1157")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BUZ" input
+			(at 215.9 35.56 180)
+			(uuid "bbd681a9-f37e-444b-9208-8599c5cb6bd2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "CONFIG" input
+			(at 215.9 38.1 180)
+			(uuid "d63004fb-4382-4f25-962d-5d57d8076f2d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MCU_RESET" input
+			(at 215.9 40.64 180)
+			(uuid "1c0bc848-296b-4730-a060-0d606604332f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "NEO" input
+			(at 215.9 43.18 180)
+			(uuid "4e70f870-909b-4d33-96fd-46f7fe4eeb7a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "FAB-O-MATIC-rev1.3"
+				(path "/1e1d7591-0da6-413a-99b8-9594e29c343a"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 127 30.48)
+		(size 38.1 43.18)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "6e6b9172-8406-430a-8947-dc7b95009f8e")
+		(property "Sheetname" "MCU"
+			(at 127 29.7684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "MCU.kicad_sch"
+			(at 127 74.2474 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "CMD" output
+			(at 127 33.02 180)
+			(uuid "2e4824ab-9ff6-4a4b-9a5f-578b12801351")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SPARE3" input
+			(at 127 35.56 180)
+			(uuid "436fbd9f-1889-4baf-8c2d-746dcbfedf43")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "USB-D+" input
+			(at 127 38.1 180)
+			(uuid "b2711137-0e1e-4561-9274-8721260417a8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "USB-D-" input
+			(at 127 40.64 180)
+			(uuid "1ba0dfe3-9b5c-4e9f-835f-d9047abbb1bd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BOOT" output
+			(at 165.1 33.02 0)
+			(uuid "57049ee2-62d5-4b33-8252-d219c639f3e8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "BUZ" input
+			(at 165.1 35.56 0)
+			(uuid "82d05b56-237a-4781-a8ea-7d8491bd9fd1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "CONFIG" input
+			(at 165.1 38.1 0)
+			(uuid "77de9b66-0027-477e-ba44-12c8379b8018")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LCD_D4" output
+			(at 165.1 40.64 0)
+			(uuid "177353de-2712-4203-9dd1-b507c8c0df2f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LCD_D5" input
+			(at 165.1 43.18 0)
+			(uuid "4946101a-1d1c-483d-8f8b-64535a670d81")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LCD_D6" input
+			(at 165.1 45.72 0)
+			(uuid "1265ce72-414e-4a48-8748-7b60ff7bc59f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LCD_D7" output
+			(at 165.1 48.26 0)
+			(uuid "d84ae1a5-ebed-499b-95d7-069bb69e1bd9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LCD_EN" output
+			(at 165.1 50.8 0)
+			(uuid "0bc451aa-c37e-4ee7-beb0-4fc49fd9019c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LCD_RS" output
+			(at 165.1 53.34 0)
+			(uuid "f2feaa02-7ae8-4510-bc01-c194a9eda954")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MCU_RESET" input
+			(at 165.1 55.88 0)
+			(uuid "d5680583-2f42-4caa-9c64-3a02454ccdc3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "NEO" input
+			(at 165.1 58.42 0)
+			(uuid "5a6a4cfb-33e8-4400-8635-7f6110901fb3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "RFID_MISO" input
+			(at 165.1 60.96 0)
+			(uuid "45024629-22ce-4139-ad09-2003d8bd47c6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "RFID_MOSI" output
+			(at 165.1 63.5 0)
+			(uuid "2536c1d4-bf7f-43cd-a0e0-b44d6bd2ddba")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "RFID_RST" output
+			(at 165.1 66.04 0)
+			(uuid "77749bcf-bd01-4e91-97ef-e7360a4b3b6c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "RFID_SCK" output
+			(at 165.1 68.58 0)
+			(uuid "c197f700-058a-4528-b735-8899c05f1380")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "RFID_SDA" output
+			(at 165.1 71.12 0)
+			(uuid "460c0948-b0b0-489c-8c56-f732c2dbea99")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "FAB-O-MATIC-rev1.3"
+				(path "/1e1d7591-0da6-413a-99b8-9594e29c343a"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 30.48 76.2)
+		(size 30.48 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "7f090534-b97f-4e19-91eb-8efbe16b5621")
+		(property "Sheetname" "Power"
+			(at 30.48 75.4884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Power.kicad_sch"
+			(at 30.48 86.9474 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "POW+" output
+			(at 60.96 78.74 0)
+			(uuid "33ab1fbd-920f-44bf-ac39-a3c1682a3ca4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "FAB-O-MATIC-rev1.3"
+				(path "/1e1d7591-0da6-413a-99b8-9594e29c343a"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 30.48 30.48)
+		(size 30.48 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "80c29486-57ee-45d6-9481-86c7acd36b06")
+		(property "Sheetname" "Connectors"
+			(at 30.48 29.7684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Connectors.kicad_sch"
+			(at 30.48 51.3874 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "OUT_COMMON" input
+			(at 60.96 33.02 0)
+			(uuid "85afbb08-de06-462c-8d56-809868290bcc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "OUT_NC" input
+			(at 60.96 35.56 0)
+			(uuid "92d9096d-3ec7-4512-b6e1-1dc1185334c7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "OUT_NO" input
+			(at 60.96 38.1 0)
+			(uuid "de55e56c-19fb-469f-bac6-920158a56bab")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "POW+" output
+			(at 60.96 40.64 0)
+			(uuid "8b08bb7a-95e9-43ff-a3c7-6589b749edec")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SPARE3" input
+			(at 60.96 43.18 0)
+			(uuid "34d07140-b07a-4b30-b206-2bc8a7703d69")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB-D+" input
+			(at 60.96 45.72 0)
+			(uuid "980f2b0d-1669-430f-a649-7ece678e7e7e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB-D-" input
+			(at 60.96 48.26 0)
+			(uuid "c0bfe7d0-4825-48a2-8498-30318601bbb4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(instances
@@ -97,9 +1533,251 @@
 			)
 		)
 	)
+	(sheet
+		(at 215.9 60.96)
+		(size 30.48 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "e188c8b8-7d64-43ac-8610-4bdd7e344935")
+		(property "Sheetname" "Modules"
+			(at 215.9 60.2484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Modules.kicad_sch"
+			(at 215.9 92.0274 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "LCD_D4" output
+			(at 215.9 63.5 180)
+			(uuid "fa2425b6-e152-4648-be24-dfe8d00bed89")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LCD_D5" input
+			(at 215.9 66.04 180)
+			(uuid "7fe3a35a-cb9b-4196-824c-d2a9ea5f2862")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LCD_D6" input
+			(at 215.9 68.58 180)
+			(uuid "68f378d4-1b66-4595-aba6-7f1d9bd54d6a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LCD_D7" output
+			(at 215.9 71.12 180)
+			(uuid "8eced841-c536-443d-b88f-de393f987503")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LCD_EN" output
+			(at 215.9 73.66 180)
+			(uuid "5815807a-15f6-4cce-9b2a-3a793a3c7952")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LCD_RS" output
+			(at 215.9 76.2 180)
+			(uuid "4f2f8317-f598-4f5f-befb-cd034ab83996")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "RFID_MISO" output
+			(at 215.9 78.74 180)
+			(uuid "74358632-1341-4605-87ec-b44e32ce3b95")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "RFID_MOSI" input
+			(at 215.9 81.28 180)
+			(uuid "0c13049c-34e3-47e8-a810-3c4a2a9fcf2f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "RFID_RST" input
+			(at 215.9 83.82 180)
+			(uuid "56334389-167f-42b0-b817-3ffd56d9ee9d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "RFID_SCK" input
+			(at 215.9 86.36 180)
+			(uuid "c704e8e9-0fd8-416f-a9b7-219cc41b048b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "RFID_SDA" input
+			(at 215.9 88.9 180)
+			(uuid "d6e0eea3-c968-4b3b-9ce5-c36f7760d8be")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "FAB-O-MATIC-rev1.3"
+				(path "/1e1d7591-0da6-413a-99b8-9594e29c343a"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 30.48 101.6)
+		(size 30.48 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "fac0d7c6-31ae-43a3-a940-ee102989ebc6")
+		(property "Sheetname" "Machine control"
+			(at 30.48 100.8884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Machine_control.kicad_sch"
+			(at 30.48 114.8874 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "CMD" output
+			(at 60.96 104.14 0)
+			(uuid "b30a38cf-706e-495b-94e4-04a8c287fb14")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "OUT_COMMON" input
+			(at 60.96 106.68 0)
+			(uuid "b328d83c-2d1b-410e-8042-3bcd2e0d1ed6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "OUT_NC" input
+			(at 60.96 109.22 0)
+			(uuid "d82893d6-ae90-4995-8bfa-495682dc3e1e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "OUT_NO" input
+			(at 60.96 111.76 0)
+			(uuid "1935ff1d-c187-43a7-adb4-9397f97bfe81")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "FAB-O-MATIC-rev1.3"
+				(path "/1e1d7591-0da6-413a-99b8-9594e29c343a"
+					(page "5")
+				)
+			)
+		)
+	)
 	(sheet_instances
 		(path "/"
-			(page "3")
+			(page "1")
 		)
 	)
 	(embedded_fonts no)

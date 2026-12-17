@@ -59,7 +59,7 @@ checked again when ordering.
 | 2.2 | Buck U4 (TP6841S6-A kept): ceramic input 2 × 10 µF/50 V X5R 1206 (C13585) next to VIN and GND; ceramic output 22 µF/25 V X5R 1206 (C12891). One electrolytic may stay on the input as a hot-plug damper. | The datasheet requires ceramic capacitors. The 22 µF electrolytics saw 0.14–0.33 A rms ripple against a rating of about 46 mA. |
 | 2.3 | EN divider: 100 kΩ to VIN, 24 kΩ to GND (start at about 6.7 V). | Below about 6 V the buck runs at maximum duty and the 5 V rail sags. |
 | 2.4 | USB VBUS → 0.5–0.75 A PTC → ideal-diode IC with reverse blocking and soft start (LM66100 or MAX40200 class) → 5 V rail. 100 nF at the ESD device VBUS pin, 1–4.7 µF at the connector. | The Schottky dropped 0.4 V in front of an LDO which needs 1.1 V, leaked back onto VBUS when warm, and left 45–65 µF to be hard-started against the 10 µF USB limit. |
-| 2.5 | Same ideal-diode part on the buck output and on the 5 V terminal; solder jumper J3 removed. | With J3 closed, a PC on USB fed the machine's 5 V rail without a fuse, and the buck was paralleled with the external supply. |
+| 2.5 | Same ideal-diode part on the buck output and on the 5 V terminal; solder jumper J3 (JP3) removed. | With J3 closed, a PC on USB fed the machine's 5 V rail without a fuse, and the buck was paralleled with the external supply. |
 | 2.6 | TVS SMBJ5.0A class on the 5 V terminal. | Wire leaving the enclosure. |
 
 ### 3. 3.3 V rail
@@ -88,8 +88,8 @@ checked again when ordering.
 | 5.1 | Buzzer: active 12 mm type fed from 5 V, low-side NPN (MMBT2222A class, 1 kΩ base resistor, 100 kΩ base pull-down), 1N4148W across the buzzer. Footprint accepting 6.5 mm and 7.6 mm pin pitch. | These buzzers are magnetic and draw about 30 mA: too much for a GPIO, and inductive. The firmware must drive this board with a DC level (`tone_hz = 0` in `conf/pins.hpp`), not the 4 kHz tone used for the passive part. |
 | 5.2 | LCD: 74AHCT-family buffer at 5 V on RS, EN and D4–D7 (for example 74AHCT541, or two 74AHCT125). | ST7066U-based modules need 0.7 × VDD = 3.5 V for a logic high; only HD44780 and SPLC780 accept 2.2 V. |
 | 5.3 | LCD backlight from 5 V through 47–100 Ω and a 2N7002 on a free GPIO (IO16 or IO17). | On 3.3 V the backlight is dim or dark depending on the module, and the firmware cannot switch it. |
-| 5.4 | NeoPixel: D2 and J2 removed, 100–220 Ω in series on DIN, 100 nF footprint at the LED. Data through a spare gate of the 5.2 buffer. | With D2 the LED supply fell to its 3.7 V minimum on USB power. |
-| 5.5 | EXT input: optocoupler (EL817 class) with a series resistor for 3.3–24 V and an antiparallel diode; output to the GPIO with 10 kΩ pull-up and 100 nF. R13–R15 and J1 removed. | The rev 1.3 divider did not guarantee a high at 3.3 V, exceeded the pin rating above about 5.4 V, and J1 put the cable straight on the GPIO. |
+| 5.4 | NeoPixel: D2 and J2 (JP2) removed, 100–220 Ω in series on DIN, 100 nF footprint at the LED. Data through a spare gate of the 5.2 buffer. | With D2 the LED supply fell to its 3.7 V minimum on USB power. |
+| 5.5 | EXT input: optocoupler (EL817 class) with a series resistor for 3.3–24 V and an antiparallel diode; output to the GPIO with 10 kΩ pull-up and 100 nF. R13–R15 and J1 (JP1) removed. | The rev 1.3 divider did not guarantee a high at 3.3 V, exceeded the pin rating above about 5.4 V, and J1 (JP1) put the cable straight on the GPIO. |
 
 ### 6. Layout rules
 
@@ -130,8 +130,8 @@ checked again when ordering.
 
 ## KiCad migration
 
-`../rev 1.3/kicad/` is rev 1.3 as a KiCad 10 project: schematic (two sheets, as in EasyEDA), board,
-and the symbols and footprints of the EasyEDA project as project libraries (`fabomatic-rev1.3`).
+`../rev 1.3/kicad/` is rev 1.3 as a KiCad 10 project: schematic, board, and the symbols and
+footprints of the EasyEDA project as project libraries (`fabomatic-rev1.3`).
 Open `FAB-O-MATIC-rev1.3.kicad_pro`. It is rev 1.3 **as built**: none of the changes of this
 document is in it.
 
@@ -145,13 +145,41 @@ importer loses and is the place to read how to repeat the conversion. Its result
 - The slot around the relay common pin and the two mounting holes are board cut-outs again (the
   importer had turned them into zones), and the shell of the USB connector is on GND.
 
-What the checks of KiCad still report is how rev 1.3 is drawn, and was left alone:
+The schematic was then redrawn the KiCad way, without changing a connection (the 74 nets hold the
+same pins before and after, the board follows with "Update PCB" changes only: references, values,
+net names, sheet paths, no copper):
+
+- One sheet per function, as the blocks of the EasyEDA sheet: Connectors, Power, MCU, Machine
+  control, User interface, Modules, plus Notes. The root page is the block diagram: nets between
+  sheets are hierarchical labels and sheet pins, nets inside a sheet local labels. The EasyEDA net
+  ports had all become global labels, which in KiCad mean "this net goes to every sheet".
+- Rails are KiCad power symbols (`+3V3`, `+5V`, `VBUS`, `GND` from the `power` library) with a
+  `PWR_FLAG` each; the net names `3V3` and `5V` became `+3V3` and `+5V`.
+- KiCad's drawing sheet and title block on A4 pages (revision, date and company in the title block,
+  `${REVISION}` and `${ISSUE_DATE}` in the board silkscreen); the EasyEDA frame symbol is gone.
+- Values without the Ω sign (`100k`), generic values for generic parts (`TestPoint`, `SW_Push`,
+  `Screw_Terminal_01x04`, the part number staying in "Manufacturer Part"), 1.27 mm text.
+- Reference designators with the IEEE 315 prefixes. The EasyEDA files, the BOM, the placement
+  file of 2024 and the silkscreen of the boards ("Solder J1 if") use the old ones:
+
+  | KiCad | EasyEDA | Part |
+  |---|---|---|
+  | J1 | USB1 | USB-C connector |
+  | J2 | U9 | Power terminal block |
+  | J3 | U8 | Machine terminal block |
+  | J4 | P1 | RFID module header |
+  | JP1, JP2, JP3 | J1, J2, J3 | Solder jumpers |
+  | Q1 | U6 | MMBT3906 relay driver |
+  | SW1, SW2, SW3 | KEY1, KEY2, KEY3 | CONFIG, BOOT, RESET buttons |
+  | BZ1 | BUZZER1 | Buzzer |
+  | D3 | LED1 | WS2812D NeoPixel |
+  | TP1–TP5 | TEST1–TEST5 | Test pads |
+  | TP6, TP7 | SPARE1, SPARE2 | Pads on IO17, IO16 |
+
+ERC reports nothing. What DRC still reports is how rev 1.3 is laid out, and was left alone:
 
 | Check | Count | What it is |
 |---|---|---|
-| ERC | 9 | A net label and a net port with the same name on the same wire. |
-| ERC | 8 | Wire stubs which end on a "not connected" cross instead of the pin. |
-| ERC | 4 | Power nets without a `PWR_FLAG`: KiCad has no way to know that a regulator drives them. |
 | DRC | 100 + 35 | The 0.128 mm tracks and 0.152 mm gap of the USB pair, against KiCad's default 0.2 mm (rule 6.2). |
 | DRC | 14 | Copper about 0.4 mm from the board edge, against 0.5 mm. |
 | DRC | 23 + 2 | Parts and test pads under the LCD and RFID modules, by design. |
@@ -165,8 +193,6 @@ Limits of the conversion:
 - **Not a manufacturing file.** KiCad filled the ground pours again, so the copper is not identical
   to the Gerbers of August 2024, which stay the reference for rev 1.3.
 - The design rules are KiCad's defaults, not those of the EasyEDA project.
-- The frame and title block are the EasyEDA ones, imported as a symbol. "Company" and "Drawn By"
-  are empty: EasyEDA filled them from the user account when printing.
 - The test pads and the RFID and LCD footprints keep the names EasyEDA gave them (`footprint_662d`,
   `footprint_17af`, `footprint_8a57`); there are no 3D models.
 - The front panel (second board of the EasyEDA project) was not converted.

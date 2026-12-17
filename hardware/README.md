@@ -46,17 +46,17 @@ Power:
 * The buck converter has only electrolytic capacitors, where its datasheet requires ceramic ones: they run above their ripple-current rating and will age.
 * POW+ has no fuse and no surge protection. Treat it as 12-24 V, 30 V maximum, not 40 V.
 * On USB power the 3.3 V regulator has too little headroom: with a weak port the board can reset during Wi-Fi transmission. Use USB for programming, POW+ or a good 5 V supply for operation.
-* Do not close J3 on a board that is also connected to USB or POW+: a PC would then feed the 5 V terminal without a fuse.
+* Do not close solder jumper J3 (JP3 in the KiCad project) on a board that is also connected to USB or POW+: a PC would then feed the 5 V terminal without a fuse.
 * The notes "min 4.3V DC", "max 15V DC" and "max 800 mA" on the schematic are wrong: the 5V terminal accepts 4.75 to 5.25 V only.
 
 Other:
 
 * GPIO35, 36 and 37 (RFID reader) are reserved for the PSRAM inside the ESP32-S3-WROOM-1-N4R8. It works as long as the firmware is built without PSRAM. New boards should be fitted with ESP32-S3-WROOM-1-N4.
 * The buzzer of the BOM (SFN-12055PA6.5) is a passive piezo, not the "active type" of the schematic note: it needs a square wave to make a tone.
-* Do not close J1 when a cable is connected to EXT: the cable then goes straight to a GPIO.
+* Do not close solder jumper J1 (JP1 in the KiCad project) when a cable is connected to EXT: the cable then goes straight to a GPIO.
 * The 3D render shows R4 and R5, which are not in the design.
 
-This revision is also available as a KiCad 10 project in `rev 1.3/kicad/` (schematic and board, converted from the EasyEDA Pro project). It is the starting point for rev 2.0, not a set of manufacturing files: see the notes at the end of [`rev 2.0/README.md`](rev%202.0/README.md).
+This revision is also available as a KiCad 10 project in `rev 1.3/kicad/` (schematic and board, converted from the EasyEDA Pro project, with KiCad reference designators: the table at the end of [`rev 2.0/README.md`](rev%202.0/README.md) gives the EasyEDA ones). It is the starting point for rev 2.0, not a set of manufacturing files: see the notes at the end of [`rev 2.0/README.md`](rev%202.0/README.md).
 
 ### Revision 1.2
 
