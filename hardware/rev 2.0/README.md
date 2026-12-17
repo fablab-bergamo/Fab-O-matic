@@ -214,3 +214,42 @@ Limits of the conversion:
   `footprint_17af`, `footprint_8a57`); there are no 3D models.
 - The front panel (second board of the EasyEDA project) was not converted.
 - The buttons and the relay keep passive pins, which is what they are.
+
+### KiCad to do
+
+The schematic and the symbol library now follow KiCad's conventions; the board still carries the
+EasyEDA setup. What remains, in two groups.
+
+Rev 1.3, without moving copper (the board stays the as-built record):
+
+- [ ] **Net classes and track presets.** Only `Default` exists (0.2/0.2 mm) and the track-width
+  and via lists are empty, which is where the 135 width and clearance findings come from. Add
+  `USB` (0.2 mm track, 0.15 mm gap), `Power` (≥ 0.8 mm, rule 6.3) and `Mains` (≥ 2.5 mm),
+  assigned by net pattern, plus a few track-width presets.
+- [ ] **Stackup.** "Board requires >2oz copper" is only a note on Dwgs.User: set 1.6 mm and 70 µm
+  copper in *Board Setup → Physical Stackup*, so it reaches the fabrication outputs.
+
+Rev 2.0, with the new layout:
+
+- [ ] **Mains distance as a DRC rule.** Rule 1.4 in a `.kicad_dru` file: clearance and creepage
+  ≥ 8 mm between the `Mains` class and everything else, so DRC enforces it instead of a hand
+  measurement on the Gerbers.
+- [ ] **3D models.** The footprints point to `${KIPRJMOD}/EASYEDA_MODELS/*.step`, which does not
+  exist. Stock footprints bring theirs (`${KICAD10_3DMODEL_DIR}`); embed or ship the STEP files of
+  the custom ones.
+- [ ] **Layer User.1.** It holds 216 polygons, EasyEDA's component outlines. Outlines belong on
+  F.Fab/B.Fab and courtyards on F.CrtYd/B.CrtYd; part outlines on Dwgs.User and Edge.Cuts inside
+  the LCD, RFID and USB footprints should move there too, except for real slots.
+- [ ] **Footprints.** Stock footprints where they exist (resistors, capacitors, SOT-23, SOT-223,
+  SMA, `Connector_USB:USB_C_Receptacle_XKB_U262-16XN-4BVC11`, the SRD relay); KLC-style names for
+  the custom ones (`footprint_662d`, `footprint_17af`, `footprint_8a57`, the two different
+  `R0603`). That also ends the 9 `lib_footprint_mismatch` findings.
+- [ ] **Reference designators on silkscreen.** All 57 are hidden, at 0.686 mm: show them at
+  1.0 mm / 0.15 mm, with a `${REFERENCE}` copy on the Fab layer for assembly drawings.
+- [ ] **Zones and vias.** The pours are unnamed, have priorities 499/500, 0.1 mm clearance and
+  0.127 mm minimum width. Name them (`GND_B`), use priorities 0/1 and 0.25–0.3 mm clearance; vias
+  0.6/0.3 mm instead of 0.61/0.305 mm.
+- [ ] **LCD and RFID courtyards.** They cover the whole module, hence the 23
+  `pth_inside_courtyard` findings: draw the courtyard around the header and the module outline on
+  Fab, or exempt the footprint from the courtyard check.
+- [ ] **Front panel.** The second board of the EasyEDA project was not converted.
