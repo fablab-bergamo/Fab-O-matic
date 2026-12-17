@@ -42,6 +42,8 @@ Schematic
 Board
 - footprints linked to their symbol, with value, fields and SMD / through-hole attribute
 - pads which share a number share a net (ground pads of the module, shell of the USB connector)
+- polygon pads rotated once only, on the board and in the library: EasyEDA stores the polygon
+  already rotated and the import rotates it again (the solder jumpers)
 - nets named as in the schematic
 - cut-outs: EasyEDA draws them as filled shapes on its multi-layer, the import turns them into
   zones on the edge layer. They become board outlines again (mounting holes, slot of the relay)
@@ -559,6 +561,21 @@ def compare_nets(from_schematic: dict, board) -> int:
     return differences
 
 
+def unrotate_custom_pads(footprint, report) -> None:
+    """Give the polygon pads of a footprint the orientation of the footprint itself.
+
+    EasyEDA stores the polygon of such a pad already rotated, in footprint coordinates; the
+    import keeps the polygon and applies the rotation of the pad a second time (the solder
+    jumpers of rev 1.3 came out with their pads turned round).
+    """
+    import pcbnew  # only in KiCad's interpreter
+
+    for pad in footprint.Pads():
+        if pad.GetShape() == pcbnew.PAD_SHAPE_CUSTOM and pad.GetOrientation() != footprint.GetOrientation():
+            pad.SetOrientation(footprint.GetOrientation())  # absolute: no rotation of its own
+            report["polygon pads rotated back"] += 1
+
+
 def fix_board(board_path: str, schematic: Schematic, kicad_cli: str) -> int:
     import pcbnew  # only in KiCad's interpreter
 
@@ -594,6 +611,8 @@ def fix_board(board_path: str, schematic: Schematic, kicad_cli: str) -> int:
                     if not pad.GetNetname():
                         pad.SetNetCode(next(iter(codes)))
                         report["pads given the net of their pin"] += 1
+
+        unrotate_custom_pads(footprint, report)
 
     # cut-outs
     edge = pcbnew.Edge_Cuts
@@ -654,6 +673,7 @@ def fix_board(board_path: str, schematic: Schematic, kicad_cli: str) -> int:
         footprint = pcbnew.FootprintLoad(library, file[: -len(".kicad_mod")])
         through_hole = any(pad.GetAttribute() == pcbnew.PAD_ATTRIB_PTH for pad in footprint.Pads())
         footprint.SetAttributes(pcbnew.FP_THROUGH_HOLE if through_hole else pcbnew.FP_SMD)
+        unrotate_custom_pads(footprint, collections.Counter())  # counted on the board already
         pcbnew.FootprintSave(library, footprint)
 
     board.BuildConnectivity()

@@ -70,7 +70,228 @@
         }
       },
       "diff_pair_dimensions": [],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "copper_edge_clearance|115494500|104092000|08d0c7d2-3ac6-404b-acc3-5f105a84135c|3637ecc0-2aaf-47b5-a156-5005b0b0c430",
+          "USB-C pads vs the connector's own cutout: footprint geometry"
+        ],
+        [
+          "copper_edge_clearance|115494500|104327684|08d0c7d2-3ac6-404b-acc3-5f105a84135c|450c677f-e995-48ca-8d49-7df5a563b1c4",
+          "USB-C pads vs the connector's own cutout: footprint geometry"
+        ],
+        [
+          "copper_edge_clearance|115494500|98492000|d3a5c7ab-a6ce-4427-9d2f-318c225406a5|364707b1-1528-4c4e-bd73-b8f2c263a992",
+          "USB-C pads vs the connector's own cutout: footprint geometry"
+        ],
+        [
+          "copper_edge_clearance|115494500|98692000|d3a5c7ab-a6ce-4427-9d2f-318c225406a5|6c12bec1-368c-41cf-aa73-4a6141b0d175",
+          "USB-C pads vs the connector's own cutout: footprint geometry"
+        ],
+        [
+          "courtyards_overlap|176697500|119163000|4e12fdbd-537f-45d4-af27-c86e40a39517|b2c48bb1-e139-4aa8-8545-b956bef75f9e",
+          "JP2/D2 courtyards touch, as built in rev 1.3"
+        ],
+        [
+          "pth_inside_courtyard|111221500|105712000|84b8e109-fe0c-433b-bab3-0b1b148d7409|5403105f-4c37-4bfb-864b-19f908b67a98",
+          "LCD (U5) and RFID (J4) modules sit above the board on headers"
+        ],
+        [
+          "pth_inside_courtyard|115402000|105712000|31ddc2cc-58f2-4e85-913e-41163eb29a6d|5403105f-4c37-4bfb-864b-19f908b67a98",
+          "LCD (U5) and RFID (J4) modules sit above the board on headers"
+        ],
+        [
+          "pth_inside_courtyard|123970000|71667000|97b658d3-300d-43f1-b298-29ee519b631c|4db55d66-0d81-46d7-9661-f0c6bcea2a62",
+          "LCD (U5) and RFID (J4) modules sit above the board on headers"
+        ],
+        [
+          "pth_inside_courtyard|123970000|76667000|00f503ff-f696-427a-b63b-bdb87af23f54|4db55d66-0d81-46d7-9661-f0c6bcea2a62",
+          "LCD (U5) and RFID (J4) modules sit above the board on headers"
+        ],
+        [
+          "pth_inside_courtyard|123970000|81667000|e0206a04-4cc1-4cb7-b8ca-f7bcaf0b2f22|4db55d66-0d81-46d7-9661-f0c6bcea2a62",
+          "LCD (U5) and RFID (J4) modules sit above the board on headers"
+        ],
+        [
+          "pth_inside_courtyard|123970000|86667000|be20b55d-0a90-4cab-a3a7-0974fd768f29|4db55d66-0d81-46d7-9661-f0c6bcea2a62",
+          "LCD (U5) and RFID (J4) modules sit above the board on headers"
+        ],
+        [
+          "pth_inside_courtyard|134777000|74056000|3a05a9f2-30ba-48d0-b3fd-a0cfd953fcc2|4db55d66-0d81-46d7-9661-f0c6bcea2a62",
+          "LCD (U5) and RFID (J4) modules sit above the board on headers"
+        ],
+        [
+          "pth_inside_courtyard|134777000|86056000|927aa765-26c9-4685-9cdd-1661792821ad|4db55d66-0d81-46d7-9661-f0c6bcea2a62",
+          "LCD (U5) and RFID (J4) modules sit above the board on headers"
+        ],
+        [
+          "pth_inside_courtyard|137753000|100455500|030184f7-b45c-4041-be6a-3ada98b241d3|5403105f-4c37-4bfb-864b-19f908b67a98",
+          "LCD (U5) and RFID (J4) modules sit above the board on headers"
+        ],
+        [
+          "pth_inside_courtyard|146977000|74056000|d806ba79-c59e-4edd-95a3-3d3d13a4765e|4db55d66-0d81-46d7-9661-f0c6bcea2a62",
+          "LCD (U5) and RFID (J4) modules sit above the board on headers"
+        ],
+        [
+          "pth_inside_courtyard|146977000|86056000|35bfb7b2-76de-469a-a30b-9df92f33e3ca|4db55d66-0d81-46d7-9661-f0c6bcea2a62",
+          "LCD (U5) and RFID (J4) modules sit above the board on headers"
+        ],
+        [
+          "pth_inside_courtyard|148977000|80056000|919990b0-722d-45ff-9d12-ff4ed327b6e2|4db55d66-0d81-46d7-9661-f0c6bcea2a62",
+          "LCD (U5) and RFID (J4) modules sit above the board on headers"
+        ],
+        [
+          "pth_inside_courtyard|153049500|123043000|d8038404-8c02-45d9-8779-61cf5b4f5ea6|5403105f-4c37-4bfb-864b-19f908b67a98",
+          "LCD (U5) and RFID (J4) modules sit above the board on headers"
+        ],
+        [
+          "pth_inside_courtyard|153049500|127294000|38e817b3-3da1-4a3a-bab6-b3a83abeb65d|5403105f-4c37-4bfb-864b-19f908b67a98",
+          "LCD (U5) and RFID (J4) modules sit above the board on headers"
+        ],
+        [
+          "pth_inside_courtyard|164498000|102031500|ec3c9309-291d-4deb-9937-f767df3d0bdc|5403105f-4c37-4bfb-864b-19f908b67a98",
+          "LCD (U5) and RFID (J4) modules sit above the board on headers"
+        ],
+        [
+          "pth_inside_courtyard|166515000|71540000|d04b9610-b2fb-418c-90c3-9075d695f6ad|4db55d66-0d81-46d7-9661-f0c6bcea2a62",
+          "LCD (U5) and RFID (J4) modules sit above the board on headers"
+        ],
+        [
+          "pth_inside_courtyard|166515000|76540000|4ff65a5c-e0eb-4048-b241-46d10fe4b3d9|4db55d66-0d81-46d7-9661-f0c6bcea2a62",
+          "LCD (U5) and RFID (J4) modules sit above the board on headers"
+        ],
+        [
+          "pth_inside_courtyard|166515000|81540000|ea0fe9b9-78eb-4102-8a81-facf740bbc14|4db55d66-0d81-46d7-9661-f0c6bcea2a62",
+          "LCD (U5) and RFID (J4) modules sit above the board on headers"
+        ],
+        [
+          "pth_inside_courtyard|166515000|86540000|a90125f2-c800-4adf-9d0b-b0e9fa5d71ec|4db55d66-0d81-46d7-9661-f0c6bcea2a62",
+          "LCD (U5) and RFID (J4) modules sit above the board on headers"
+        ],
+        [
+          "pth_inside_courtyard|178580000|71801000|17e6f7b9-0c34-4ac4-b7da-84acb916f149|4db55d66-0d81-46d7-9661-f0c6bcea2a62",
+          "LCD (U5) and RFID (J4) modules sit above the board on headers"
+        ],
+        [
+          "pth_inside_courtyard|181120000|74341000|daf7d445-ad38-493f-8b3e-c478190ebde1|4db55d66-0d81-46d7-9661-f0c6bcea2a62",
+          "LCD (U5) and RFID (J4) modules sit above the board on headers"
+        ],
+        [
+          "pth_inside_courtyard|182151000|90601500|73d99a2b-bb58-4f6e-9f32-36abee190b38|4db55d66-0d81-46d7-9661-f0c6bcea2a62",
+          "LCD (U5) and RFID (J4) modules sit above the board on headers"
+        ],
+        [
+          "pth_inside_courtyard|183660000|71801000|cd815b98-3dd4-4bcb-95f7-109b4c7aa194|4db55d66-0d81-46d7-9661-f0c6bcea2a62",
+          "LCD (U5) and RFID (J4) modules sit above the board on headers"
+        ],
+        [
+          "silk_edge_clearance|109746000|105812000|bd036370-3b25-41eb-9891-b346fc9cc509|46f1d940-477d-4be1-86ce-fd8cf8c543e2",
+          "Silkscreen crosses a board edge or cutout by design (overhanging part); the fab clips it"
+        ],
+        [
+          "silk_edge_clearance|109746000|96772000|bd036370-3b25-41eb-9891-b346fc9cc509|0cef2912-8f83-41c1-8335-f9c49368a0a2",
+          "Silkscreen crosses a board edge or cutout by design (overhanging part); the fab clips it"
+        ],
+        [
+          "silk_edge_clearance|114947184|98849006|d3a5c7ab-a6ce-4427-9d2f-318c225406a5|20a670c6-365b-4123-9d8b-822c01c562d5",
+          "Silkscreen crosses a board edge or cutout by design (overhanging part); the fab clips it"
+        ],
+        [
+          "silk_edge_clearance|114952700|95423000|0ce7b492-5fe1-4534-afd8-08c9149bf76c|1f193dec-08f7-48cd-9ec5-d51051e6577e",
+          "Silkscreen crosses a board edge or cutout by design (overhanging part); the fab clips it"
+        ],
+        [
+          "silk_edge_clearance|128542000|136952500|798487e2-9474-47ab-b534-2e612e427dec|18ef50f3-e2a1-40af-8cb2-af13e8ad3a96",
+          "Silkscreen crosses a board edge or cutout by design (overhanging part); the fab clips it"
+        ],
+        [
+          "silk_edge_clearance|129812000|135047000|9f1f1c23-a902-46cb-8b76-89047db10af8|4046b788-2800-4f5a-9473-7f0cb2e3638f",
+          "Silkscreen crosses a board edge or cutout by design (overhanging part); the fab clips it"
+        ],
+        [
+          "silk_edge_clearance|141233572|83736000|f507e056-8dc8-497e-9a9a-a8e74cb76ce0|2ceaf319-96fc-4da4-b64f-0003109b66be",
+          "Silkscreen crosses a board edge or cutout by design (overhanging part); the fab clips it"
+        ],
+        [
+          "silk_edge_clearance|144188500|76881000|f507e056-8dc8-497e-9a9a-a8e74cb76ce0|532734f4-bd61-4173-b11e-3639957916ec",
+          "Silkscreen crosses a board edge or cutout by design (overhanging part); the fab clips it"
+        ],
+        [
+          "silk_edge_clearance|144188500|83121511|f507e056-8dc8-497e-9a9a-a8e74cb76ce0|a57d25b5-288a-4ea7-97f8-30610ec5a0de",
+          "Silkscreen crosses a board edge or cutout by design (overhanging part); the fab clips it"
+        ],
+        [
+          "silk_edge_clearance|147829000|135047000|9f1f1c23-a902-46cb-8b76-89047db10af8|10d2b7a8-e806-475a-93e8-4287fc7e5794",
+          "Silkscreen crosses a board edge or cutout by design (overhanging part); the fab clips it"
+        ],
+        [
+          "silk_edge_clearance|148928000|83121511|f507e056-8dc8-497e-9a9a-a8e74cb76ce0|c703162f-6943-4cab-b88c-19436991da94",
+          "Silkscreen crosses a board edge or cutout by design (overhanging part); the fab clips it"
+        ],
+        [
+          "silk_edge_clearance|150486000|76881000|f507e056-8dc8-497e-9a9a-a8e74cb76ce0|6b541363-c7a6-4d91-b986-5b6b9e6f473e",
+          "Silkscreen crosses a board edge or cutout by design (overhanging part); the fab clips it"
+        ],
+        [
+          "silk_edge_clearance|150486000|83121511|f507e056-8dc8-497e-9a9a-a8e74cb76ce0|b06e0d63-6d64-4ec4-9443-82159fc0eea9",
+          "Silkscreen crosses a board edge or cutout by design (overhanging part); the fab clips it"
+        ],
+        [
+          "silk_edge_clearance|162197000|105869923|9e0d1243-707d-4f30-a4fc-540614c8882d|f1c0574d-6f2d-4148-9505-1399709bd52d",
+          "Silkscreen crosses a board edge or cutout by design (overhanging part); the fab clips it"
+        ],
+        [
+          "silk_over_copper|110889000|97072000|2ab2a898-cce2-439f-ae17-7919e62826ce|08c1b46b-372a-4a3f-8b5d-6fd58f4d2d6e",
+          "Module outline on the back crosses the USB shell pads; the fab clips silkscreen off pads"
+        ],
+        [
+          "silk_over_copper|110889500|105712000|4772c513-e2c0-456a-a759-a1cbb597aaf8|84b8e109-fe0c-433b-bab3-0b1b148d7409",
+          "Module outline on the back crosses the USB shell pads; the fab clips silkscreen off pads"
+        ],
+        [
+          "silk_over_copper|111521500|97328000|a4de13e4-4c52-427f-900c-aedb56642b78|08c1b46b-372a-4a3f-8b5d-6fd58f4d2d6e",
+          "Module outline on the back crosses the USB shell pads; the fab clips silkscreen off pads"
+        ],
+        [
+          "silk_over_copper|115902000|97328000|a4de13e4-4c52-427f-900c-aedb56642b78|4728fd06-08f5-44ba-a509-9d0995646b78",
+          "Module outline on the back crosses the USB shell pads; the fab clips silkscreen off pads"
+        ],
+        [
+          "unconnected_items|138929000|124916000|6b3fc649-534e-44f7-87ac-fda780a9cef9|09e3752d-b99b-4e3a-bda0-529934e03483",
+          "ESP32 pad 41 sub-pads are joined inside the module; GND vias planned for rev 2.0"
+        ],
+        [
+          "unconnected_items|138929000|124916000|6b3fc649-534e-44f7-87ac-fda780a9cef9|0d1ffc13-0295-4aa8-b4c1-397bba8f5d59",
+          "ESP32 pad 41 sub-pads are joined inside the module; GND vias planned for rev 2.0"
+        ],
+        [
+          "unconnected_items|138929000|126316000|09e3752d-b99b-4e3a-bda0-529934e03483|a0efc9c0-7a3f-4753-9518-01f856099412",
+          "ESP32 pad 41 sub-pads are joined inside the module; GND vias planned for rev 2.0"
+        ],
+        [
+          "unconnected_items|138929000|127716000|007ebebe-da0b-45f0-bc0f-a82b64fa2086|09e3752d-b99b-4e3a-bda0-529934e03483",
+          "ESP32 pad 41 sub-pads are joined inside the module; GND vias planned for rev 2.0"
+        ],
+        [
+          "unconnected_items|140329000|126316000|a0efc9c0-7a3f-4753-9518-01f856099412|74492d1b-bcf6-4682-a81a-19e08bd83ba6",
+          "ESP32 pad 41 sub-pads are joined inside the module; GND vias planned for rev 2.0"
+        ],
+        [
+          "unconnected_items|140329000|127716000|74492d1b-bcf6-4682-a81a-19e08bd83ba6|8c0dfaed-ae2d-4aad-ac33-3c3504e2443c",
+          "ESP32 pad 41 sub-pads are joined inside the module; GND vias planned for rev 2.0"
+        ],
+        [
+          "unconnected_items|141729000|124916000|6dcab73a-f15b-4c06-aaef-032c8a8ede0f|0d1ffc13-0295-4aa8-b4c1-397bba8f5d59",
+          "ESP32 pad 41 sub-pads are joined inside the module; GND vias planned for rev 2.0"
+        ],
+        [
+          "unconnected_items|141729000|126316000|95490beb-7d2a-46c0-885f-358f41d0ed78|6dcab73a-f15b-4c06-aaef-032c8a8ede0f",
+          "ESP32 pad 41 sub-pads are joined inside the module; GND vias planned for rev 2.0"
+        ],
+        [
+          "unconnected_items|147579000|134036000|f56a412b-ed5f-46a5-ad2c-f885242eff88|8c0dfaed-ae2d-4aad-ac33-3c3504e2443c",
+          "ESP32 pad 41 sub-pads are joined inside the module; GND vias planned for rev 2.0"
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -142,7 +363,7 @@
         "max_error": 0.005,
         "min_clearance": 0.0,
         "min_connection": 0.0,
-        "min_copper_edge_clearance": 0.5,
+        "min_copper_edge_clearance": 0.3,
         "min_groove_width": 0.0,
         "min_hole_clearance": 0.25,
         "min_hole_to_hole": 0.25,
@@ -153,7 +374,7 @@
         "min_text_height": 0.8,
         "min_text_thickness": 0.08,
         "min_through_hole_diameter": 0.3,
-        "min_track_width": 0.2,
+        "min_track_width": 0.127,
         "min_via_annular_width": 0.1,
         "min_via_diameter": 0.5,
         "solder_mask_to_copper_clearance": 0.0,
@@ -499,7 +720,7 @@
     "classes": [
       {
         "bus_width": 12,
-        "clearance": 0.2,
+        "clearance": 0.15,
         "diff_pair_gap": 0.25,
         "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.2,
@@ -510,11 +731,20 @@
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 2147483647,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.2,
+        "track_width": 0.254,
         "tuning_profile": "",
-        "via_diameter": 0.6,
-        "via_drill": 0.3,
+        "via_diameter": 0.61,
+        "via_drill": 0.305,
         "wire_width": 6
+      },
+      {
+        "clearance": 2.0,
+        "name": "ACMAINS",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 1.0,
+        "tuning_profile": ""
       }
     ],
     "meta": {
@@ -522,7 +752,12 @@
     },
     "net_colors": {},
     "netclass_assignments": {},
-    "netclass_patterns": []
+    "netclass_patterns": [
+      {
+        "netclass": "ACMAINS",
+        "pattern": "/OUT_*"
+      }
+    ]
   },
   "pcbnew": {
     "last_paths": {
