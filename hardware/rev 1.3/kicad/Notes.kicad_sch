@@ -1,0 +1,62 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "0d4d7742-6914-495a-baac-5db909434cfc")
+	(paper "A4")
+	(title_block
+		(title "Fab-O-matic RFID reader")
+		(date "2024-08-18")
+		(rev "1.3")
+		(company "Fab Lab Bergamo")
+		(comment 1 "As built: the Gerbers of 2024-08-18 remain the manufacturing reference")
+		(comment 2 "Converted from EasyEDA Pro, see hardware/rev 2.0/README.md")
+	)
+	(lib_symbols)
+	(text "CHANGELOG"
+		(exclude_from_sim no)
+		(at 152.4 25.4 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "0dce8e88-9435-460d-84eb-e8d2e639eda8")
+	)
+	(text "- use ENIG gold finish on front panel for graphical element\n- evaluate protection if both USB and external power are active.\n- Implement overvoltage protection on 5V\n- Layout: move switching converter away from the rest. Review layout based on PCB in datasheets.\n\n- Make the design 230VAC compliant, add earthing connection"
+		(exclude_from_sim no)
+		(at 25.4 31.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "afb315f6-1b63-406b-8869-047ee326bc56")
+	)
+	(text "IDEAS"
+		(exclude_from_sim no)
+		(at 25.4 25.4 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "c120c283-21ac-4f8f-865e-db0b5b2fba47")
+	)
+	(text "- Rev1.3 : diode for reverse powerflow USB protection\n- Rev1.3 : mains AC on PCB change\n- Rev1.2 : fixed input protection\n- Rev1.2 : soldering pad for 5V/3V3 EXT\n- Rev1.1 : fixed R11 connection between FB and GND\n- Rev1.1 : fixed footprint of RFID chip (pins description in reverse order)\n- Rev1.1 : moved buzzer to top side\n- Rev1.1 : fixed wrong footprint of Q1"
+		(exclude_from_sim no)
+		(at 152.4 31.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "dc7db616-f541-49d9-8e95-7d7785e93253")
+	)
+)

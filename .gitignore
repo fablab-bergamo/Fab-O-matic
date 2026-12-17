@@ -6,3 +6,10 @@
 /temp
 /tools/__pycache__
 conf/secrets.hpp
+# KiCad: files of the user session, not of the project
+*.kicad_prl
+*.lck
+fp-info-cache
+/hardware/**/.history/
+/hardware/**/*-backups/
+_autosave-*
