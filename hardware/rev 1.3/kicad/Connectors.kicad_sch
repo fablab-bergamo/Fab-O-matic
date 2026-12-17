@@ -2224,6 +2224,12 @@
 		(uuid "db0bfe7d-c411-4e62-9855-231ba79e0a19")
 	)
 	(junction
+		(at 82.55 60.96)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "34757133-fede-4d56-9ff9-bcb9133a4886")
+	)
+	(junction
 		(at 66.04 63.5)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2289,6 +2295,12 @@
 		(color 0 0 0 0)
 		(uuid "f30e119e-5235-4d1f-9020-951ad2d1f4c4")
 	)
+	(junction
+		(at 222.25 59.69)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fd99c6e6-39e3-45be-ba58-8649252d53ff")
+	)
 	(no_connect
 		(at 50.8 69.85)
 		(uuid "014a455f-9cae-47f9-ae31-a352685fabd8")
@@ -2296,18 +2308,6 @@
 	(no_connect
 		(at 50.8 44.45)
 		(uuid "147b9d5f-3910-400e-a712-e39ddf6cf641")
-	)
-	(junction
-		(at 82.55 60.96)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "34757133-fede-4d56-9ff9-bcb9133a4886")
-	)
-	(junction
-		(at 222.25 59.69)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "fd99c6e6-39e3-45be-ba58-8649252d53ff")
 	)
 	(wire
 		(pts
@@ -2351,7 +2351,7 @@
 	)
 	(wire
 		(pts
-			(xy 222.25 67.31) (xy 222.25 71.12)
+			(xy 222.25 69.85) (xy 222.25 71.12)
 		)
 		(stroke
 			(width 0)
@@ -2511,6 +2511,16 @@
 	)
 	(wire
 		(pts
+			(xy 222.25 59.69) (xy 229.87 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5af84615-73d6-4b3f-899f-f5480e2d6a06")
+	)
+	(wire
+		(pts
 			(xy 91.44 88.9) (xy 91.44 91.44)
 		)
 		(stroke
@@ -2518,6 +2528,16 @@
 			(type default)
 		)
 		(uuid "5b8c4ba5-9fdc-41c8-a885-d2b372a367bf")
+	)
+	(wire
+		(pts
+			(xy 82.55 60.96) (xy 82.55 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5c56c3ee-d7de-4b24-af71-8ad7a5782f2c")
 	)
 	(wire
 		(pts
@@ -2578,16 +2598,6 @@
 			(type default)
 		)
 		(uuid "65172c9e-3e87-420b-8481-629a563ab686")
-	)
-	(wire
-		(pts
-			(xy 82.55 60.96) (xy 95.25 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d45df7be-6219-4c92-ac3b-c4e0631049ff")
 	)
 	(wire
 		(pts
@@ -2668,6 +2678,16 @@
 			(type default)
 		)
 		(uuid "82af7a63-4fab-475a-9a4b-ae76e3a6bfef")
+	)
+	(wire
+		(pts
+			(xy 222.25 59.69) (xy 222.25 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "848b40d2-9296-4187-88ef-2d7182d361af")
 	)
 	(wire
 		(pts
@@ -2768,16 +2788,6 @@
 			(type default)
 		)
 		(uuid "a3e4137a-47ba-4d9c-a167-87294035b3bc")
-	)
-	(wire
-		(pts
-			(xy 222.25 59.69) (xy 229.87 59.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5af84615-73d6-4b3f-899f-f5480e2d6a06")
 	)
 	(wire
 		(pts
@@ -2928,6 +2938,16 @@
 			(type default)
 		)
 		(uuid "d3b8bebd-546e-4793-84e1-33e1a2730033")
+	)
+	(wire
+		(pts
+			(xy 82.55 60.96) (xy 95.25 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d45df7be-6219-4c92-ac3b-c4e0631049ff")
 	)
 	(wire
 		(pts
@@ -4313,7 +4333,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 222.25 63.5 180)
+		(at 222.25 66.04 180)
 		(unit 1)
 		(body_style 0)
 		(exclude_from_sim no)
@@ -4323,7 +4343,7 @@
 		(dnp no)
 		(uuid "7ce475a0-3aff-4306-aa68-3692f02caca7")
 		(property "Reference" "R14"
-			(at 226.06 62.865 0)
+			(at 226.06 65.405 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4333,7 +4353,7 @@
 			)
 		)
 		(property "Value" "100k"
-			(at 226.695 64.135 0)
+			(at 226.695 66.675 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4343,7 +4363,7 @@
 			)
 		)
 		(property "Footprint" "fabomatic:R0603"
-			(at 222.25 64.77 90)
+			(at 222.25 67.31 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4354,7 +4374,7 @@
 			)
 		)
 		(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20200306/C422600_1E6D84923E4A46A82E41ADD87F860B5C.pdf"
-			(at 222.25 64.77 90)
+			(at 222.25 67.31 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4365,7 +4385,7 @@
 			)
 		)
 		(property "Description" "Type:Thick Film Resistors Resistance:100kΩ Tolerance:±1% Tolerance:±1% Power(Watts): Overload Voltage (Max): Temperature Coefficient:±100ppm/°C Temperature Coefficient:±100ppm/°C Operating Temperature Range:-55°C~+155°C Operating Temperature Range:-55°C~+155°C"
-			(at 222.25 64.77 90)
+			(at 222.25 67.31 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4376,7 +4396,7 @@
 			)
 		)
 		(property "MPN" "0603WAF1003T5E"
-			(at 222.25 64.77 90)
+			(at 222.25 67.31 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4387,7 +4407,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
-			(at 222.25 64.77 90)
+			(at 222.25 67.31 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4398,7 +4418,7 @@
 			)
 		)
 		(property "LCSC" "C25803"
-			(at 222.25 64.77 90)
+			(at 222.25 67.31 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4891,7 +4911,7 @@
 	)
 	(symbol
 		(lib_id "power:VBUS")
-		(at 82.55 60.96 0)
+		(at 82.55 58.42 0)
 		(unit 1)
 		(body_style 0)
 		(exclude_from_sim no)
@@ -4901,7 +4921,7 @@
 		(dnp no)
 		(uuid "d0785c80-7c28-4aec-9d6b-78dd352abecf")
 		(property "Reference" "#PWR26"
-			(at 82.55 60.96 0)
+			(at 82.55 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4912,7 +4932,7 @@
 			)
 		)
 		(property "Value" "VBUS"
-			(at 82.55 57.15 0)
+			(at 82.55 54.61 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4922,7 +4942,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 82.55 60.96 0)
+			(at 82.55 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4933,7 +4953,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 82.55 60.96 0)
+			(at 82.55 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4944,7 +4964,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 82.55 60.96 0)
+			(at 82.55 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

@@ -28,7 +28,13 @@ What the fix-up repairs (each from the .epro or from the imported board, nothing
 Schematic
 - symbols placed 1/1000 inch away from their wires, which EasyEDA accepts and KiCad does not:
   everything is put back on the 0.254 mm grid of EasyEDA and the bridging stubs are removed
-- pins which end in the middle of a wire are joined to it (the wire is split, with a junction)
+- pins which end in the middle of a wire are joined to it (the wire is split, with a junction).
+  This holds for kicad-cli only: when the schematic editor opens the project, its cleanup
+  deletes such a junction wherever the two halves of the wire run straight on through the pin,
+  joins them again, and the pin drops off its net ("Update PCB" then moves the pad to a net of
+  its own). Put each of those parts on a short stub wire by hand, so that three wires meet at
+  the junction (done for rev 1.3: C6, R1, R14, TP1, TP2, TP4, the VBUS symbol). Check with an
+  open-and-save in KiCad, then `kicad-cli sch export netlist`: the nets must not change.
 - components without a reference (looked up in the .epro), power symbols (#PWRnn) and frames
 - the names of the power symbols, which the import hides, shown where EasyEDA has them
 - empty Value fields, footprints (the one on the board), manufacturer and supplier part numbers

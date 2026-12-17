@@ -1775,6 +1775,12 @@
 		(uuid "2f409024-fdf5-4cb0-8872-c381a0a65568")
 	)
 	(junction
+		(at 40.64 39.37)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "813bc8f8-a204-43d7-8a30-bec7d026e2f7")
+	)
+	(junction
 		(at 189.23 46.99)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1793,6 +1799,12 @@
 		(uuid "ce4d0176-163e-4210-a3e3-89c794d22ad1")
 	)
 	(junction
+		(at 175.26 46.99)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cec06ca2-5857-4d53-9716-d087acba0782")
+	)
+	(junction
 		(at 237.49 46.99)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1805,28 +1817,16 @@
 		(uuid "de26893d-102d-47e6-80db-2188a8138a2d")
 	)
 	(junction
-		(at 102.87 36.83)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f283db7a-bf45-44ef-be28-fe061694d5a3")
-	)
-	(junction
-		(at 40.64 39.37)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "813bc8f8-a204-43d7-8a30-bec7d026e2f7")
-	)
-	(junction
-		(at 175.26 46.99)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "cec06ca2-5857-4d53-9716-d087acba0782")
-	)
-	(junction
 		(at 196.85 46.99)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e54a01ab-0b3d-4f14-b5ea-4c060c5d7ec2")
+	)
+	(junction
+		(at 102.87 36.83)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f283db7a-bf45-44ef-be28-fe061694d5a3")
 	)
 	(wire
 		(pts
@@ -1880,16 +1880,6 @@
 	)
 	(wire
 		(pts
-			(xy 175.26 46.99) (xy 189.23 46.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "43f93741-9965-4dff-b27c-99b2669a4fe0")
-	)
-	(wire
-		(pts
 			(xy 58.42 39.37) (xy 48.26 39.37)
 		)
 		(stroke
@@ -1930,13 +1920,33 @@
 	)
 	(wire
 		(pts
-			(xy 196.85 54.61) (xy 196.85 58.42)
+			(xy 196.85 57.15) (xy 196.85 58.42)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "2f8646a2-31ca-4154-bb83-d486119a90f3")
+	)
+	(wire
+		(pts
+			(xy 196.85 46.99) (xy 196.85 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "34f0a4dc-8638-4e42-a955-d83ec5a67496")
+	)
+	(wire
+		(pts
+			(xy 40.64 39.37) (xy 40.64 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3967bf77-b38c-4188-8e5d-8bdb6f093d36")
 	)
 	(wire
 		(pts
@@ -1950,13 +1960,13 @@
 	)
 	(wire
 		(pts
-			(xy 196.85 46.99) (xy 205.74 46.99)
+			(xy 175.26 46.99) (xy 189.23 46.99)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d817fe2a-0fdc-4590-bcb3-451902f0a9cb")
+		(uuid "43f93741-9965-4dff-b27c-99b2669a4fe0")
 	)
 	(wire
 		(pts
@@ -2007,6 +2017,16 @@
 			(type default)
 		)
 		(uuid "5ad309c3-9752-45b7-9d33-bd0ac02078d8")
+	)
+	(wire
+		(pts
+			(xy 40.64 39.37) (xy 45.72 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "634e8e40-9eaf-401a-b934-162707bcc5db")
 	)
 	(wire
 		(pts
@@ -2250,6 +2270,16 @@
 	)
 	(wire
 		(pts
+			(xy 196.85 46.99) (xy 205.74 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d817fe2a-0fdc-4590-bcb3-451902f0a9cb")
+	)
+	(wire
+		(pts
 			(xy 102.87 52.07) (xy 102.87 60.96)
 		)
 		(stroke
@@ -2310,13 +2340,13 @@
 	)
 	(wire
 		(pts
-			(xy 40.64 39.37) (xy 45.72 39.37)
+			(xy 175.26 46.99) (xy 175.26 44.45)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "634e8e40-9eaf-401a-b934-162707bcc5db")
+		(uuid "f21f1024-f7bc-4a8f-92ee-ce0b0872af36")
 	)
 	(wire
 		(pts
@@ -3291,7 +3321,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 196.85 50.8 0)
+		(at 196.85 53.34 0)
 		(unit 1)
 		(body_style 0)
 		(exclude_from_sim no)
@@ -3301,7 +3331,7 @@
 		(dnp no)
 		(uuid "72e7dc33-c2f7-4c07-86ee-b43270d232aa")
 		(property "Reference" "C6"
-			(at 201.295 50.165 0)
+			(at 201.295 52.705 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3311,7 +3341,7 @@
 			)
 		)
 		(property "Value" "1uF"
-			(at 201.93 51.435 0)
+			(at 201.93 53.975 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3321,7 +3351,7 @@
 			)
 		)
 		(property "Footprint" "fabomatic:C0805"
-			(at 196.85 50.8 90)
+			(at 196.85 53.34 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3332,7 +3362,7 @@
 			)
 		)
 		(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20160218/1457707763339.pdf"
-			(at 196.85 50.8 90)
+			(at 196.85 53.34 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3343,7 +3373,7 @@
 			)
 		)
 		(property "Description" "Capacitance: Tolerance:±10% Tolerance:±10% Voltage Rated: Temperature Coefficient:"
-			(at 196.85 50.8 0)
+			(at 196.85 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3355,7 +3385,7 @@
 			)
 		)
 		(property "Manufacturer" "SAMSUNG"
-			(at 196.85 50.8 90)
+			(at 196.85 53.34 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3366,7 +3396,7 @@
 			)
 		)
 		(property "MPN" "CL21B105KBFNNNE"
-			(at 196.85 50.8 90)
+			(at 196.85 53.34 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3377,7 +3407,7 @@
 			)
 		)
 		(property "LCSC" "C28323"
-			(at 196.85 50.8 90)
+			(at 196.85 53.34 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3742,7 +3772,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 175.26 46.99 270)
+		(at 175.26 44.45 270)
 		(unit 1)
 		(body_style 0)
 		(exclude_from_sim no)
@@ -3752,17 +3782,18 @@
 		(dnp no)
 		(uuid "8d567485-c53b-4d61-9f1b-5ae62f0d0955")
 		(property "Reference" "TP2"
-			(at 178.435 45.085 90)
+			(at 176.53 40.64 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Value" "TestPoint"
-			(at 175.26 41.91 90)
+			(at 175.26 39.37 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3774,7 +3805,7 @@
 			)
 		)
 		(property "Footprint" "fabomatic:footprint_662d"
-			(at 175.26 41.91 0)
+			(at 175.26 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3785,7 +3816,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 175.26 41.91 0)
+			(at 175.26 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3796,7 +3827,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 175.26 41.91 0)
+			(at 175.26 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3807,7 +3838,7 @@
 			)
 		)
 		(property "MPN" "0577-0-43-80-21-27-10-0"
-			(at 175.26 41.91 0)
+			(at 175.26 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3818,7 +3849,7 @@
 			)
 		)
 		(property "LCSC" "C2895400"
-			(at 175.26 41.91 0)
+			(at 175.26 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4412,7 +4443,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 40.64 39.37 270)
+		(at 40.64 41.91 270)
 		(unit 1)
 		(body_style 0)
 		(exclude_from_sim no)
@@ -4422,17 +4453,18 @@
 		(dnp no)
 		(uuid "ad69b96f-c485-402a-970b-a7fe3eabe8a7")
 		(property "Reference" "TP1"
-			(at 43.815 41.275 90)
+			(at 41.91 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Value" "TestPoint"
-			(at 40.64 34.29 90)
+			(at 40.64 36.83 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4444,7 +4476,7 @@
 			)
 		)
 		(property "Footprint" "fabomatic:footprint_662d"
-			(at 40.64 34.29 0)
+			(at 40.64 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4455,7 +4487,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 40.64 34.29 0)
+			(at 40.64 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4466,7 +4498,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 40.64 34.29 0)
+			(at 40.64 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4477,7 +4509,7 @@
 			)
 		)
 		(property "MPN" "0577-0-43-80-21-27-10-0"
-			(at 40.64 34.29 0)
+			(at 40.64 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4488,7 +4520,7 @@
 			)
 		)
 		(property "LCSC" "C2895400"
-			(at 40.64 34.29 0)
+			(at 40.64 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

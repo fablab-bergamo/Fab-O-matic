@@ -1370,16 +1370,6 @@
 	)
 	(wire
 		(pts
-			(xy 92.71 36.83) (xy 92.71 34.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "28ab9370-6748-4b00-8bad-cd3367501b10")
-	)
-	(wire
-		(pts
 			(xy 77.47 55.88) (xy 74.93 55.88)
 		)
 		(stroke
@@ -1407,6 +1397,16 @@
 			(type default)
 		)
 		(uuid "52802f9d-c6a0-4656-9bf5-3962d443c0b6")
+	)
+	(wire
+		(pts
+			(xy 92.71 44.45) (xy 92.71 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "595fe50d-6dca-40d1-b6e2-ddffb8b0a1fa")
 	)
 	(wire
 		(pts
@@ -1480,6 +1480,16 @@
 	)
 	(wire
 		(pts
+			(xy 92.71 44.45) (xy 95.25 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c8c0418c-1e64-4946-95c7-904da3e63573")
+	)
+	(wire
+		(pts
 			(xy 82.55 62.23) (xy 74.93 62.23)
 		)
 		(stroke
@@ -1497,16 +1507,6 @@
 			(type default)
 		)
 		(uuid "e412efbe-7797-4fb7-842f-9fc3d080ee66")
-	)
-	(wire
-		(pts
-			(xy 92.71 44.45) (xy 95.25 44.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c8c0418c-1e64-4946-95c7-904da3e63573")
 	)
 	(hierarchical_label "CMD"
 		(shape output)
@@ -1778,7 +1778,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 92.71 40.64 180)
+		(at 92.71 38.1 180)
 		(unit 1)
 		(body_style 0)
 		(exclude_from_sim no)
@@ -1788,7 +1788,7 @@
 		(dnp no)
 		(uuid "57d70ae1-88a2-4e52-83b6-5c10767fd649")
 		(property "Reference" "R1"
-			(at 96.012 39.37 0)
+			(at 96.012 36.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1798,7 +1798,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 96.52 41.275 0)
+			(at 96.52 38.735 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1808,7 +1808,7 @@
 			)
 		)
 		(property "Footprint" "fabomatic:R0805"
-			(at 92.71 39.37 90)
+			(at 92.71 36.83 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1819,7 +1819,7 @@
 			)
 		)
 		(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20200306/C422600_1E6D84923E4A46A82E41ADD87F860B5C.pdf"
-			(at 92.71 39.37 90)
+			(at 92.71 36.83 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1830,7 +1830,7 @@
 			)
 		)
 		(property "Description" "Type:Thick Film Resistors Resistance:10kΩ Tolerance:±1% Tolerance:±1% Power(Watts): Overload Voltage (Max): Temperature Coefficient:±100ppm/℃ Temperature Coefficient:±100ppm/℃ Operating Temperature Range:-55℃~+155℃ Operating Temperature Range:-55℃~+155℃"
-			(at 92.71 39.37 0)
+			(at 92.71 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1842,7 +1842,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
-			(at 92.71 39.37 90)
+			(at 92.71 36.83 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1853,7 +1853,7 @@
 			)
 		)
 		(property "MPN" "0805W8F1002T5E"
-			(at 92.71 39.37 90)
+			(at 92.71 36.83 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1864,7 +1864,7 @@
 			)
 		)
 		(property "LCSC" "C17414"
-			(at 92.71 39.37 90)
+			(at 92.71 36.83 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

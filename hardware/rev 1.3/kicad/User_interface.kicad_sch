@@ -2010,6 +2010,12 @@
 		(uuid "53a1c398-acd1-45ab-bc0c-c3038031387d")
 	)
 	(junction
+		(at 113.03 41.91)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6bf62111-eac5-426b-af06-3600d5ddd195")
+	)
+	(junction
 		(at 128.27 49.53)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2045,12 +2051,6 @@
 		(at 49.53 41.91)
 		(uuid "cf520d58-d659-4b8e-8a4b-beea85689171")
 	)
-	(junction
-		(at 113.03 41.91)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6bf62111-eac5-426b-af06-3600d5ddd195")
-	)
 	(wire
 		(pts
 			(xy 113.03 49.53) (xy 128.27 49.53)
@@ -2060,6 +2060,16 @@
 			(type default)
 		)
 		(uuid "01ad7305-78b4-431b-824d-7a91c7940731")
+	)
+	(wire
+		(pts
+			(xy 113.03 41.91) (xy 115.57 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "05e8ca0f-8511-45ca-b941-a4d65dfbc7e5")
 	)
 	(wire
 		(pts
@@ -2223,6 +2233,16 @@
 	)
 	(wire
 		(pts
+			(xy 113.03 41.91) (xy 113.03 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7a00b66f-52d2-4e5c-b667-ad7ec5065ac1")
+	)
+	(wire
+		(pts
 			(xy 113.03 46.99) (xy 113.03 49.53)
 		)
 		(stroke
@@ -2240,16 +2260,6 @@
 			(type default)
 		)
 		(uuid "92feab05-c216-4d31-b476-a5dbeb44e377")
-	)
-	(wire
-		(pts
-			(xy 113.03 41.91) (xy 115.57 41.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "05e8ca0f-8511-45ca-b941-a4d65dfbc7e5")
 	)
 	(wire
 		(pts
@@ -4113,7 +4123,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 113.03 41.91 270)
+		(at 113.03 39.37 270)
 		(unit 1)
 		(body_style 0)
 		(exclude_from_sim no)
@@ -4123,17 +4133,18 @@
 		(dnp no)
 		(uuid "efcca69a-e39f-4009-b400-09220e0fbf85")
 		(property "Reference" "TP4"
-			(at 116.205 40.005 90)
+			(at 114.3 35.56 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Value" "TestPoint"
-			(at 113.03 36.83 90)
+			(at 113.03 34.29 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4145,7 +4156,7 @@
 			)
 		)
 		(property "Footprint" "fabomatic:footprint_662d"
-			(at 113.03 36.83 0)
+			(at 113.03 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4156,7 +4167,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 113.03 36.83 0)
+			(at 113.03 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4167,7 +4178,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 113.03 36.83 0)
+			(at 113.03 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4178,7 +4189,7 @@
 			)
 		)
 		(property "MPN" "0577-0-43-80-21-27-10-0"
-			(at 113.03 36.83 0)
+			(at 113.03 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4189,7 +4200,7 @@
 			)
 		)
 		(property "LCSC" "C2895400"
-			(at 113.03 36.83 0)
+			(at 113.03 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
