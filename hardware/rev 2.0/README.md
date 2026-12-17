@@ -130,8 +130,8 @@ checked again when ordering.
 
 ## KiCad migration
 
-`../rev 1.3/kicad/` is rev 1.3 as a KiCad 10 project: schematic, board, and the symbols and
-footprints of the EasyEDA project as project libraries (`fabomatic-rev1.3`).
+`../rev 1.3/kicad/` is rev 1.3 as a KiCad 10 project: schematic, board, and a project library
+(`fabomatic`) for the symbols and footprints that the KiCad libraries do not have.
 Open `FAB-O-MATIC-rev1.3.kicad_pro`. It is rev 1.3 **as built**: none of the changes of this
 document is in it.
 
@@ -153,12 +153,14 @@ net names, sheet paths, no copper):
   control, User interface, Modules, plus Notes. The root page is the block diagram: nets between
   sheets are hierarchical labels and sheet pins, nets inside a sheet local labels. The EasyEDA net
   ports had all become global labels, which in KiCad mean "this net goes to every sheet".
-- Rails are KiCad power symbols (`+3V3`, `+5V`, `VBUS`, `GND` from the `power` library) with a
-  `PWR_FLAG` each; the net names `3V3` and `5V` became `+3V3` and `+5V`.
+- Rails are KiCad power symbols (`+3V3`, `+5V`, `VBUS`, `GND` from the `power` library); the net
+  names `3V3` and `5V` became `+3V3` and `+5V`. A `PWR_FLAG` marks each net that is fed only through
+  passive pins (a connector or a diode): `+5V`, `VBUS`, `GND`, `POW+` and the NeoPixel supply.
+  `+3V3` needs none, as the regulator output drives it.
 - KiCad's drawing sheet and title block on A4 pages (revision, date and company in the title block,
   `${REVISION}` and `${ISSUE_DATE}` in the board silkscreen); the EasyEDA frame symbol is gone.
 - Values without the Ω sign (`100k`), generic values for generic parts (`TestPoint`, `SW_Push`,
-  `Screw_Terminal_01x04`, the part number staying in "Manufacturer Part"), 1.27 mm text.
+  `Screw_Terminal_01x04`, the part number staying in the `MPN` field), 1.27 mm text.
 - Reference designators with the IEEE 315 prefixes. The EasyEDA files, the BOM, the placement
   file of 2024 and the silkscreen of the boards ("Solder J1 if") use the old ones:
 
@@ -175,6 +177,21 @@ net names, sheet paths, no copper):
   | D3 | LED1 | WS2812D NeoPixel |
   | TP1–TP5 | TEST1–TEST5 | Test pads |
   | TP6, TP7 | SPARE1, SPARE2 | Pads on IO17, IO16 |
+
+Then the symbols, without changing a connection either (same nets, same pins; the board follows
+with net names, fields and pad pin names only, no copper):
+
+- KiCad's own symbols wherever their pin numbers match the footprints: resistors, capacitors,
+  inductor, diodes, test points, solder jumpers, trimmer, buzzer, MMBT3906, terminal blocks,
+  ESP32-S3-WROOM-1 and USBLC6-2SC6. The last three are wired with labels, as their pins do not
+  fall where the EasyEDA ones were.
+- The project library `fabomatic` keeps the eight parts that KiCad does not have or numbers
+  differently: the LD1117 regulator (its tab is pad 4), the SRD-03VDC relay and the TSA063G60
+  buttons (their pin numbers differ from the KiCad symbols), the USB-C connector, the WS2812D, the
+  LCD and RFID modules and the TP6841 buck converter. Their pins now have real types (power input
+  and output, input, output, bidirectional), so the ERC checks what drives what.
+- Fields in KiCad's form: `MPN`, `Manufacturer` and `LCSC`, in English; the EasyEDA-only fields
+  (supplier, LCSC part name, origin footprint, 3D model sizes) are gone.
 
 ERC reports nothing. What DRC still reports is how rev 1.3 is laid out, and was left alone:
 
@@ -196,5 +213,4 @@ Limits of the conversion:
 - The test pads and the RFID and LCD footprints keep the names EasyEDA gave them (`footprint_662d`,
   `footprint_17af`, `footprint_8a57`); there are no 3D models.
 - The front panel (second board of the EasyEDA project) was not converted.
-- Pin types are "passive" everywhere except on power symbols: the EasyEDA libraries declare every
-  pin an input, which is of no use to the ERC. Real pin types come with the rev 2.0 symbols.
+- The buttons and the relay keep passive pins, which is what they are.

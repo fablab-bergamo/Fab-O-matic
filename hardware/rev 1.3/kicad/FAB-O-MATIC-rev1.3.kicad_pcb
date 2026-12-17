@@ -99,7 +99,7 @@
 			(outputdirectory "")
 		)
 	)
-	(footprint "fabomatic-rev1.3:SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL"
+	(footprint "fabomatic:SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL"
 		(layer "F.Cu")
 		(uuid "05b72520-44a1-4418-9a70-c1441373a603")
 		(at 126.51 104.694 -90)
@@ -151,55 +151,7 @@
 				)
 			)
 		)
-		(property "JLC_3DModel_Q" "1370be37a17e44418ae52e2b4cc1f5e5"
-			(at 0 0 270)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "b3cd12a1-f79e-4073-8ef1-4087c680103d")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "JLC_3D_Size" "2.8 2.8795"
-			(at 0 0 270)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "f8576476-f5e1-4e84-8eb1-e629463436ab")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "LCSC Part Name" "ESD，可防30kV静电"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "1e409295-4f84-42fc-838d-c18ade37cf1e")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Origin Footprint" "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "f6157990-a99e-4399-82ba-f203b2696f8f")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "TECH PUBLIC(台舟)"
+		(property "Manufacturer" "TECH PUBLIC"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -211,7 +163,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "USBLC6-2SC6"
+		(property "MPN" "USBLC6-2SC6"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -223,19 +175,7 @@
 				)
 			)
 		)
-		(property "Supplier" "LCSC"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "a1ce8683-49f1-420d-b63c-062f3b99576e")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier Part" "C2827654"
+		(property "LCSC" "C2827654"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -524,7 +464,7 @@
 			(size 0.532 1.072)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/Connectors/DN")
-			(pinfunction "IO1_1")
+			(pinfunction "I/O1_1")
 			(pintype "passive")
 			(uuid "db3e5867-44f3-4f43-a25b-94a5117ca6e5")
 		)
@@ -542,7 +482,7 @@
 			(size 0.532 1.072)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/Connectors/DP")
-			(pinfunction "IO2_3")
+			(pinfunction "I/O2_3")
 			(pintype "passive")
 			(uuid "fbb8ec65-54fa-43a3-8cac-ec7c1fc99861")
 		)
@@ -551,7 +491,7 @@
 			(size 0.532 1.072)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/USB-D+")
-			(pinfunction "IO2_4")
+			(pinfunction "I/O2_4")
 			(pintype "passive")
 			(uuid "19038e94-d4b4-4762-a489-cbb5f2ae6eea")
 		)
@@ -569,7 +509,7 @@
 			(size 0.532 1.072)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/USB-D-")
-			(pinfunction "IO1_6")
+			(pinfunction "I/O1_6")
 			(pintype "passive")
 			(uuid "898eea09-cbb2-4c43-abc7-0f9c3a949104")
 		)
@@ -586,7 +526,7 @@
 			)
 		)
 	)
-	(footprint "fabomatic-rev1.3:C0805"
+	(footprint "fabomatic:C0805"
 		(layer "F.Cu")
 		(uuid "091af432-68fd-42e7-b02d-76a3519a5b88")
 		(at 169.563 136.571 180)
@@ -638,55 +578,7 @@
 				)
 			)
 		)
-		(property "JLC_3DModel_Q" "8c88e81f49c6409b980720ec8953afb6"
-			(at 0 0 180)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "b95d0207-5dc7-4ae1-a087-8384dfe1be67")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "JLC_3D_Size" "2 1.3"
-			(at 0 0 180)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "761c66e6-0cac-409a-85b2-f8d5390437ff")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "LCSC Part Name" "1uF ±10% 50V"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "154f7be2-1ee4-4d64-a6d7-6999bc0ae416")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Origin Footprint" "C0805"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "cd187157-7b2a-4751-a411-52b1707bef75")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "SAMSUNG(三星)"
+		(property "Manufacturer" "SAMSUNG"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -698,7 +590,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "CL21B105KBFNNNE"
+		(property "MPN" "CL21B105KBFNNNE"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -710,19 +602,7 @@
 				)
 			)
 		)
-		(property "Supplier" "LCSC"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "88d8dc67-e0b5-43df-b237-3513bfebaea0")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier Part" "C28323"
+		(property "LCSC" "C28323"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -979,7 +859,6 @@
 			(size 1.41 1.35)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
-			(pinfunction "1_1")
 			(pintype "passive")
 			(uuid "fc755237-9c22-4ada-a926-f7f390ca79fa")
 		)
@@ -988,7 +867,6 @@
 			(size 1.41 1.35)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/MCU_RESET")
-			(pinfunction "2_2")
 			(pintype "passive")
 			(uuid "c87137a4-e69c-491e-b74f-e1656d700d22")
 		)
@@ -1005,7 +883,7 @@
 			)
 		)
 	)
-	(footprint "fabomatic-rev1.3:R0805"
+	(footprint "fabomatic:R0805"
 		(layer "F.Cu")
 		(uuid "0fd344f9-7dbd-40f3-b39c-77a8b57f1ac0")
 		(at 182.009 94.915 90)
@@ -1057,55 +935,7 @@
 				)
 			)
 		)
-		(property "JLC_3DModel_Q" "b83c7c5430874b8eb2319a65d9433429"
-			(at 0 0 90)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "0d361bed-7868-4f6c-9e64-c1494b999014")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "JLC_3D_Size" "2 1.3"
-			(at 0 0 90)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "cdac358b-80a3-45b0-bbf0-24fceb70523a")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "LCSC Part Name" "10kΩ ±1% 125mW 厚膜电阻"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "9004407b-7aa8-47be-9987-02ee65b5c000")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Origin Footprint" "R0603"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "62ca5de8-2e19-41ef-825e-6aeb176520ab")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL(厚声)"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -1117,7 +947,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "0805W8F1002T5E"
+		(property "MPN" "0805W8F1002T5E"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -1129,19 +959,7 @@
 				)
 			)
 		)
-		(property "Supplier" "LCSC"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "98c6e587-1060-4e80-9bc4-e6884ced04c7")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier Part" "C17414"
+		(property "LCSC" "C17414"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -1354,7 +1172,6 @@
 			(size 1.1325 1.377)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(Q1-B)")
-			(pinfunction "1_1")
 			(pintype "passive")
 			(uuid "cbef091c-3b22-4809-8c9e-a762482d8b69")
 		)
@@ -1363,7 +1180,6 @@
 			(size 1.1325 1.377)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "+3V3")
-			(pinfunction "2_2")
 			(pintype "passive")
 			(uuid "e0409705-fb61-4fa3-ad35-64c9bcf78ee3")
 		)
@@ -1380,7 +1196,7 @@
 			)
 		)
 	)
-	(footprint "fabomatic-rev1.3:R0603"
+	(footprint "fabomatic:R0603"
 		(layer "F.Cu")
 		(uuid "18c0fa59-4cce-4948-8b98-99bdc31511d5")
 		(at 175.913 114.092)
@@ -1432,31 +1248,7 @@
 				)
 			)
 		)
-		(property "JLC_3DModel_Q" "6bd5cd867e9542ebae21caaf5d2d4c4d"
-			(at 0 0 0)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "d1183556-4a46-4688-928b-a4790924671e")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "JLC_3D_Size" "0.81 1.62"
-			(at 0 0 0)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "039db255-8cba-4a00-bc2f-db7c3f9242f5")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer Part" "0603WAF2402T5E"
+		(property "MPN" "0603WAF2402T5E"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -1468,7 +1260,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(厚声)"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -1480,35 +1272,11 @@
 				)
 			)
 		)
-		(property "Supplier Part" "C23352"
+		(property "LCSC" "C23352"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "2865e201-ff0e-4a66-9efc-1403ae92dc64")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier" "LCSC"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "41bbdab6-1e48-4c0f-998e-f6ee8103d018")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "LCSC Part Name" "24kΩ ±1% 100mW 厚膜电阻"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "c5c7c43a-d34e-4be1-8d77-01ac7d1ea6ed")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1717,7 +1485,6 @@
 			(size 0.8065 0.864)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
-			(pinfunction "1_1")
 			(pintype "passive")
 			(uuid "5d13cca6-fc56-4d3b-bae9-b177a98f50f4")
 		)
@@ -1726,7 +1493,6 @@
 			(size 0.8065 0.864)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(U4-FB)")
-			(pinfunction "2_2")
 			(pintype "passive")
 			(uuid "03da02f2-5bb2-4d0a-a2e1-b814dade3741")
 		)
@@ -1743,7 +1509,7 @@
 			)
 		)
 	)
-	(footprint "fabomatic-rev1.3:R0603"
+	(footprint "fabomatic:R0603"
 		(layer "F.Cu")
 		(uuid "197d0c84-cd61-4513-978d-7297db73488d")
 		(at 185.565 81.961 -90)
@@ -1795,31 +1561,7 @@
 				)
 			)
 		)
-		(property "JLC_3DModel_Q" "6bd5cd867e9542ebae21caaf5d2d4c4d"
-			(at 0 0 270)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "d1183556-4a46-4688-928b-a4790924671e")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "JLC_3D_Size" "0.81 1.62"
-			(at 0 0 270)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "039db255-8cba-4a00-bc2f-db7c3f9242f5")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer Part" "0603WAF1003T5E"
+		(property "MPN" "0603WAF1003T5E"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -1831,7 +1573,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(厚声)"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -1843,35 +1585,11 @@
 				)
 			)
 		)
-		(property "Supplier Part" "C25803"
+		(property "LCSC" "C25803"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "d9f0483f-62de-4226-9f99-a013317108a4")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier" "LCSC"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "189bebef-6391-40cc-a118-3f05a7914db9")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "LCSC Part Name" "100kΩ ±1% 100mW 厚膜电阻"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "88783b82-1c1f-418b-9f95-174a407fbfe7")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2080,7 +1798,6 @@
 			(size 0.8065 0.864)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(R14-Pad1)")
-			(pinfunction "1_1")
 			(pintype "passive")
 			(uuid "c73208ac-7dc6-42e6-83a6-0942a6072bb9")
 		)
@@ -2089,7 +1806,6 @@
 			(size 0.8065 0.864)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
-			(pinfunction "2_2")
 			(pintype "passive")
 			(uuid "abce65bf-25de-430e-bedc-52e41cf2c35e")
 		)
@@ -2106,7 +1822,7 @@
 			)
 		)
 	)
-	(footprint "fabomatic-rev1.3:SOT-223_L6.5-W3.5-P2.30-LS7.0-BR"
+	(footprint "fabomatic:SOT-223_L6.5-W3.5-P2.30-LS7.0-BR"
 		(layer "F.Cu")
 		(uuid "1cadb262-8c90-4331-8eb7-b1bdb559c508")
 		(at 146.703 104.186)
@@ -2158,55 +1874,7 @@
 				)
 			)
 		)
-		(property "JLC_3DModel_Q" "e5f8b32b785646b6abbef6d5ae2fe060"
-			(at 0 0 0)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "c8d091f2-7f29-41e0-8868-71ab19d1481b")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "JLC_3D_Size" "7.1095 6.5"
-			(at 0 0 0)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "055bf379-0e7c-4e20-b6cd-67edf45a3644")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "LCSC Part Name" "输入15V 输出3.3V 800mA"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "ce624380-5e09-49bb-b071-e37c013097d2")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Origin Footprint" "SOT-223_L6.5-W3.5-P2.30-LS7.0-BR"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "c7acc879-dcf0-4d7c-916d-d7b39a7a4533")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "ST(意法半导体)"
+		(property "Manufacturer" "ST"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -2218,7 +1886,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "LD1117S33TR"
+		(property "MPN" "LD1117S33TR"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -2230,19 +1898,7 @@
 				)
 			)
 		)
-		(property "Supplier" "LCSC"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "593bb35d-2899-4711-9503-beab30c7acaf")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier Part" "C86781"
+		(property "LCSC" "C86781"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -2493,7 +2149,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
 			(pinfunction "GND_1")
-			(pintype "passive")
+			(pintype "power_in")
 			(uuid "97b912a8-c590-48ce-adae-936f3af92461")
 		)
 		(pad "2" smd rect
@@ -2502,7 +2158,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "+3V3")
 			(pinfunction "VOUT_2")
-			(pintype "passive")
+			(pintype "power_out")
 			(uuid "5704c471-a43c-44d9-9d2f-56d5027bb32b")
 		)
 		(pad "3" smd rect
@@ -2511,7 +2167,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "+5V")
 			(pinfunction "VIN_3")
-			(pintype "passive")
+			(pintype "power_in")
 			(uuid "df6a39e2-4b2f-407b-b70b-6a7288fbb755")
 		)
 		(pad "4" smd rect
@@ -2536,7 +2192,7 @@
 			)
 		)
 	)
-	(footprint "fabomatic-rev1.3:footprint_662d"
+	(footprint "fabomatic:footprint_662d"
 		(layer "F.Cu")
 		(uuid "210d753b-b7fc-4605-bc5d-57c8a9bc5f44")
 		(at 188.232 102.662)
@@ -2588,7 +2244,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "0577-0-43-80-21-27-10-0"
+		(property "MPN" "0577-0-43-80-21-27-10-0"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -2600,59 +2256,11 @@
 				)
 			)
 		)
-		(property "Manufacturer" "null"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "7a1f379f-0970-49c2-b594-e78d3b8a2f61")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier Part" "C2895400"
+		(property "LCSC" "C2895400"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "d3353972-775f-430e-973f-7945e7fa9fa8")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier" "LCSC"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "e0848283-ebd6-46f8-ac9b-88bd2a5138f6")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Add into BOM" "no"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "432caab9-a0e5-4f99-9115-7554048b6d42")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Origin Footprint" "TESTPOINT-TH_D0.5_0577-0-43-80-21-27-10-0"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "f7dc4497-c088-466e-939f-ed0b37ebe556")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2770,7 +2378,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "fabomatic-rev1.3:C0805"
+	(footprint "fabomatic:C0805"
 		(layer "F.Cu")
 		(uuid "2177868b-04c6-4226-9e69-72e814347cf9")
 		(at 153.815 134.285 90)
@@ -2822,55 +2430,7 @@
 				)
 			)
 		)
-		(property "JLC_3DModel_Q" "8c88e81f49c6409b980720ec8953afb6"
-			(at 0 0 90)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "b95d0207-5dc7-4ae1-a087-8384dfe1be67")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "JLC_3D_Size" "2 1.3"
-			(at 0 0 90)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "761c66e6-0cac-409a-85b2-f8d5390437ff")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "LCSC Part Name" "10uF ±10% 50V"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "267da876-e296-4100-8d1c-f0ac5cb991e0")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Origin Footprint" "C0805"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "290acc4c-8db5-4cad-857e-c3dc083798dc")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "muRata(村田)"
+		(property "Manufacturer" "muRata"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -2882,7 +2442,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "GRM21BR61H106KE43L"
+		(property "MPN" "GRM21BR61H106KE43L"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -2894,19 +2454,7 @@
 				)
 			)
 		)
-		(property "Supplier" "LCSC"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "2c8c9bf6-177b-4d0b-b5d7-0063c205cd4a")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier Part" "C440198"
+		(property "LCSC" "C440198"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -3163,7 +2711,6 @@
 			(size 1.41 1.35)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
-			(pinfunction "1_1")
 			(pintype "passive")
 			(uuid "dc5352b4-aa2f-4634-a282-f89601d9c3da")
 		)
@@ -3172,7 +2719,6 @@
 			(size 1.41 1.35)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "+3V3")
-			(pinfunction "2_2")
 			(pintype "passive")
 			(uuid "7304cb56-c1ad-4b7f-a51c-beec5ceb73b1")
 		)
@@ -3189,7 +2735,7 @@
 			)
 		)
 	)
-	(footprint "fabomatic-rev1.3:JUMPER"
+	(footprint "fabomatic:JUMPER"
 		(layer "F.Cu")
 		(uuid "2399e978-faa4-4ec4-9dc7-f8d76ed98857")
 		(at 178.453 86.533)
@@ -3339,7 +2885,7 @@
 			(size 0.000001 0.000001)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(D7-A)")
-			(pinfunction "1_1")
+			(pinfunction "A_1")
 			(pintype "passive")
 			(thermal_bridge_angle 90)
 			(options
@@ -3362,7 +2908,7 @@
 			(size 0.000001 0.000001)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "+5V")
-			(pinfunction "2_2")
+			(pinfunction "B_2")
 			(pintype "passive")
 			(thermal_bridge_angle 90)
 			(options
@@ -3382,7 +2928,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "fabomatic-rev1.3:footprint_662d"
+	(footprint "fabomatic:footprint_662d"
 		(layer "F.Cu")
 		(uuid "2ef4523b-60e5-4f31-b9b3-bb98dc1cbfb1")
 		(at 182.151 90.6015)
@@ -3434,7 +2980,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "0577-0-43-80-21-27-10-0"
+		(property "MPN" "0577-0-43-80-21-27-10-0"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -3446,59 +2992,11 @@
 				)
 			)
 		)
-		(property "Manufacturer" "null"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "0e4a38ad-0f71-42a9-a6b1-03aff7f1fdea")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier Part" "C2895400"
+		(property "LCSC" "C2895400"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "73db4bcd-13c1-432c-8836-82f97d19764f")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier" "LCSC"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "2f92108d-90ef-496e-83cd-1c1cbde4a6e1")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Add into BOM" "no"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "3afdc92d-e64c-4431-b6f6-7f14249c8fb8")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Origin Footprint" "TESTPOINT-TH_D0.5_0577-0-43-80-21-27-10-0"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "36c0de11-2da1-42cd-9aca-d9b04e9c96ca")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3616,7 +3114,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "fabomatic-rev1.3:R0805"
+	(footprint "fabomatic:R0805"
 		(layer "F.Cu")
 		(uuid "31518e56-27eb-4431-9e9a-656e28741179")
 		(at 178.199 95.804 180)
@@ -3668,55 +3166,7 @@
 				)
 			)
 		)
-		(property "JLC_3DModel_Q" "b83c7c5430874b8eb2319a65d9433429"
-			(at 0 0 180)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "0d361bed-7868-4f6c-9e64-c1494b999014")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "JLC_3D_Size" "2 1.3"
-			(at 0 0 180)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "cdac358b-80a3-45b0-bbf0-24fceb70523a")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "LCSC Part Name" "560Ω ±1% 125mW 厚膜电阻"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "6d54b8b0-b56c-4063-b387-308e9bfb0b8c")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Origin Footprint" "R0805"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "224ab13f-7997-4362-be57-348add6aa0a6")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL(厚声)"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -3728,7 +3178,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "0805W8F5600T5E"
+		(property "MPN" "0805W8F5600T5E"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -3740,19 +3190,7 @@
 				)
 			)
 		)
-		(property "Supplier" "LCSC"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "b0fe58a7-33b8-4273-81de-76f62b3d81ed")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier Part" "C28636"
+		(property "LCSC" "C28636"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -3965,7 +3403,6 @@
 			(size 1.1325 1.377)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(Q1-B)")
-			(pinfunction "1_1")
 			(pintype "passive")
 			(uuid "bf428c65-f22f-4749-930d-beeabc503211")
 		)
@@ -3974,7 +3411,6 @@
 			(size 1.1325 1.377)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/CMD")
-			(pinfunction "2_2")
 			(pintype "passive")
 			(uuid "db58e239-03b6-4ba0-a5b9-77c0fccdafd7")
 		)
@@ -3991,7 +3427,7 @@
 			)
 		)
 	)
-	(footprint "fabomatic-rev1.3:IND-SMD_L4.0-W4.0"
+	(footprint "fabomatic:IND-SMD_L4.0-W4.0"
 		(layer "F.Cu")
 		(uuid "42dc52ef-9162-4991-8a0f-b5b864030616")
 		(at 176.421 104.313)
@@ -4043,31 +3479,7 @@
 				)
 			)
 		)
-		(property "JLC_3DModel_Q" "eb765a5a931c40af9a8ef05b08821f35"
-			(at 0 0 0)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "a33f5b80-3189-433d-8d3a-c748e9494ab3")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "JLC_3D_Size" "4 4.02"
-			(at 0 0 0)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "bb3b3757-bac0-4006-b3d2-7f2cc64fb4bf")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer Part" "SWPA4030S100MT"
+		(property "MPN" "SWPA4030S100MT"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -4079,7 +3491,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Sunlord(顺络)"
+		(property "Manufacturer" "Sunlord"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -4091,35 +3503,11 @@
 				)
 			)
 		)
-		(property "Supplier Part" "C38117"
+		(property "LCSC" "C38117"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "df849406-67fb-41e1-bfc7-9d47115f09e1")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier" "LCSC"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "c82316b5-f462-4821-90e6-c48e66e4e7eb")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "LCSC Part Name" "10uH ±20% 2.4A"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "dd8122dd-3cb2-456e-ad51-ec8576b4fa6e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4328,7 +3716,7 @@
 			)
 		)
 	)
-	(footprint "fabomatic-rev1.3:footprint_662d"
+	(footprint "fabomatic:footprint_662d"
 		(layer "F.Cu")
 		(uuid "48c12743-d4ae-456e-bd9c-8b6180591236")
 		(at 153.0495 123.043)
@@ -4380,7 +3768,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "0577-0-43-80-21-27-10-0"
+		(property "MPN" "0577-0-43-80-21-27-10-0"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -4392,59 +3780,11 @@
 				)
 			)
 		)
-		(property "Manufacturer" "null"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "5ae58eb4-5ef9-4009-8c3b-b75042e67c60")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier Part" "C2895400"
+		(property "LCSC" "C2895400"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "70d83aaf-b191-4d63-b1d6-d6c351da3381")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier" "LCSC"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "30d981c0-72ae-47af-b75f-fd3c913fdc71")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Add into BOM" "no"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "3c739df2-ad0e-4ba3-804f-aa78884b0889")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Origin Footprint" "TESTPOINT-TH_D0.5_0577-0-43-80-21-27-10-0"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "2782e0f0-0324-4ee5-860b-dba6138063d3")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4562,7 +3902,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "fabomatic-rev1.3:JUMPER"
+	(footprint "fabomatic:JUMPER"
 		(layer "F.Cu")
 		(uuid "4e12fdbd-537f-45d4-af27-c86e40a39517")
 		(at 176.548 118.918)
@@ -4711,8 +4051,8 @@
 			(at -2.1335 0 180)
 			(size 0.000001 0.000001)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(D2-C)")
-			(pinfunction "1_1")
+			(net "Net-(D2-K)")
+			(pinfunction "A_1")
 			(pintype "passive")
 			(thermal_bridge_angle 90)
 			(options
@@ -4735,7 +4075,7 @@
 			(size 0.000001 0.000001)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "+5V")
-			(pinfunction "2_2")
+			(pinfunction "B_2")
 			(pintype "passive")
 			(thermal_bridge_angle 90)
 			(options
@@ -4755,7 +4095,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "fabomatic-rev1.3:SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR"
+	(footprint "fabomatic:SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR"
 		(layer "F.Cu")
 		(uuid "4f43b16d-a508-4b6e-8120-d4e9fdb24cbe")
 		(at 177.818 91.613 90)
@@ -4807,31 +4147,7 @@
 				)
 			)
 		)
-		(property "JLC_3DModel_Q" "62a57c6760504a01965db6419a6d07df"
-			(at 0 0 90)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "9ba21fb2-fea3-4f94-951a-0d4bfa651ec9")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "JLC_3D_Size" "2.5 2.9"
-			(at 0 0 90)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "888f85a5-5e5f-4a70-9118-d3bb7c041d9a")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer Part" "MMBT3906"
+		(property "MPN" "MMBT3906"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -4843,47 +4159,11 @@
 				)
 			)
 		)
-		(property "Manufacturer" "宏迦橙"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "315bb097-539b-475f-83f7-f9e5ef0a7541")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier Part" "C7420354"
+		(property "LCSC" "C7420354"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "bdda49a4-44f7-408d-9e5c-6fea5906ffa4")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier" "LCSC"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "8a0249a5-2a81-41f3-a723-7ef1b4049755")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "LCSC Part Name" "耐压:40V 电流:200mA PNP"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "8a525fcc-0fd3-4cd6-9ec5-da437a40ab32")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5116,7 +4396,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(Q1-B)")
 			(pinfunction "B_1")
-			(pintype "passive")
+			(pintype "input")
 			(uuid "08fb4f2a-1673-463f-8057-5bb69b355156")
 		)
 		(pad "2" smd rect
@@ -5132,7 +4412,7 @@
 			(at -1 0 90)
 			(size 1.25 0.7)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(D1-C)")
+			(net "Net-(D1-K)")
 			(pinfunction "C_3")
 			(pintype "passive")
 			(uuid "f93a8989-0697-4646-884c-182ccdb64555")
@@ -5150,7 +4430,7 @@
 			)
 		)
 	)
-	(footprint "fabomatic-rev1.3:footprint_662d"
+	(footprint "fabomatic:footprint_662d"
 		(layer "F.Cu")
 		(uuid "4f9909d3-3682-4565-a34a-153faa35521b")
 		(at 171.154 132.2055)
@@ -5202,7 +4482,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "0577-0-43-80-21-27-10-0"
+		(property "MPN" "0577-0-43-80-21-27-10-0"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -5214,59 +4494,11 @@
 				)
 			)
 		)
-		(property "Manufacturer" "null"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "a64f98d8-c7c5-48ce-a111-ed2daaa51237")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier Part" "C2895400"
+		(property "LCSC" "C2895400"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "fc18a374-36a4-4d69-8ab2-8d168bdd4ed4")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier" "LCSC"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "a69a92e2-2e27-40b1-bc90-53f123f08e07")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Add into BOM" "no"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "96db0dbf-6124-4620-b269-0f15bb864aec")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Origin Footprint" "TESTPOINT-TH_D0.5_0577-0-43-80-21-27-10-0"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "3c365371-4e50-4198-bd13-443101560633")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5384,7 +4616,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "fabomatic-rev1.3:SMA_L4.3-W2.6-LS5.2-RD"
+	(footprint "fabomatic:SMA_L4.3-W2.6-LS5.2-RD"
 		(layer "F.Cu")
 		(uuid "562e83b3-2ccc-4198-bf96-15e5ef47b1d8")
 		(at 118.255 109.52 180)
@@ -5436,31 +4668,7 @@
 				)
 			)
 		)
-		(property "JLC_3DModel_Q" "ca9b983ab8fe417aa374cc07649c4901"
-			(at 0 0 180)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "ccc56ef1-201c-455f-bf65-5c132bafce38")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "JLC_3D_Size" "4.7 2.6"
-			(at 0 0 180)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "18f7aa31-fb00-4d61-be68-7736115f5496")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer Part" "SS34"
+		(property "MPN" "SS34"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -5484,35 +4692,11 @@
 				)
 			)
 		)
-		(property "Supplier Part" "C8678"
+		(property "LCSC" "C8678"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "d8ef74ed-2e46-484c-ad5f-7992a7d35dfb")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier" "LCSC"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "8b58183d-2957-4113-9921-051435c961ea")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "LCSC Part Name" "电压:40V 电流:3A"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "550baa72-06f2-42ef-97d9-24dd2d9fe1a7")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5771,7 +4955,7 @@
 			)
 		)
 	)
-	(footprint "fabomatic-rev1.3:C0805"
+	(footprint "fabomatic:C0805"
 		(layer "F.Cu")
 		(uuid "5770a2d4-fa9b-470e-8235-9e124ad5e89d")
 		(at 156.482 105.456 90)
@@ -5823,55 +5007,7 @@
 				)
 			)
 		)
-		(property "JLC_3DModel_Q" "8c88e81f49c6409b980720ec8953afb6"
-			(at 0 0 90)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "b95d0207-5dc7-4ae1-a087-8384dfe1be67")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "JLC_3D_Size" "2 1.3"
-			(at 0 0 90)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "761c66e6-0cac-409a-85b2-f8d5390437ff")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "LCSC Part Name" "10uF ±10% 50V"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "1d72e22c-4059-40fe-a4c7-0d66a7a16f85")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Origin Footprint" "C0805"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "8c06adfb-fd2b-4d60-bd80-ce16f4ce30bb")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "muRata(村田)"
+		(property "Manufacturer" "muRata"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -5883,7 +5019,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "GRM21BR61H106KE43L"
+		(property "MPN" "GRM21BR61H106KE43L"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -5895,19 +5031,7 @@
 				)
 			)
 		)
-		(property "Supplier" "LCSC"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "5b4c63db-cffb-4a45-8a7b-fabf14ba83e4")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier Part" "C440198"
+		(property "LCSC" "C440198"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -6164,7 +5288,6 @@
 			(size 1.41 1.35)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
-			(pinfunction "1_1")
 			(pintype "passive")
 			(uuid "4d1f7e26-946e-4b21-a972-8fecbcc9b0d7")
 		)
@@ -6173,7 +5296,6 @@
 			(size 1.41 1.35)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "+3V3")
-			(pinfunction "2_2")
 			(pintype "passive")
 			(uuid "90b8c038-4e75-40c8-8d13-6caa53c84291")
 		)
@@ -6190,7 +5312,7 @@
 			)
 		)
 	)
-	(footprint "fabomatic-rev1.3:JUMPER"
+	(footprint "fabomatic:JUMPER"
 		(layer "F.Cu")
 		(uuid "595fec79-4c78-4f71-b28e-7a3f2b8c2a2b")
 		(at 185.946 76.373 90)
@@ -6339,8 +5461,8 @@
 			(at -2.1335 0 270)
 			(size 0.000001 0.000001)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(J2-Pad3)")
-			(pinfunction "1_1")
+			(net "Net-(J2-Pin_3)")
+			(pinfunction "A_1")
 			(pintype "passive")
 			(thermal_bridge_angle 90)
 			(options
@@ -6363,7 +5485,7 @@
 			(size 0.000001 0.000001)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/SPARE3")
-			(pinfunction "2_2")
+			(pinfunction "B_2")
 			(pintype "passive")
 			(thermal_bridge_angle 90)
 			(options
@@ -6383,7 +5505,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "fabomatic-rev1.3:C0603"
+	(footprint "fabomatic:C0603"
 		(layer "F.Cu")
 		(uuid "5993e24c-6070-46af-8f09-966bba5b40b4")
 		(at 172.23 112.314 90)
@@ -6435,31 +5557,7 @@
 				)
 			)
 		)
-		(property "JLC_3DModel_Q" "624118aa3cc7497086c383c2d72e0852"
-			(at 0 0 90)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "0646cde9-5bc0-4320-86c5-4e486f739e36")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "JLC_3D_Size" "1.6 0.8"
-			(at 0 0 90)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "06db1e12-d717-498f-be1a-ce6c5d5c948e")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer Part" "CC0603KRX7R9BB104"
+		(property "MPN" "CC0603KRX7R9BB104"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -6471,7 +5569,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO(国巨)"
+		(property "Manufacturer" "YAGEO"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -6483,35 +5581,11 @@
 				)
 			)
 		)
-		(property "Supplier Part" "C14663"
+		(property "LCSC" "C14663"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "e4ddb79c-80e1-449f-a685-24bba06e5c7a")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier" "LCSC"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "dc20b5df-059c-493d-9628-9e45ffd5b851")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "LCSC Part Name" "100nF ±10% 50V"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "7dd515bb-3329-4f39-bb0e-9ed21eaf704f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6749,7 +5823,6 @@
 			(size 0.8 0.9)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
-			(pinfunction "1_1")
 			(pintype "passive")
 			(uuid "ec187ba1-0f33-4de1-9180-374dc973d89f")
 		)
@@ -6758,7 +5831,6 @@
 			(size 0.8 0.9)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/POW+")
-			(pinfunction "2_2")
 			(pintype "passive")
 			(uuid "32ee8a1b-a254-475a-bf21-11cdfce89c8c")
 		)
@@ -6775,7 +5847,7 @@
 			)
 		)
 	)
-	(footprint "fabomatic-rev1.3:CAP-SMD_BD6.3-L6.6-W6.6-FD"
+	(footprint "fabomatic:CAP-SMD_BD6.3-L6.6-W6.6-FD"
 		(layer "F.Cu")
 		(uuid "5c597edc-ee25-4297-839e-a42fe81de32d")
 		(at 167.658 108.377 -90)
@@ -6827,31 +5899,7 @@
 				)
 			)
 		)
-		(property "JLC_3DModel_Q" "344012e5740642d7a5fd19e3d7e88668"
-			(at 0 0 270)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "2d0c8e1b-2c39-44c0-861f-1ac6900ffb37")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "JLC_3D_Size" "7.8 6.6"
-			(at 0 0 270)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "70fb66f3-8588-4202-b98f-dbc35ffc17bd")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer Part" "RVT22UF50V67RV0028"
+		(property "MPN" "RVT22UF50V67RV0028"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -6863,7 +5911,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "KNSCHA(科尼盛)"
+		(property "Manufacturer" "KNSCHA"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -6875,35 +5923,11 @@
 				)
 			)
 		)
-		(property "Supplier Part" "C2836438"
+		(property "LCSC" "C2836438"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "2c54dd1e-8274-45b3-8c7e-b691f7a9c720")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier" "LCSC"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "9c57ef3e-0b77-4924-9469-a1d3c4acc0bc")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "LCSC Part Name" "22uF ±20% 50V"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "fe7cc320-64ae-460a-abcb-7ab487418fb5")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7198,7 +6222,6 @@
 			(size 3.5 1.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/POW+")
-			(pinfunction "1_1")
 			(pintype "passive")
 			(uuid "7cb9a56a-ba10-46ce-87df-46c0175e4f15")
 		)
@@ -7207,7 +6230,6 @@
 			(size 3.5 1.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
-			(pinfunction "2_2")
 			(pintype "passive")
 			(uuid "c7207b80-6e25-44a0-8b26-12e7acc930d1")
 		)
@@ -7224,7 +6246,7 @@
 			)
 		)
 	)
-	(footprint "fabomatic-rev1.3:footprint_662d"
+	(footprint "fabomatic:footprint_662d"
 		(layer "F.Cu")
 		(uuid "6808ce10-e360-4946-9d7e-04cd87187049")
 		(at 153.0495 127.294)
@@ -7276,7 +6298,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "0577-0-43-80-21-27-10-0"
+		(property "MPN" "0577-0-43-80-21-27-10-0"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -7288,59 +6310,11 @@
 				)
 			)
 		)
-		(property "Manufacturer" "null"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "926741a6-2fea-4da9-af7b-9c82eea006cf")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier Part" "C2895400"
+		(property "LCSC" "C2895400"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "8ceb4b23-0b8c-4df7-a70e-365101c86633")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier" "LCSC"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "f21c8ed9-5ef8-48f1-91c5-59a276eba8b8")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Add into BOM" "no"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "e5496b54-7f48-402c-8722-292b6dc14140")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Origin Footprint" "TESTPOINT-TH_D0.5_0577-0-43-80-21-27-10-0"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "ef614e0f-ccbc-447b-ab64-e8e81ecb349b")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7458,7 +6432,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "fabomatic-rev1.3:R0805"
+	(footprint "fabomatic:R0805"
 		(layer "F.Cu")
 		(uuid "6a24b214-92ec-433e-9428-855b729634fd")
 		(at 154.196 100.503 180)
@@ -7510,55 +6484,7 @@
 				)
 			)
 		)
-		(property "JLC_3DModel_Q" "b83c7c5430874b8eb2319a65d9433429"
-			(at 0 0 180)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "0d361bed-7868-4f6c-9e64-c1494b999014")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "JLC_3D_Size" "2 1.3"
-			(at 0 0 180)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "cdac358b-80a3-45b0-bbf0-24fceb70523a")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "LCSC Part Name" "100kΩ ±1% 125mW 厚膜电阻"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "e30dbfe4-52a6-4ca3-8af2-04bf5b00fcd1")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Origin Footprint" "R0805"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "d4b42945-152c-4041-b075-15e063afca3c")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL(厚声)"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -7570,7 +6496,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "0805W8F1003T5E"
+		(property "MPN" "0805W8F1003T5E"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -7582,19 +6508,7 @@
 				)
 			)
 		)
-		(property "Supplier" "LCSC"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "6dd3be61-eb1b-469a-9892-fba38790c52f")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier Part" "C149504"
+		(property "LCSC" "C149504"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -7807,7 +6721,6 @@
 			(size 1.1325 1.377)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
-			(pinfunction "1_1")
 			(pintype "passive")
 			(uuid "77a816c2-f42c-437e-90b1-924c43b0af07")
 		)
@@ -7816,7 +6729,6 @@
 			(size 1.1325 1.377)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "+5V")
-			(pinfunction "2_2")
 			(pintype "passive")
 			(uuid "7ca16a4b-6b87-4146-ae9a-313e5461f33b")
 		)
@@ -7833,7 +6745,7 @@
 			)
 		)
 	)
-	(footprint "fabomatic-rev1.3:CONN-TH_4P-P5.00_DB103-5.0-4P-GN-S"
+	(footprint "fabomatic:CONN-TH_4P-P5.00_DB103-5.0-4P-GN-S"
 		(layer "F.Cu")
 		(uuid "6ade94a9-5578-49ef-aefd-b3df18e9a89b")
 		(at 123.97 79.167 -90)
@@ -7885,31 +6797,7 @@
 				)
 			)
 		)
-		(property "JLC_3DModel_Q" "4b1849c9632c4c189ea47f17c120cafb"
-			(at 0 0 270)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "fb95956b-9f73-4a3a-aaaa-e314c27fb9e7")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "JLC_3D_Size" "20.6 13.8225"
-			(at 0 0 270)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "cf81d96a-ef94-4432-9f75-49fb7224155a")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer Part" "DB103-5.0-4P-GN-S"
+		(property "MPN" "DB103-5.0-4P-GN-S"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -7921,7 +6809,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "DORABO(地博电气)"
+		(property "Manufacturer" "DORABO"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -7933,35 +6821,11 @@
 				)
 			)
 		)
-		(property "Supplier Part" "C430585"
+		(property "LCSC" "C430585"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "10723280-ae71-4759-b6f3-5e92f4ebbdd7")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier" "LCSC"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "38dc8fdf-28e9-42d4-92d5-69fe875cba61")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "LCSC Part Name" "5mm 1x4P 排数:1 每排P数:4 直插"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "9bcb27d0-d202-41fa-bc3e-89edd8b20065")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8208,7 +7072,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/OUT_NO")
-			(pinfunction "1_1")
+			(pinfunction "Pin_1_1")
 			(pintype "passive")
 			(thermal_bridge_angle 90)
 			(uuid "97b658d3-300d-43f1-b298-29ee519b631c")
@@ -8220,7 +7084,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/OUT_COMMON")
-			(pinfunction "2_2")
+			(pinfunction "Pin_2_2")
 			(pintype "passive")
 			(thermal_bridge_angle 90)
 			(uuid "00f503ff-f696-427a-b63b-bdb87af23f54")
@@ -8232,7 +7096,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/OUT_COMMON")
-			(pinfunction "3_3")
+			(pinfunction "Pin_3_3")
 			(pintype "passive")
 			(thermal_bridge_angle 90)
 			(uuid "e0206a04-4cc1-4cb7-b8ca-f7bcaf0b2f22")
@@ -8244,7 +7108,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/OUT_NC")
-			(pinfunction "4_4")
+			(pinfunction "Pin_4_4")
 			(pintype "passive")
 			(thermal_bridge_angle 90)
 			(uuid "be20b55d-0a90-4cab-a3a7-0974fd768f29")
@@ -8262,7 +7126,7 @@
 			)
 		)
 	)
-	(footprint "fabomatic-rev1.3:CONN-TH_4P-P5.00_DB103-5.0-4P-GN-S"
+	(footprint "fabomatic:CONN-TH_4P-P5.00_DB103-5.0-4P-GN-S"
 		(layer "F.Cu")
 		(uuid "6c6a52c6-eff0-45a9-955d-2c9f49cd8b0d")
 		(at 166.515 79.04 -90)
@@ -8314,31 +7178,7 @@
 				)
 			)
 		)
-		(property "JLC_3DModel_Q" "4b1849c9632c4c189ea47f17c120cafb"
-			(at 0 0 270)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "fb95956b-9f73-4a3a-aaaa-e314c27fb9e7")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "JLC_3D_Size" "20.6 13.8225"
-			(at 0 0 270)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "cf81d96a-ef94-4432-9f75-49fb7224155a")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer Part" "DB103-5.0-4P-GN-S"
+		(property "MPN" "DB103-5.0-4P-GN-S"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -8350,7 +7190,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "DORABO(地博电气)"
+		(property "Manufacturer" "DORABO"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -8362,35 +7202,11 @@
 				)
 			)
 		)
-		(property "Supplier Part" "C430585"
+		(property "LCSC" "C430585"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "9c13ce58-7586-45f5-ba2f-2e8506149351")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier" "LCSC"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "e281e5a2-b0ee-4e99-bfaf-90c6af738da6")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "LCSC Part Name" "5mm 1x4P 排数:1 每排P数:4 直插"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "54624937-6d94-4e9e-aa92-05ad39fffe9f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8637,7 +7453,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
-			(pinfunction "1_1")
+			(pinfunction "Pin_1_1")
 			(pintype "passive")
 			(thermal_bridge_angle 90)
 			(uuid "d04b9610-b2fb-418c-90c3-9075d695f6ad")
@@ -8649,7 +7465,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "Net-(D8-A)")
-			(pinfunction "2_2")
+			(pinfunction "Pin_2_2")
 			(pintype "passive")
 			(thermal_bridge_angle 90)
 			(uuid "4ff65a5c-e0eb-4048-b241-46d10fe4b3d9")
@@ -8660,8 +7476,8 @@
 			(drill 1.7)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "Net-(J2-Pad3)")
-			(pinfunction "3_3")
+			(net "Net-(J2-Pin_3)")
+			(pinfunction "Pin_3_3")
 			(pintype "passive")
 			(thermal_bridge_angle 90)
 			(uuid "ea0fe9b9-78eb-4102-8a81-facf740bbc14")
@@ -8673,7 +7489,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "Net-(D7-A)")
-			(pinfunction "4_4")
+			(pinfunction "Pin_4_4")
 			(pintype "passive")
 			(thermal_bridge_angle 90)
 			(uuid "a90125f2-c800-4adf-9d0b-b0e9fa5d71ec")
@@ -8691,7 +7507,7 @@
 			)
 		)
 	)
-	(footprint "fabomatic-rev1.3:R0603"
+	(footprint "fabomatic:R0603"
 		(layer "F.Cu")
 		(uuid "6e37c918-bebd-4918-8871-ecb90d83a567")
 		(at 189.756 81.199)
@@ -8743,31 +7559,7 @@
 				)
 			)
 		)
-		(property "JLC_3DModel_Q" "6bd5cd867e9542ebae21caaf5d2d4c4d"
-			(at 0 0 0)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "d1183556-4a46-4688-928b-a4790924671e")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "JLC_3D_Size" "0.81 1.62"
-			(at 0 0 0)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "039db255-8cba-4a00-bc2f-db7c3f9242f5")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer Part" "0603WAF1003T5E"
+		(property "MPN" "0603WAF1003T5E"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -8779,7 +7571,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(厚声)"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -8791,35 +7583,11 @@
 				)
 			)
 		)
-		(property "Supplier Part" "C25803"
+		(property "LCSC" "C25803"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "9da4d740-9edf-40b3-b262-a54bfb47d4e0")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier" "LCSC"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "514b9614-9fcf-4c9f-832f-270cff360573")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "LCSC Part Name" "100kΩ ±1% 100mW 厚膜电阻"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "f448c1ef-6da6-4d7b-bea2-e343c2059ee6")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9028,7 +7796,6 @@
 			(size 0.8065 0.864)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(R14-Pad1)")
-			(pinfunction "1_1")
 			(pintype "passive")
 			(uuid "431f2982-c41d-4773-9128-9c901c0c94a4")
 		)
@@ -9037,7 +7804,6 @@
 			(size 0.8065 0.864)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/SPARE3")
-			(pinfunction "2_2")
 			(pintype "passive")
 			(uuid "cc2fd7fa-933b-486c-8f22-b0a0e381d5b6")
 		)
@@ -9054,7 +7820,7 @@
 			)
 		)
 	)
-	(footprint "fabomatic-rev1.3:R0805"
+	(footprint "fabomatic:R0805"
 		(layer "F.Cu")
 		(uuid "6f0a2745-3c2c-4cb6-8e03-b3f1eaa8af7b")
 		(at 169.436 139.746)
@@ -9106,55 +7872,7 @@
 				)
 			)
 		)
-		(property "JLC_3DModel_Q" "b83c7c5430874b8eb2319a65d9433429"
-			(at 0 0 0)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "0d361bed-7868-4f6c-9e64-c1494b999014")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "JLC_3D_Size" "2 1.3"
-			(at 0 0 0)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "cdac358b-80a3-45b0-bbf0-24fceb70523a")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "LCSC Part Name" "10kΩ ±1% 125mW 厚膜电阻"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "3968d8f5-3285-4d1e-8909-e8b9265b43aa")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Origin Footprint" "R0603"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "14a139a3-9360-4be8-9a96-5c20174166f1")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL(厚声)"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -9166,7 +7884,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "0805W8F1002T5E"
+		(property "MPN" "0805W8F1002T5E"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -9178,19 +7896,7 @@
 				)
 			)
 		)
-		(property "Supplier" "LCSC"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "b69f41a7-7b67-4bb8-b3ca-25da312a6989")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier Part" "C17414"
+		(property "LCSC" "C17414"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -9403,7 +8109,6 @@
 			(size 1.1325 1.377)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/MCU_RESET")
-			(pinfunction "1_1")
 			(pintype "passive")
 			(uuid "8b55e649-eee1-4bc0-8840-4cdb10c27452")
 		)
@@ -9412,7 +8117,6 @@
 			(size 1.1325 1.377)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "+3V3")
-			(pinfunction "2_2")
 			(pintype "passive")
 			(uuid "dd44af5b-c7db-4481-9430-66263cff7b58")
 		)
@@ -9429,7 +8133,7 @@
 			)
 		)
 	)
-	(footprint "fabomatic-rev1.3:footprint_662d"
+	(footprint "fabomatic:footprint_662d"
 		(layer "F.Cu")
 		(uuid "7b782e3d-cf54-466f-b589-dfd5a0033575")
 		(at 137.753 100.4555)
@@ -9481,7 +8185,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "0577-0-43-80-21-27-10-0"
+		(property "MPN" "0577-0-43-80-21-27-10-0"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -9493,59 +8197,11 @@
 				)
 			)
 		)
-		(property "Manufacturer" "null"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "325260b0-e9e0-4872-95af-390b636bf421")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier Part" "C2895400"
+		(property "LCSC" "C2895400"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "4a6be99f-0023-40cf-9366-a5c4341220b8")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier" "LCSC"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "3da4afa3-41bd-49c8-bd50-207407389a8c")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Add into BOM" "no"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "51fe247f-95aa-4747-a3a1-68a8dd7ae354")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Origin Footprint" "TESTPOINT-TH_D0.5_0577-0-43-80-21-27-10-0"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "9cec74b2-c4c5-4f39-86a9-d6390f43da69")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9663,7 +8319,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "fabomatic-rev1.3:SOD-123F_L2.8-W1.8-LS3.7-RD"
+	(footprint "fabomatic:SOD-123F_L2.8-W1.8-LS3.7-RD"
 		(layer "F.Cu")
 		(uuid "800a0234-64ab-4912-b6c5-9d99cdb33fe6")
 		(at 148.608 66.213 180)
@@ -9715,54 +8371,6 @@
 				)
 			)
 		)
-		(property "JLC_3DModel_Q" "858e95e7ed44456bb25fc1e35e1d1bc8"
-			(at 0 0 180)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "f03ee428-9d90-4487-b376-21a09c0224bb")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "JLC_3D_Size" "3.7 1.8"
-			(at 0 0 180)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "99f14169-84f9-4955-8644-c8c5e409664c")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "LCSC Part Name" "电压:1kV 电流:1A"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "281a5eca-741a-41ea-a079-b74f78f5d4ab")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Origin Footprint" "SOD-123F_L2.8-W1.8-LS3.7-RD"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "d60e19f6-f5e0-496e-9168-47ea5ccc2c18")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "Manufacturer" "MDD"
 			(at 0 0 0)
 			(layer "F.SilkS")
@@ -9775,7 +8383,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "SM4007PL"
+		(property "MPN" "SM4007PL"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -9787,19 +8395,7 @@
 				)
 			)
 		)
-		(property "Supplier" "LCSC"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "2781662b-c7e8-4825-b90b-084096704633")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier Part" "C64898"
+		(property "LCSC" "C64898"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -10031,8 +8627,8 @@
 			(at -1.55 0 180)
 			(size 1 1.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(D1-C)")
-			(pinfunction "C_1")
+			(net "Net-(D1-K)")
+			(pinfunction "K_1")
 			(pintype "passive")
 			(uuid "cd223d33-7816-408a-8a68-1d1a74f76314")
 		)
@@ -10058,7 +8654,7 @@
 			)
 		)
 	)
-	(footprint "fabomatic-rev1.3:SMA_L4.3-W2.6-LS5.2-RD"
+	(footprint "fabomatic:SMA_L4.3-W2.6-LS5.2-RD"
 		(layer "F.Cu")
 		(uuid "80c6976a-f89a-4f1b-ae4d-dde2f4a807aa")
 		(at 177.056 83.612 180)
@@ -10110,31 +8706,7 @@
 				)
 			)
 		)
-		(property "JLC_3DModel_Q" "ca9b983ab8fe417aa374cc07649c4901"
-			(at 0 0 180)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "ccc56ef1-201c-455f-bf65-5c132bafce38")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "JLC_3D_Size" "4.7 2.6"
-			(at 0 0 180)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "18f7aa31-fb00-4d61-be68-7736115f5496")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer Part" "SS34"
+		(property "MPN" "SS34"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -10158,35 +8730,11 @@
 				)
 			)
 		)
-		(property "Supplier Part" "C8678"
+		(property "LCSC" "C8678"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "a9c463d9-62ff-409a-9551-83d3f9c62fdf")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier" "LCSC"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "5697de52-efa0-4a54-87dd-e923477b54c5")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "LCSC Part Name" "电压:40V 电流:3A"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "06e36230-2ed2-4568-8e7b-9e459a05befb")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10445,7 +8993,7 @@
 			)
 		)
 	)
-	(footprint "fabomatic-rev1.3:footprint_662d"
+	(footprint "fabomatic:footprint_662d"
 		(layer "F.Cu")
 		(uuid "8190c8e7-efc3-42bd-9ba1-2fb11bb4476c")
 		(at 164.498 102.0315)
@@ -10497,7 +9045,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "0577-0-43-80-21-27-10-0"
+		(property "MPN" "0577-0-43-80-21-27-10-0"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -10509,59 +9057,11 @@
 				)
 			)
 		)
-		(property "Manufacturer" "null"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "22d79071-2ab2-4ea4-8775-ca74a4e52608")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier Part" "C2895400"
+		(property "LCSC" "C2895400"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "971b74fc-ad7f-4b5f-b43f-b4f68b482c13")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier" "LCSC"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "895de669-783c-49c5-b2e5-8dfff0d4c82a")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Add into BOM" "no"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "8286ed12-773f-494d-b7c9-0d8e6426fa41")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Origin Footprint" "TESTPOINT-TH_D0.5_0577-0-43-80-21-27-10-0"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "504d8b7c-a4fb-47b7-8d2b-3e25c996cf0b")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10679,7 +9179,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "fabomatic-rev1.3:C0805"
+	(footprint "fabomatic:C0805"
 		(layer "F.Cu")
 		(uuid "82fd5d6f-71d6-481e-8331-cf7fe50b1c72")
 		(at 151.021 134.285 90)
@@ -10731,55 +9231,7 @@
 				)
 			)
 		)
-		(property "JLC_3DModel_Q" "8c88e81f49c6409b980720ec8953afb6"
-			(at 0 0 90)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "b95d0207-5dc7-4ae1-a087-8384dfe1be67")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "JLC_3D_Size" "2 1.3"
-			(at 0 0 90)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "761c66e6-0cac-409a-85b2-f8d5390437ff")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "LCSC Part Name" "100nF ±10% 100V"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "d35ce9c0-71bc-4c2b-9025-250546e29f10")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Origin Footprint" "C0805"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "85265586-5545-4506-9eed-0395b3bf6eee")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "SAMSUNG(三星)"
+		(property "Manufacturer" "SAMSUNG"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -10791,7 +9243,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "CL21B104KCFNNNE"
+		(property "MPN" "CL21B104KCFNNNE"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -10803,19 +9255,7 @@
 				)
 			)
 		)
-		(property "Supplier" "LCSC"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "94436381-1fdc-4346-87a2-f7f23f7b3126")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier Part" "C28233"
+		(property "LCSC" "C28233"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -11072,7 +9512,6 @@
 			(size 1.41 1.35)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
-			(pinfunction "1_1")
 			(pintype "passive")
 			(uuid "14328466-c6df-4af7-8830-dedd14e2044b")
 		)
@@ -11081,7 +9520,6 @@
 			(size 1.41 1.35)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "+3V3")
-			(pinfunction "2_2")
 			(pintype "passive")
 			(uuid "2a326b42-1113-4b4f-9365-bd322192e319")
 		)
@@ -11098,7 +9536,7 @@
 			)
 		)
 	)
-	(footprint "fabomatic-rev1.3:SMA_L4.3-W2.6-LS5.2-RD"
+	(footprint "fabomatic:SMA_L4.3-W2.6-LS5.2-RD"
 		(layer "F.Cu")
 		(uuid "8a6e3b74-e84b-4843-9f3e-245ee46422b3")
 		(at 163.848 94.661 90)
@@ -11150,31 +9588,7 @@
 				)
 			)
 		)
-		(property "JLC_3DModel_Q" "ca9b983ab8fe417aa374cc07649c4901"
-			(at 0 0 90)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "ccc56ef1-201c-455f-bf65-5c132bafce38")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "JLC_3D_Size" "4.7 2.6"
-			(at 0 0 90)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "18f7aa31-fb00-4d61-be68-7736115f5496")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer Part" "SS34"
+		(property "MPN" "SS34"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -11198,35 +9612,11 @@
 				)
 			)
 		)
-		(property "Supplier Part" "C8678"
+		(property "LCSC" "C8678"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "4de08d88-4a87-4ab5-93ec-0552d8c02775")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier" "LCSC"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "fd916ea8-17b0-42c2-82ee-77d60fb16e0e")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "LCSC Part Name" "电压:40V 电流:3A"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "a2ac8e0f-ed95-409f-a935-98b7e7f61483")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11485,7 +9875,7 @@
 			)
 		)
 	)
-	(footprint "fabomatic-rev1.3:C0805"
+	(footprint "fabomatic:C0805"
 		(layer "F.Cu")
 		(uuid "8cac6fde-8e5f-4b0e-b593-83c67901597b")
 		(at 159.276 105.583 90)
@@ -11537,55 +9927,7 @@
 				)
 			)
 		)
-		(property "JLC_3DModel_Q" "8c88e81f49c6409b980720ec8953afb6"
-			(at 0 0 90)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "b95d0207-5dc7-4ae1-a087-8384dfe1be67")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "JLC_3D_Size" "2 1.3"
-			(at 0 0 90)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "761c66e6-0cac-409a-85b2-f8d5390437ff")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "LCSC Part Name" "100nF ±10% 100V"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "8a5fa292-9bd5-4414-b8b2-901b6363e17f")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Origin Footprint" "C0805"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "93f353ab-5609-436c-8063-d54164a430cb")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "SAMSUNG(三星)"
+		(property "Manufacturer" "SAMSUNG"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -11597,7 +9939,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "CL21B104KCFNNNE"
+		(property "MPN" "CL21B104KCFNNNE"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -11609,19 +9951,7 @@
 				)
 			)
 		)
-		(property "Supplier" "LCSC"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "7bb2e330-eb61-4a63-ba56-bbc98f8d5804")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier Part" "C28233"
+		(property "LCSC" "C28233"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -11878,7 +10208,6 @@
 			(size 1.41 1.35)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
-			(pinfunction "1_1")
 			(pintype "passive")
 			(uuid "dccb0d51-42d4-4ae9-955e-9440daacfc82")
 		)
@@ -11887,7 +10216,6 @@
 			(size 1.41 1.35)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "+3V3")
-			(pinfunction "2_2")
 			(pintype "passive")
 			(uuid "03e9cb74-d4f7-475f-87f3-6bed761d91a0")
 		)
@@ -11904,7 +10232,7 @@
 			)
 		)
 	)
-	(footprint "fabomatic-rev1.3:USB-3.1-SMD_U262-161N-4BVC11"
+	(footprint "fabomatic:USB-3.1-SMD_U262-161N-4BVC11"
 		(layer "F.Cu")
 		(uuid "936cfe3d-bf6c-44ae-9531-42562cca788f")
 		(at 113.683 101.392 -90)
@@ -11944,7 +10272,7 @@
 				)
 			)
 		)
-		(property "Description" "Connector Type:Type-C Standard:USB 3.1 Gender:Female Number of Ports:1 Number of Contacts:16P Mounting Style:卧贴 Current Rating - Power (Max):3A Contact Material:Copper Alloy Contact Plating:Gold Operating Temperature Range:-40°C~+85°C Operating Temperature"
+		(property "Description" "Connector Type:Type-C Standard:USB 3.1 Gender:Female Number of Ports:1 Number of Contacts:16P Mounting Style:horizontal SMD Current Rating - Power (Max):3A Contact Material:Copper Alloy Contact Plating:Gold Operating Temperature Range:-40°C~+85°C Operating Temperature"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -11956,31 +10284,7 @@
 				)
 			)
 		)
-		(property "JLC_3DModel_Q" "fc1ece5c1cbc406a893694b19964bac8"
-			(at 0 0 270)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "716ca1f8-1932-445d-8b37-9a3e990c9e07")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "JLC_3D_Size" "8.94 7.9"
-			(at 0 0 270)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "b5f00ebd-70af-4242-a7d2-15ec34ba307f")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer Part" "U262-161N-4BVC11"
+		(property "MPN" "U262-161N-4BVC11"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -11992,7 +10296,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "XKB Connectivity(中国星坤)"
+		(property "Manufacturer" "XKB Connectivity"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -12004,35 +10308,11 @@
 				)
 			)
 		)
-		(property "Supplier Part" "C319148"
+		(property "LCSC" "C319148"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "1a56c03f-f6f6-4426-a5a0-241e23bbf9f5")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier" "LCSC"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "191f6b27-10d6-4b39-a3ab-49c70da4b0d3")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "LCSC Part Name" "Type-C 母 卧贴"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "999c95cc-bb30-4b86-b012-db7fe451a0ac")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12740,7 +11020,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(J1-CC1)")
 			(pinfunction "CC1_A5")
-			(pintype "passive")
+			(pintype "bidirectional")
 			(uuid "06651905-9404-415c-ac39-4fb5fcc8d7bc")
 		)
 		(pad "A6" smd rect
@@ -12749,7 +11029,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/Connectors/DP")
 			(pinfunction "DP1_A6")
-			(pintype "passive")
+			(pintype "bidirectional")
 			(uuid "416331e8-ac4f-430a-a9f0-7ff71d3a07d6")
 		)
 		(pad "A7" smd rect
@@ -12758,7 +11038,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/Connectors/DN")
 			(pinfunction "DN1_A7")
-			(pintype "passive")
+			(pintype "bidirectional")
 			(uuid "e3a0e7c9-2b3c-42f8-81cc-0c94b5e5c494")
 		)
 		(pad "A8" smd rect
@@ -12767,7 +11047,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "unconnected-(J1-SBU1-PadA8)")
 			(pinfunction "SBU1_A8")
-			(pintype "passive+no_connect")
+			(pintype "bidirectional")
 			(uuid "e9eb88ed-c68b-41eb-b4cc-eca50c3c35a5")
 		)
 		(pad "B1A12" smd rect
@@ -12794,7 +11074,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(J1-CC2)")
 			(pinfunction "CC2_B5")
-			(pintype "passive")
+			(pintype "bidirectional")
 			(uuid "90bd1ce0-0b4b-4cd1-8850-52459a3df604")
 		)
 		(pad "B6" smd rect
@@ -12803,7 +11083,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/Connectors/DP")
 			(pinfunction "DP2_B6")
-			(pintype "passive")
+			(pintype "bidirectional")
 			(uuid "d3bc2d8c-e3cb-4fec-9e32-2af2af2cd4e8")
 		)
 		(pad "B7" smd rect
@@ -12812,7 +11092,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/Connectors/DN")
 			(pinfunction "DN2_B7")
-			(pintype "passive")
+			(pintype "bidirectional")
 			(uuid "2880589b-76d7-4675-8e0a-98452fe0abc0")
 		)
 		(pad "B8" smd rect
@@ -12821,7 +11101,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "unconnected-(J1-SBU2-PadB8)")
 			(pinfunction "SBU2_B8")
-			(pintype "passive+no_connect")
+			(pintype "bidirectional")
 			(uuid "a063f641-6fcc-42c6-97b4-3fa59be6fce7")
 		)
 		(pad "SHELL" thru_hole oval
@@ -12881,7 +11161,7 @@
 			)
 		)
 	)
-	(footprint "fabomatic-rev1.3:C0603"
+	(footprint "fabomatic:C0603"
 		(layer "F.Cu")
 		(uuid "9a4dfb42-4fe9-4b44-a2f5-dc9659b0ea98")
 		(at 151.783 117.394 180)
@@ -12933,55 +11213,7 @@
 				)
 			)
 		)
-		(property "JLC_3DModel_Q" "624118aa3cc7497086c383c2d72e0852"
-			(at 0 0 180)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "0646cde9-5bc0-4320-86c5-4e486f739e36")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "JLC_3D_Size" "1.6 0.8"
-			(at 0 0 180)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "06db1e12-d717-498f-be1a-ce6c5d5c948e")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "LCSC Part Name" "22pF ±5% 50V"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "f440e55f-6cbe-4ecb-a8c0-1f3f84ec11c5")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Origin Footprint" "C0402"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "820dfa1c-f238-4a57-83e4-eb9e9c1ff557")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "SAMSUNG(三星)"
+		(property "Manufacturer" "SAMSUNG"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -12993,7 +11225,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "CL10C220JB8NNNC"
+		(property "MPN" "CL10C220JB8NNNC"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -13005,19 +11237,7 @@
 				)
 			)
 		)
-		(property "Supplier" "LCSC"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "b1dae105-d547-4f65-a190-2340e8cb0db0")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier Part" "C1653"
+		(property "LCSC" "C1653"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -13259,7 +11479,6 @@
 			(size 0.8 0.9)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
-			(pinfunction "1_1")
 			(pintype "passive")
 			(uuid "40bf88c4-5b4f-407a-aa83-6f657ed4d66f")
 		)
@@ -13268,7 +11487,6 @@
 			(size 0.8 0.9)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/USB-D-")
-			(pinfunction "2_2")
 			(pintype "passive")
 			(uuid "51eaf629-9f43-4af9-8a00-baefb3822566")
 		)
@@ -13285,7 +11503,7 @@
 			)
 		)
 	)
-	(footprint "fabomatic-rev1.3:RES-ADJ-TH_3362P"
+	(footprint "fabomatic:RES-ADJ-TH_3362P"
 		(layer "F.Cu")
 		(uuid "a7072d9f-cbd6-4e6b-b954-1beab4282917")
 		(at 181.12 73.071 180)
@@ -13337,31 +11555,7 @@
 				)
 			)
 		)
-		(property "JLC_3DModel_Q" "0a010eac34e74d59b87521fde9509deb"
-			(at 0 0 180)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "40576734-17e8-45a0-b99b-fbaacb12a85a")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "JLC_3D_Size" "6.9 7.1"
-			(at 0 0 180)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "f576da6f-2bab-4dea-a09c-9bca0d88c70f")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer Part" "3362P-1-103"
+		(property "MPN" "3362P-1-103"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -13373,7 +11567,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "BOCHEN(博晨)"
+		(property "Manufacturer" "BOCHEN"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -13385,35 +11579,11 @@
 				)
 			)
 		)
-		(property "Supplier Part" "C118956"
+		(property "LCSC" "C118956"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "8479eaa7-b51d-4f49-ba55-1943362384a0")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier" "LCSC"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "efb481af-9188-4f58-b3ea-30c41f03805c")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "LCSC Part Name" "10kΩ ±10%"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "72bb41e2-87bb-483b-b012-953ecd4970ff")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13847,7 +12017,7 @@
 			)
 		)
 	)
-	(footprint "fabomatic-rev1.3:C0603"
+	(footprint "fabomatic:C0603"
 		(layer "F.Cu")
 		(uuid "a89af9fb-243f-4569-9558-5167ba3259a0")
 		(at 146.068 114.092)
@@ -13899,55 +12069,7 @@
 				)
 			)
 		)
-		(property "JLC_3DModel_Q" "624118aa3cc7497086c383c2d72e0852"
-			(at 0 0 0)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "0646cde9-5bc0-4320-86c5-4e486f739e36")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "JLC_3D_Size" "1.6 0.8"
-			(at 0 0 0)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "06db1e12-d717-498f-be1a-ce6c5d5c948e")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "LCSC Part Name" "22pF ±5% 50V"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "6aff3428-7120-43e2-a8b1-434a2ea2c568")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Origin Footprint" "C0402"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "3c9826ec-dfa2-4ec2-a13e-77d39ca563e9")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "SAMSUNG(三星)"
+		(property "Manufacturer" "SAMSUNG"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -13959,7 +12081,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "CL10C220JB8NNNC"
+		(property "MPN" "CL10C220JB8NNNC"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -13971,19 +12093,7 @@
 				)
 			)
 		)
-		(property "Supplier" "LCSC"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "251db7a9-f9cb-4b9e-96a1-e3cab4d2fd18")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier Part" "C1653"
+		(property "LCSC" "C1653"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -14225,7 +12335,6 @@
 			(size 0.8 0.9)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
-			(pinfunction "1_1")
 			(pintype "passive")
 			(uuid "e213377a-4b01-4f7e-9cf8-3935d9cddad3")
 		)
@@ -14234,7 +12343,6 @@
 			(size 0.8 0.9)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/USB-D+")
-			(pinfunction "2_2")
 			(pintype "passive")
 			(uuid "d79bd211-150e-4cad-8002-096f751adb85")
 		)
@@ -14251,7 +12359,7 @@
 			)
 		)
 	)
-	(footprint "fabomatic-rev1.3:RELAY-TH_SRD-03VDC-SL-C"
+	(footprint "fabomatic:RELAY-TH_SRD-03VDC-SL-C"
 		(layer "F.Cu")
 		(uuid "a9b3a1c5-655a-46c5-8eaf-f581fc7bc165")
 		(at 141.877 80.056 180)
@@ -14291,7 +12399,7 @@
 				)
 			)
 		)
-		(property "Description" "Coil Voltage:3V Contact Form:一组转换:1C(SPDT-转换) Pin Number:5 Contact Rating:- Maximum Switching Voltage:250V@AC Coil Rated Power:360mW Maximum Switching Current:15A Coil Type:无极性-单线圈 Contact Resistance:100mΩ Operate Time:10ms Release Time:10ms"
+		(property "Description" "Coil Voltage:3V Contact Form:1C (SPDT) Pin Number:5 Contact Rating:- Maximum Switching Voltage:250V@AC Coil Rated Power:360mW Maximum Switching Current:15A Coil Type:non-polarised, single coil Contact Resistance:100mΩ Operate Time:10ms Release Time:10ms"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -14303,55 +12411,7 @@
 				)
 			)
 		)
-		(property "JLC_3DModel_Q" "dc449f47c2534c5095456d836568c2bb"
-			(at 0 0 180)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "4b818277-11d1-4fb0-b212-daf2598eaa54")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "JLC_3D_Size" "19.1 15.5"
-			(at 0 0 180)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "376e45d8-eca8-4c1e-9425-1727ab5af67c")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "LCSC Part Name" "3V继电器 单刀双掷 蓝色"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "a0304237-252b-4d3b-a8c8-b6346d577edf")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Origin Footprint" "RELAY-TH_SRD-03VDC-SL-C"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "e44ea567-4d4b-4eb6-acd6-d9000b87ac3e")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "松乐"
+		(property "Manufacturer" "Songle"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -14363,7 +12423,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "SRD-03VDC-SL-C"
+		(property "MPN" "SRD-03VDC-SL-C"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -14375,19 +12435,7 @@
 				)
 			)
 		)
-		(property "Supplier" "LCSC"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "d0e1c117-9008-4614-b19d-e3da83c09790")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier Part" "C496430"
+		(property "LCSC" "C496430"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -14774,7 +12822,7 @@
 			(drill 1.6)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "Net-(D1-C)")
+			(net "Net-(D1-K)")
 			(pinfunction "1_1")
 			(pintype "passive")
 			(thermal_bridge_angle 90)
@@ -14841,7 +12889,7 @@
 			)
 		)
 	)
-	(footprint "fabomatic-rev1.3:SOD-123F_L2.8-W1.8-LS3.7-RD"
+	(footprint "fabomatic:SOD-123F_L2.8-W1.8-LS3.7-RD"
 		(layer "F.Cu")
 		(uuid "b2c48bb1-e139-4aa8-8545-b956bef75f9e")
 		(at 177.818 121.458 90)
@@ -14893,54 +12941,6 @@
 				)
 			)
 		)
-		(property "JLC_3DModel_Q" "858e95e7ed44456bb25fc1e35e1d1bc8"
-			(at 0 0 90)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "f03ee428-9d90-4487-b376-21a09c0224bb")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "JLC_3D_Size" "3.7 1.8"
-			(at 0 0 90)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "99f14169-84f9-4955-8644-c8c5e409664c")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "LCSC Part Name" "电压:1kV 电流:1A"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "69e18099-4f45-4f0a-b27d-24616d5aec1a")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Origin Footprint" "SOD-123F_L2.8-W1.8-LS3.7-RD"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "06fcf02a-9433-4760-9da8-24801e6ff659")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "Manufacturer" "MDD"
 			(at 0 0 0)
 			(layer "F.SilkS")
@@ -14953,7 +12953,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "SM4007PL"
+		(property "MPN" "SM4007PL"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -14965,19 +12965,7 @@
 				)
 			)
 		)
-		(property "Supplier" "LCSC"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "0096a00d-b6b9-4961-876c-7d2eb7a02577")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier Part" "C64898"
+		(property "LCSC" "C64898"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -15209,8 +13197,8 @@
 			(at -1.55 0 90)
 			(size 1 1.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(D2-C)")
-			(pinfunction "C_1")
+			(net "Net-(D2-K)")
+			(pinfunction "K_1")
 			(pintype "passive")
 			(uuid "d6bb6adc-6395-4364-8026-6c96f1c8e263")
 		)
@@ -15236,7 +13224,7 @@
 			)
 		)
 	)
-	(footprint "fabomatic-rev1.3:CAP-SMD_BD6.3-L6.6-W6.6-FD"
+	(footprint "fabomatic:CAP-SMD_BD6.3-L6.6-W6.6-FD"
 		(layer "F.Cu")
 		(uuid "ba394847-f96a-4cea-aceb-146b89113f6d")
 		(at 183.787 107.996 -90)
@@ -15288,31 +13276,7 @@
 				)
 			)
 		)
-		(property "JLC_3DModel_Q" "344012e5740642d7a5fd19e3d7e88668"
-			(at 0 0 270)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "2d0c8e1b-2c39-44c0-861f-1ac6900ffb37")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "JLC_3D_Size" "7.8 6.6"
-			(at 0 0 270)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "70fb66f3-8588-4202-b98f-dbc35ffc17bd")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer Part" "RVT22UF50V67RV0028"
+		(property "MPN" "RVT22UF50V67RV0028"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -15324,7 +13288,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "KNSCHA(科尼盛)"
+		(property "Manufacturer" "KNSCHA"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -15336,35 +13300,11 @@
 				)
 			)
 		)
-		(property "Supplier Part" "C2836438"
+		(property "LCSC" "C2836438"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "9cd76033-8646-4ebe-8e8a-4c017d23ec1d")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier" "LCSC"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "119154b0-dd05-4999-a484-3e5d2a71a751")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "LCSC Part Name" "22uF ±20% 50V"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "b0b0c70d-f4ef-4b07-8940-fd4016756c70")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15659,7 +13599,6 @@
 			(size 3.5 1.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "+5V")
-			(pinfunction "1_1")
 			(pintype "passive")
 			(uuid "a1b27544-21d0-4c1a-9209-9e07e40da237")
 		)
@@ -15668,7 +13607,6 @@
 			(size 3.5 1.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
-			(pinfunction "2_2")
 			(pintype "passive")
 			(uuid "e89f561d-a252-4627-81a4-9403bc52e980")
 		)
@@ -15685,7 +13623,7 @@
 			)
 		)
 	)
-	(footprint "fabomatic-rev1.3:KEY-SMD_4P-L6.1-W6.1-P4.50-LS9.0"
+	(footprint "fabomatic:KEY-SMD_4P-L6.1-W6.1-P4.50-LS9.0"
 		(layer "F.Cu")
 		(uuid "bea5ce5e-d4af-4fa6-bbc4-8c986a9eafbb")
 		(at 161.562 136.698)
@@ -15725,7 +13663,7 @@
 				)
 			)
 		)
-		(property "Description" "Circuit:SPST Actuator Style:Round Button Operating Force:250gf Mounting Style:Brick nogging Switch Length:6.1mm Switch Width:6.1mm Switch Height:6mm Strike Gundam:不带 Contact Current:50mA Voltage Rating (DC):12V Insulation Resistance:100MΩ Actuator/Cap Col"
+		(property "Description" "Circuit:SPST Actuator Style:Round Button Operating Force:250gf Mounting Style:Brick nogging Switch Length:6.1mm Switch Width:6.1mm Switch Height:6mm Illuminated:No Contact Current:50mA Voltage Rating (DC):12V Insulation Resistance:100MΩ Actuator/Cap Col"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -15737,31 +13675,7 @@
 				)
 			)
 		)
-		(property "JLC_3DModel_Q" "14dc609026c9412ab5c7662dd5200f88"
-			(at 0 0 0)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "76ac26f1-7d2c-42e9-bef5-da17bd3b184d")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "JLC_3D_Size" "9 6.1"
-			(at 0 0 0)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "257d8d79-d550-461e-8a03-be1dde5a5b9d")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer Part" "TSA063G60-250"
+		(property "MPN" "TSA063G60-250"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -15773,7 +13687,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "BRIGHT(博瑞泰)"
+		(property "Manufacturer" "BRIGHT"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -15785,35 +13699,11 @@
 				)
 			)
 		)
-		(property "Supplier Part" "C294566"
+		(property "LCSC" "C294566"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "dce145ca-7c1a-4f2d-97c1-ed1c93806e37")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier" "LCSC"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "4c069bc6-e6b5-4d88-a95f-fa72e61c2e88")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "LCSC Part Name" "6.1*6.1*6mm 立贴 轻触开关"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "4b850042-481c-4eaa-8f1e-c30c1b317733")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16124,7 +14014,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "unconnected-(SW3-Pad3)")
 			(pinfunction "3_3")
-			(pintype "passive+no_connect")
+			(pintype "passive")
 			(uuid "3f8005a7-d2c9-4af4-836b-753b440b2498")
 		)
 		(pad "4" smd rect
@@ -16149,7 +14039,7 @@
 			)
 		)
 	)
-	(footprint "fabomatic-rev1.3:C0603"
+	(footprint "fabomatic:C0603"
 		(layer "F.Cu")
 		(uuid "ca4f1a65-31e8-49b7-8371-e519335e71c8")
 		(at 178.707 108.885 90)
@@ -16201,31 +14091,7 @@
 				)
 			)
 		)
-		(property "JLC_3DModel_Q" "624118aa3cc7497086c383c2d72e0852"
-			(at 0 0 90)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "0646cde9-5bc0-4320-86c5-4e486f739e36")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "JLC_3D_Size" "1.6 0.8"
-			(at 0 0 90)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "06db1e12-d717-498f-be1a-ce6c5d5c948e")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer Part" "CC0603KRX7R9BB104"
+		(property "MPN" "CC0603KRX7R9BB104"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -16237,7 +14103,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO(国巨)"
+		(property "Manufacturer" "YAGEO"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -16249,35 +14115,11 @@
 				)
 			)
 		)
-		(property "Supplier Part" "C14663"
+		(property "LCSC" "C14663"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "c9d4b203-b4ba-4aed-9b2f-cfb202bcf3f1")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier" "LCSC"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "e2d061d1-1e59-4a75-92a2-e0a0f6ac642d")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "LCSC Part Name" "100nF ±10% 50V"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "adfb5f3f-6075-4b54-8e9f-b0a8129ec14e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16515,7 +14357,6 @@
 			(size 0.8 0.9)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(U4-BST)")
-			(pinfunction "1_1")
 			(pintype "passive")
 			(uuid "80f10262-eecd-40ef-b8bd-c64daaf97dd2")
 		)
@@ -16524,7 +14365,6 @@
 			(size 0.8 0.9)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(U4-SW)")
-			(pinfunction "2_2")
 			(pintype "passive")
 			(uuid "6cac52a7-e1bd-494a-aaf7-31c5daecdd57")
 		)
@@ -16541,7 +14381,7 @@
 			)
 		)
 	)
-	(footprint "fabomatic-rev1.3:R0603"
+	(footprint "fabomatic:R0603"
 		(layer "F.Cu")
 		(uuid "cbe3bfbc-a6b2-4b8e-b611-f3fdffe54b8e")
 		(at 177.437 112.314 180)
@@ -16593,31 +14433,7 @@
 				)
 			)
 		)
-		(property "JLC_3DModel_Q" "6bd5cd867e9542ebae21caaf5d2d4c4d"
-			(at 0 0 180)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "d1183556-4a46-4688-928b-a4790924671e")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "JLC_3D_Size" "0.81 1.62"
-			(at 0 0 180)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "039db255-8cba-4a00-bc2f-db7c3f9242f5")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer Part" "RC0603FR-07127KL"
+		(property "MPN" "RC0603FR-07127KL"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -16629,7 +14445,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO(国巨)"
+		(property "Manufacturer" "YAGEO"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -16641,35 +14457,11 @@
 				)
 			)
 		)
-		(property "Supplier Part" "C245905"
+		(property "LCSC" "C245905"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "d4f369b5-d682-4d8a-b184-2292a81123de")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier" "LCSC"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "caf50f11-4683-4629-a2e6-6b13bdf052bc")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "LCSC Part Name" "厚膜电阻 127kΩ ±1% 100mW"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "bdb9c0ea-cae2-428b-9bce-71b043f63945")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16878,7 +14670,6 @@
 			(size 0.8065 0.864)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "+5V")
-			(pinfunction "1_1")
 			(pintype "passive")
 			(uuid "176fb20a-7b23-43f6-b735-7dbdd3684fda")
 		)
@@ -16887,7 +14678,6 @@
 			(size 0.8065 0.864)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(U4-FB)")
-			(pinfunction "2_2")
 			(pintype "passive")
 			(uuid "f3a9f00d-3c9b-4196-a758-f55c55fa1566")
 		)
@@ -16904,7 +14694,7 @@
 			)
 		)
 	)
-	(footprint "fabomatic-rev1.3:R0603"
+	(footprint "fabomatic:R0603"
 		(layer "F.Cu")
 		(uuid "dd0d3844-7208-4a02-b386-dc2f89a6e67a")
 		(at 172.23 109.012 90)
@@ -16956,31 +14746,7 @@
 				)
 			)
 		)
-		(property "JLC_3DModel_Q" "6bd5cd867e9542ebae21caaf5d2d4c4d"
-			(at 0 0 90)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "d1183556-4a46-4688-928b-a4790924671e")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "JLC_3D_Size" "0.81 1.62"
-			(at 0 0 90)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "039db255-8cba-4a00-bc2f-db7c3f9242f5")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer Part" "0603WAF1003T5E"
+		(property "MPN" "0603WAF1003T5E"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -16992,7 +14758,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(厚声)"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -17004,35 +14770,11 @@
 				)
 			)
 		)
-		(property "Supplier Part" "C25803"
+		(property "LCSC" "C25803"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "5a7cce89-34fd-41d2-a8ce-b6b11904e1c5")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier" "LCSC"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "e6e9b5c2-c17e-465f-8b6c-5581898ef0fb")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "LCSC Part Name" "100kΩ ±1% 100mW 厚膜电阻"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "45d23f49-d905-407f-a6d6-1ed1f1086902")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17241,7 +14983,6 @@
 			(size 0.8065 0.864)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/POW+")
-			(pinfunction "1_1")
 			(pintype "passive")
 			(uuid "de610851-6551-441c-89a0-d1d67411cd73")
 		)
@@ -17250,7 +14991,6 @@
 			(size 0.8065 0.864)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(U4-EN)")
-			(pinfunction "2_2")
 			(pintype "passive")
 			(uuid "9d79d917-6bb0-4446-b01d-6c544d802e6e")
 		)
@@ -17267,7 +15007,7 @@
 			)
 		)
 	)
-	(footprint "fabomatic-rev1.3:wirelm-smd_esp32-s3-wroom-1"
+	(footprint "fabomatic:wirelm-smd_esp32-s3-wroom-1"
 		(layer "F.Cu")
 		(uuid "e07a7698-ca91-4204-bbf5-d123c5583354")
 		(at 138.829 125.141 180)
@@ -17319,67 +15059,7 @@
 				)
 			)
 		)
-		(property "JLC_3DModel_Q" "dbf21c799c1c42a38df84fd714a1a1c8"
-			(at 0 0 180)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "c179a884-5c79-4095-9594-9daed0037dc1")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "JLC_3D_Size" "18.002 25.501"
-			(at 0 0 180)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "c54ced81-6521-447a-9fbd-e3f6f2d5bc64")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "LCSC Part Name" "通用型Wi-Fi+低功耗蓝牙MCU模组"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "5d5549a9-1364-4f34-bc51-2129b5095715")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Origin Footprint" "WIFIM-SMD_ESP32-S3-WROOM-1-N8"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "c3f59fba-3b25-4897-b0a5-178f252ab622")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "spicePre" "U"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "ca8dc2d9-0c82-45b0-8c58-81ff258280dd")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "ESPRESSIF(乐鑫)"
+		(property "Manufacturer" "ESPRESSIF"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -17391,7 +15071,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "ESP32-S3-WROOM-1-N4R8"
+		(property "MPN" "ESP32-S3-WROOM-1-N4R8"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -17403,19 +15083,7 @@
 				)
 			)
 		)
-		(property "Supplier" "LCSC"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "ee88b25b-0f30-44a0-b9ed-626cd433c21a")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier Part" "C2913200"
+		(property "LCSC" "C2913200"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -18397,7 +16065,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
 			(pinfunction "GND_1")
-			(pintype "passive")
+			(pintype "power_in")
 			(uuid "24c0a222-11c0-4d84-bafe-c5b3b5abc202")
 		)
 		(pad "2" smd rect
@@ -18406,7 +16074,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "+3V3")
 			(pinfunction "3V3_2")
-			(pintype "passive")
+			(pintype "power_in")
 			(uuid "ed74997a-2e87-4204-a8db-0ff4677d67eb")
 		)
 		(pad "3" smd rect
@@ -18415,7 +16083,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/MCU_RESET")
 			(pinfunction "EN_3")
-			(pintype "passive")
+			(pintype "input")
 			(uuid "6135b217-883f-498e-bd0b-7878fbc34937")
 		)
 		(pad "4" smd rect
@@ -18424,7 +16092,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "unconnected-(U1-IO4-Pad4)")
 			(pinfunction "IO4_4")
-			(pintype "passive+no_connect")
+			(pintype "bidirectional")
 			(uuid "ab027bef-bb8b-47ab-9da7-bcc7cdafba3e")
 		)
 		(pad "5" smd rect
@@ -18433,7 +16101,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "unconnected-(U1-IO5-Pad5)")
 			(pinfunction "IO5_5")
-			(pintype "passive+no_connect")
+			(pintype "bidirectional")
 			(uuid "c8e96388-0ad2-42ad-a113-f68458e9a68b")
 		)
 		(pad "6" smd rect
@@ -18442,7 +16110,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "unconnected-(U1-IO6-Pad6)")
 			(pinfunction "IO6_6")
-			(pintype "passive+no_connect")
+			(pintype "bidirectional")
 			(uuid "5e27e242-f09e-4d15-a7d8-97901540ee33")
 		)
 		(pad "7" smd rect
@@ -18451,7 +16119,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "unconnected-(U1-IO7-Pad7)")
 			(pinfunction "IO7_7")
-			(pintype "passive+no_connect")
+			(pintype "bidirectional")
 			(uuid "5ca60d35-297b-4c5b-8523-f3c5ebcce8fc")
 		)
 		(pad "8" smd rect
@@ -18460,7 +16128,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/BUZ")
 			(pinfunction "IO15_8")
-			(pintype "passive")
+			(pintype "bidirectional")
 			(uuid "8f6c3fd5-298a-4529-bbf4-5525a08e096c")
 		)
 		(pad "9" smd rect
@@ -18469,7 +16137,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/MCU/IO16")
 			(pinfunction "IO16_9")
-			(pintype "passive")
+			(pintype "bidirectional")
 			(uuid "de4741fa-2d59-4c5c-87bd-8533a97e1340")
 		)
 		(pad "10" smd rect
@@ -18478,7 +16146,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/MCU/IO17")
 			(pinfunction "IO17_10")
-			(pintype "passive")
+			(pintype "bidirectional")
 			(uuid "9f819980-1b65-46b9-ac05-28a0950c9853")
 		)
 		(pad "11" smd rect
@@ -18487,7 +16155,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/NEO")
 			(pinfunction "IO18_11")
-			(pintype "passive")
+			(pintype "bidirectional")
 			(uuid "6cdb1024-5f1e-4fd2-a8a3-22846b4184d0")
 		)
 		(pad "12" smd rect
@@ -18496,7 +16164,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/CONFIG")
 			(pinfunction "IO8_12")
-			(pintype "passive")
+			(pintype "bidirectional")
 			(uuid "87239a8b-d139-4961-9022-511dfa5c03d8")
 		)
 		(pad "13" smd rect
@@ -18504,8 +16172,8 @@
 			(size 1.5 0.9)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/USB-D-")
-			(pinfunction "IO19_13")
-			(pintype "passive")
+			(pinfunction "USB_D-_13")
+			(pintype "bidirectional")
 			(uuid "cbab898c-110d-4a00-bdf2-f0129872e937")
 		)
 		(pad "14" smd rect
@@ -18513,8 +16181,8 @@
 			(size 1.5 0.9)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/USB-D+")
-			(pinfunction "IO20_14")
-			(pintype "passive")
+			(pinfunction "USB_D+_14")
+			(pintype "bidirectional")
 			(uuid "f8958638-b542-44b7-b045-9fdf22dbf501")
 		)
 		(pad "15" smd rect
@@ -18523,7 +16191,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "unconnected-(U1-IO3-Pad15)")
 			(pinfunction "IO3_15")
-			(pintype "passive+no_connect")
+			(pintype "bidirectional")
 			(uuid "7ef9dbc5-b738-4749-b52b-3239bcb22b23")
 		)
 		(pad "16" smd rect
@@ -18532,7 +16200,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "unconnected-(U1-IO46-Pad16)")
 			(pinfunction "IO46_16")
-			(pintype "passive+no_connect")
+			(pintype "bidirectional")
 			(uuid "06a261bc-54be-4d7c-8a9b-b4c4fe09a8db")
 		)
 		(pad "17" smd rect
@@ -18541,7 +16209,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "unconnected-(U1-IO9-Pad17)")
 			(pinfunction "IO9_17")
-			(pintype "passive+no_connect")
+			(pintype "bidirectional")
 			(uuid "679d441e-dbf1-40be-813e-6257a506394a")
 		)
 		(pad "18" smd rect
@@ -18550,7 +16218,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/CMD")
 			(pinfunction "IO10_18")
-			(pintype "passive")
+			(pintype "bidirectional")
 			(uuid "e77ddccd-0c0b-43ef-b599-607cdd30b426")
 		)
 		(pad "19" smd rect
@@ -18559,7 +16227,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "unconnected-(U1-IO11-Pad19)")
 			(pinfunction "IO11_19")
-			(pintype "passive+no_connect")
+			(pintype "bidirectional")
 			(uuid "c279519b-69b4-4ad9-9346-0d9c8c2519ed")
 		)
 		(pad "20" smd rect
@@ -18568,7 +16236,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/SPARE3")
 			(pinfunction "IO12_20")
-			(pintype "passive")
+			(pintype "bidirectional")
 			(uuid "015f1cff-5a3d-44f8-a5c6-cf16106af641")
 		)
 		(pad "21" smd rect
@@ -18577,7 +16245,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/LCD_RS")
 			(pinfunction "IO13_21")
-			(pintype "passive")
+			(pintype "bidirectional")
 			(uuid "7dd0fd56-e3fe-45be-b7d7-2148db79b36a")
 		)
 		(pad "22" smd rect
@@ -18586,7 +16254,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/LCD_EN")
 			(pinfunction "IO14_22")
-			(pintype "passive")
+			(pintype "bidirectional")
 			(uuid "9fd6dc83-db40-46ef-a9a4-9225e32895b3")
 		)
 		(pad "23" smd rect
@@ -18595,7 +16263,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/LCD_D4")
 			(pinfunction "IO21_23")
-			(pintype "passive")
+			(pintype "bidirectional")
 			(uuid "4197547e-b956-497e-b248-27a29d79544b")
 		)
 		(pad "24" smd rect
@@ -18604,7 +16272,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/LCD_D5")
 			(pinfunction "IO47_24")
-			(pintype "passive")
+			(pintype "bidirectional")
 			(uuid "542a556b-9904-468a-95ea-55451f69d888")
 		)
 		(pad "25" smd rect
@@ -18613,7 +16281,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/LCD_D6")
 			(pinfunction "IO48_25")
-			(pintype "passive")
+			(pintype "bidirectional")
 			(uuid "6e668530-257a-48d7-a594-cc84b407cd49")
 		)
 		(pad "26" smd rect
@@ -18622,7 +16290,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "unconnected-(U1-IO45-Pad26)")
 			(pinfunction "IO45_26")
-			(pintype "passive+no_connect")
+			(pintype "bidirectional")
 			(uuid "7a43a3bc-6b3c-4527-8881-851db8f56a26")
 		)
 		(pad "27" smd rect
@@ -18631,7 +16299,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/BOOT")
 			(pinfunction "IO0_27")
-			(pintype "passive")
+			(pintype "bidirectional")
 			(uuid "56e05519-1599-4d45-bb83-33af1cd5acef")
 		)
 		(pad "28" smd rect
@@ -18640,7 +16308,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/RFID_RST")
 			(pinfunction "IO35_28")
-			(pintype "passive")
+			(pintype "bidirectional")
 			(uuid "adc00bf3-dcc2-4287-a4ca-f33c207d6817")
 		)
 		(pad "29" smd rect
@@ -18649,7 +16317,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/RFID_MISO")
 			(pinfunction "IO36_29")
-			(pintype "passive")
+			(pintype "bidirectional")
 			(uuid "fc13d923-0b34-49a9-ba54-774b21c388e2")
 		)
 		(pad "30" smd rect
@@ -18658,7 +16326,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/RFID_MOSI")
 			(pinfunction "IO37_30")
-			(pintype "passive")
+			(pintype "bidirectional")
 			(uuid "90e6c4c2-f7b0-4433-a0b1-17605030f152")
 		)
 		(pad "31" smd rect
@@ -18667,7 +16335,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/RFID_SCK")
 			(pinfunction "IO38_31")
-			(pintype "passive")
+			(pintype "bidirectional")
 			(uuid "fd122380-3c33-4558-8b00-6a45a44fbef3")
 		)
 		(pad "32" smd rect
@@ -18676,7 +16344,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/RFID_SDA")
 			(pinfunction "IO39_32")
-			(pintype "passive")
+			(pintype "bidirectional")
 			(uuid "7e64e929-b69c-4cc5-a916-c34b7f0a4763")
 		)
 		(pad "33" smd rect
@@ -18685,7 +16353,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/LCD_D7")
 			(pinfunction "IO40_33")
-			(pintype "passive")
+			(pintype "bidirectional")
 			(uuid "d5645813-6809-4b5c-b739-2d92890bdace")
 		)
 		(pad "34" smd rect
@@ -18694,7 +16362,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "unconnected-(U1-IO41-Pad34)")
 			(pinfunction "IO41_34")
-			(pintype "passive+no_connect")
+			(pintype "bidirectional")
 			(uuid "79e16677-da0e-4d66-9efe-6d276717bd4d")
 		)
 		(pad "35" smd rect
@@ -18703,7 +16371,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "unconnected-(U1-IO42-Pad35)")
 			(pinfunction "IO42_35")
-			(pintype "passive+no_connect")
+			(pintype "bidirectional")
 			(uuid "29fffa6c-9446-4f19-a5fb-0c9e86720654")
 		)
 		(pad "36" smd rect
@@ -18712,7 +16380,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "unconnected-(U1-RXD0-Pad36)")
 			(pinfunction "RXD0_36")
-			(pintype "passive+no_connect")
+			(pintype "bidirectional")
 			(uuid "d546a857-229d-4a3b-987c-26a34c4abe0d")
 		)
 		(pad "37" smd rect
@@ -18721,7 +16389,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "unconnected-(U1-TXD0-Pad37)")
 			(pinfunction "TXD0_37")
-			(pintype "passive+no_connect")
+			(pintype "bidirectional")
 			(uuid "1a5178b1-35c0-47dd-afc0-3575c7e43680")
 		)
 		(pad "38" smd rect
@@ -18730,7 +16398,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "unconnected-(U1-IO2-Pad38)")
 			(pinfunction "IO2_38")
-			(pintype "passive+no_connect")
+			(pintype "bidirectional")
 			(uuid "aabb3415-c4f2-4455-aa05-cf3c5d2b0566")
 		)
 		(pad "39" smd rect
@@ -18739,7 +16407,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "unconnected-(U1-IO1-Pad39)")
 			(pinfunction "IO1_39")
-			(pintype "passive+no_connect")
+			(pintype "bidirectional")
 			(uuid "e064a3a7-2809-47dd-b64a-19300e0ccea8")
 		)
 		(pad "40" smd rect
@@ -18845,7 +16513,7 @@
 			)
 		)
 	)
-	(footprint "fabomatic-rev1.3:R0603"
+	(footprint "fabomatic:R0603"
 		(layer "F.Cu")
 		(uuid "e426687b-9467-4d77-b1b1-d40179221cb1")
 		(at 120.033 99.106 90)
@@ -18897,31 +16565,7 @@
 				)
 			)
 		)
-		(property "JLC_3DModel_Q" "6bd5cd867e9542ebae21caaf5d2d4c4d"
-			(at 0 0 90)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "d1183556-4a46-4688-928b-a4790924671e")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "JLC_3D_Size" "0.81 1.62"
-			(at 0 0 90)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "039db255-8cba-4a00-bc2f-db7c3f9242f5")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer Part" "0603WAF5101T5E"
+		(property "MPN" "0603WAF5101T5E"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -18933,7 +16577,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(厚声)"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -18945,35 +16589,11 @@
 				)
 			)
 		)
-		(property "Supplier Part" "C23186"
+		(property "LCSC" "C23186"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "24ee17a2-33ed-4f90-aacf-13c8295b4dc2")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier" "LCSC"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "02ffbf46-8aa3-4f24-a60a-0a5ce63fb5c9")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "LCSC Part Name" "5.1kΩ ±1% 100mW 厚膜电阻"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "eaab6105-20f5-4f65-9d8b-fed1fc04ca99")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19182,7 +16802,6 @@
 			(size 0.8065 0.864)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(J1-CC1)")
-			(pinfunction "1_1")
 			(pintype "passive")
 			(uuid "c54ea1a6-4048-4d37-8766-4088533cd126")
 		)
@@ -19191,7 +16810,6 @@
 			(size 0.8065 0.864)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
-			(pinfunction "2_2")
 			(pintype "passive")
 			(uuid "d9b86f5e-c2f2-4281-aa34-546787a58557")
 		)
@@ -19208,7 +16826,7 @@
 			)
 		)
 	)
-	(footprint "fabomatic-rev1.3:KEY-SMD_4P-L6.1-W6.1-P4.50-LS9.0"
+	(footprint "fabomatic:KEY-SMD_4P-L6.1-W6.1-P4.50-LS9.0"
 		(layer "F.Cu")
 		(uuid "e7d6f4c0-ce9f-4c17-8904-4b6f401c22a0")
 		(at 119.398 131.872)
@@ -19248,7 +16866,7 @@
 				)
 			)
 		)
-		(property "Description" "Circuit:SPST Actuator Style:Round Button Operating Force:250gf Mounting Style:Brick nogging Switch Length:6.1mm Switch Width:6.1mm Switch Height:6mm Strike Gundam:不带 Contact Current:50mA Voltage Rating (DC):12V Insulation Resistance:100MΩ Actuator/Cap Col"
+		(property "Description" "Circuit:SPST Actuator Style:Round Button Operating Force:250gf Mounting Style:Brick nogging Switch Length:6.1mm Switch Width:6.1mm Switch Height:6mm Illuminated:No Contact Current:50mA Voltage Rating (DC):12V Insulation Resistance:100MΩ Actuator/Cap Col"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -19260,31 +16878,7 @@
 				)
 			)
 		)
-		(property "JLC_3DModel_Q" "14dc609026c9412ab5c7662dd5200f88"
-			(at 0 0 0)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "76ac26f1-7d2c-42e9-bef5-da17bd3b184d")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "JLC_3D_Size" "9 6.1"
-			(at 0 0 0)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "257d8d79-d550-461e-8a03-be1dde5a5b9d")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer Part" "TSA063G60-250"
+		(property "MPN" "TSA063G60-250"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -19296,7 +16890,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "BRIGHT(博瑞泰)"
+		(property "Manufacturer" "BRIGHT"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -19308,35 +16902,11 @@
 				)
 			)
 		)
-		(property "Supplier Part" "C294566"
+		(property "LCSC" "C294566"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "eafdac9d-f99f-4875-a44d-acc7bbd8280c")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier" "LCSC"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "04e1d049-2b8b-4a99-a387-d70bd44cddd9")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "LCSC Part Name" "6.1*6.1*6mm 立贴 轻触开关"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "b285db81-714e-4570-9113-eb626f9492aa")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19629,7 +17199,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "unconnected-(SW2-Pad1)")
 			(pinfunction "1_1")
-			(pintype "passive+no_connect")
+			(pintype "passive")
 			(uuid "48fa7110-4973-4cf1-8726-b0fe38caa00b")
 		)
 		(pad "2" smd rect
@@ -19647,7 +17217,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "unconnected-(SW2-Pad3)")
 			(pinfunction "3_3")
-			(pintype "passive+no_connect")
+			(pintype "passive")
 			(uuid "a99ebb32-521d-427c-9592-30a664dbe37c")
 		)
 		(pad "4" smd rect
@@ -19672,7 +17242,7 @@
 			)
 		)
 	)
-	(footprint "fabomatic-rev1.3:SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL"
+	(footprint "fabomatic:SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL"
 		(layer "F.Cu")
 		(uuid "ed1837ce-7638-496c-b58f-1b2929db3e26")
 		(at 175.151 109.139 90)
@@ -19724,31 +17294,7 @@
 				)
 			)
 		)
-		(property "JLC_3DModel_Q" "1370be37a17e44418ae52e2b4cc1f5e5"
-			(at 0 0 90)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "b3cd12a1-f79e-4073-8ef1-4087c680103d")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "JLC_3D_Size" "2.8 2.8795"
-			(at 0 0 90)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "f8576476-f5e1-4e84-8eb1-e629463436ab")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer Part" "TP6841S6-A"
+		(property "MPN" "TP6841S6-A"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -19760,7 +17306,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "TECH PUBLIC(台舟)"
+		(property "Manufacturer" "TECH PUBLIC"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -19772,35 +17318,11 @@
 				)
 			)
 		)
-		(property "Supplier Part" "C2844924"
+		(property "LCSC" "C2844924"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "7dbb342f-6ff9-4bc1-91fb-e6967a6797b4")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier" "LCSC"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "122164a6-26ff-4363-8964-33c843762864")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "LCSC Part Name" "TP6841S6-A"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "b305f59b-c82b-4f36-843b-1e4b18e3ba1b")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20095,7 +17617,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
 			(pinfunction "GND_2")
-			(pintype "passive")
+			(pintype "power_in")
 			(uuid "89e7e9f5-b683-495d-9bb3-2916266bfe3b")
 		)
 		(pad "3" smd rect
@@ -20104,7 +17626,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(U4-FB)")
 			(pinfunction "FB_3")
-			(pintype "passive")
+			(pintype "input")
 			(uuid "4c007515-6779-4423-86a0-350bd0472e4a")
 		)
 		(pad "4" smd rect
@@ -20113,7 +17635,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(U4-EN)")
 			(pinfunction "EN_4")
-			(pintype "passive")
+			(pintype "input")
 			(uuid "2d9078b8-0b15-4dc4-b1cc-1ce54b8f8a12")
 		)
 		(pad "5" smd rect
@@ -20122,7 +17644,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/POW+")
 			(pinfunction "VIN_5")
-			(pintype "passive")
+			(pintype "power_in")
 			(uuid "4a28b678-21a8-40a9-8113-054db8d8ca52")
 		)
 		(pad "6" smd rect
@@ -20131,7 +17653,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(U4-SW)")
 			(pinfunction "SW_6")
-			(pintype "passive")
+			(pintype "power_out")
 			(uuid "674f8956-45a5-4e21-b73e-4288a3f79083")
 		)
 		(embedded_fonts no)
@@ -20147,7 +17669,7 @@
 			)
 		)
 	)
-	(footprint "fabomatic-rev1.3:BUZ-TH_BD12.5-P6.50-D0.9"
+	(footprint "fabomatic:BUZ-TH_BD12.5-P6.50-D0.9"
 		(layer "F.Cu")
 		(uuid "f1090977-aede-4184-bccb-8c95dc7825fb")
 		(at 186.327 124.76 180)
@@ -20187,7 +17709,7 @@
 				)
 			)
 		)
-		(property "Description" "Oscillator Circuit:无源(外部驱动) Technology Type:压电式 Frequency:4kHz Sound Pressure Level (SPL):80dB@5V,10cm Diameter (φD):12.5mm Height:6mm"
+		(property "Description" "Oscillator Circuit:passive (externally driven) Technology Type:piezoelectric Frequency:4kHz Sound Pressure Level (SPL):80dB@5V,10cm Diameter (φD):12.5mm Height:6mm"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -20199,55 +17721,7 @@
 				)
 			)
 		)
-		(property "JLC_3DModel_Q" "0b3fdd1cfae14b39a8c00619d3170d08"
-			(at 0 0 180)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "b588760a-6054-4210-8d32-487d9837bd6e")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "JLC_3D_Size" "12.5 12.4755"
-			(at 0 0 180)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "68e6391e-b899-44e7-a329-28e366bc18bc")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "LCSC Part Name" "压电无源蜂鸣器"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "6decb441-fed8-4287-9002-041145abff34")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Origin Footprint" "BUZ-TH_BD12.5-P6.50-D0.9"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "4d10af1a-b109-4e7e-86a5-ddd9130808b0")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "S&S(海旭)"
+		(property "Manufacturer" "S&S"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -20259,7 +17733,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "SFN-12055PA6.5"
+		(property "MPN" "SFN-12055PA6.5"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -20271,19 +17745,7 @@
 				)
 			)
 		)
-		(property "Supplier" "LCSC"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "202c5679-3dbb-4a7a-8e3d-d3ddf82a0e60")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier Part" "C360607"
+		(property "LCSC" "C360607"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -20443,7 +17905,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/BUZ")
-			(pinfunction "1_1")
+			(pinfunction "+_1")
 			(pintype "passive")
 			(thermal_bridge_angle 90)
 			(uuid "d36948db-60f9-465f-b21c-fb0f6d792971")
@@ -20455,7 +17917,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
-			(pinfunction "2_2")
+			(pinfunction "-_2")
 			(pintype "passive")
 			(thermal_bridge_angle 90)
 			(uuid "936e872f-4d28-4a22-862f-9623cdec8670")
@@ -20473,7 +17935,7 @@
 			)
 		)
 	)
-	(footprint "fabomatic-rev1.3:R0603"
+	(footprint "fabomatic:R0603"
 		(layer "F.Cu")
 		(uuid "fc4fca66-bf92-4434-9b5c-be5f5468df12")
 		(at 189.121 77.643 -90)
@@ -20525,31 +17987,7 @@
 				)
 			)
 		)
-		(property "JLC_3DModel_Q" "6bd5cd867e9542ebae21caaf5d2d4c4d"
-			(at 0 0 270)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "d1183556-4a46-4688-928b-a4790924671e")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "JLC_3D_Size" "0.81 1.62"
-			(at 0 0 270)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "039db255-8cba-4a00-bc2f-db7c3f9242f5")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer Part" "0603WAF1003T5E"
+		(property "MPN" "0603WAF1003T5E"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -20561,7 +17999,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(厚声)"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -20573,35 +18011,11 @@
 				)
 			)
 		)
-		(property "Supplier Part" "C25803"
+		(property "LCSC" "C25803"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "ddf23570-d8b6-42a8-b655-4dbac6fba7b6")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier" "LCSC"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "a359d649-b847-4db7-9dcc-3f4df9749e94")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "LCSC Part Name" "100kΩ ±1% 100mW 厚膜电阻"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "b6ad8419-f13f-49c1-8029-3f857af348e9")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20810,7 +18224,6 @@
 			(size 0.8065 0.864)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/SPARE3")
-			(pinfunction "1_1")
 			(pintype "passive")
 			(uuid "af4cffec-98f2-44ca-9edc-b14797d7a957")
 		)
@@ -20818,8 +18231,7 @@
 			(at 0.7535 0 270)
 			(size 0.8065 0.864)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(J2-Pad3)")
-			(pinfunction "2_2")
+			(net "Net-(J2-Pin_3)")
 			(pintype "passive")
 			(uuid "4210710d-1bc7-497e-97b3-b29001c68523")
 		)
@@ -20836,7 +18248,7 @@
 			)
 		)
 	)
-	(footprint "fabomatic-rev1.3:C0805"
+	(footprint "fabomatic:C0805"
 		(layer "F.Cu")
 		(uuid "fe969de4-b219-4f57-a1f2-9170c3829204")
 		(at 149.878 109.774 -90)
@@ -20888,55 +18300,7 @@
 				)
 			)
 		)
-		(property "JLC_3DModel_Q" "8c88e81f49c6409b980720ec8953afb6"
-			(at 0 0 270)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "b95d0207-5dc7-4ae1-a087-8384dfe1be67")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "JLC_3D_Size" "2 1.3"
-			(at 0 0 270)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "761c66e6-0cac-409a-85b2-f8d5390437ff")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "LCSC Part Name" "1uF ±10% 50V"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "38024067-2d45-405b-ae61-60def839d24b")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Origin Footprint" "C0805"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "efd8e8aa-d8b1-4d29-a7a9-69741f95afb2")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "SAMSUNG(三星)"
+		(property "Manufacturer" "SAMSUNG"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -20948,7 +18312,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "CL21B105KBFNNNE"
+		(property "MPN" "CL21B105KBFNNNE"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -20960,19 +18324,7 @@
 				)
 			)
 		)
-		(property "Supplier" "LCSC"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "3f1a6850-eb36-479d-af21-1bdb444e608a")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier Part" "C28323"
+		(property "LCSC" "C28323"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -21229,7 +18581,6 @@
 			(size 1.41 1.35)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "+5V")
-			(pinfunction "1_1")
 			(pintype "passive")
 			(uuid "30dba854-d533-4592-bc0c-15e35154e031")
 		)
@@ -21238,7 +18589,6 @@
 			(size 1.41 1.35)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
-			(pinfunction "2_2")
 			(pintype "passive")
 			(uuid "c56fab71-3edd-4f94-b24c-7ed3317bd28f")
 		)
@@ -21255,7 +18605,7 @@
 			)
 		)
 	)
-	(footprint "fabomatic-rev1.3:R0603"
+	(footprint "fabomatic:R0603"
 		(layer "F.Cu")
 		(uuid "ff2763f5-2a84-48dd-90a0-55c538b62d56")
 		(at 120.033 103.932 90)
@@ -21307,31 +18657,7 @@
 				)
 			)
 		)
-		(property "JLC_3DModel_Q" "6bd5cd867e9542ebae21caaf5d2d4c4d"
-			(at 0 0 90)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "d1183556-4a46-4688-928b-a4790924671e")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "JLC_3D_Size" "0.81 1.62"
-			(at 0 0 90)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "039db255-8cba-4a00-bc2f-db7c3f9242f5")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer Part" "0603WAF5101T5E"
+		(property "MPN" "0603WAF5101T5E"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -21343,7 +18669,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(厚声)"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -21355,35 +18681,11 @@
 				)
 			)
 		)
-		(property "Supplier Part" "C23186"
+		(property "LCSC" "C23186"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "add00de6-d4e4-414a-baa0-557c70c8f0dc")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier" "LCSC"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "9a2cb3ff-e44b-4a93-a0a1-4b4c6f049bac")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "LCSC Part Name" "5.1kΩ ±1% 100mW 厚膜电阻"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "bcdee149-3416-4583-b6e6-6d6fc9b7215b")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21592,7 +18894,6 @@
 			(size 0.8065 0.864)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
-			(pinfunction "1_1")
 			(pintype "passive")
 			(uuid "390fe786-4bbb-40af-845f-c3dd3cbc28ad")
 		)
@@ -21601,7 +18902,6 @@
 			(size 0.8065 0.864)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(J1-CC2)")
-			(pinfunction "2_2")
 			(pintype "passive")
 			(uuid "959f2991-752e-49bc-8aca-85fb0fd502e9")
 		)
@@ -21618,7 +18918,7 @@
 			)
 		)
 	)
-	(footprint "fabomatic-rev1.3:footprint_8a57"
+	(footprint "fabomatic:footprint_8a57"
 		(layer "B.Cu")
 		(uuid "4db55d66-0d81-46d7-9661-f0c6bcea2a62")
 		(at 160.419 77.262 180)
@@ -21673,47 +18973,11 @@
 				(justify mirror)
 			)
 		)
-		(property "JLC_3DModel_Q" "5dd2e062140248ae8e05cf73e124c29e|18fdc50218d24603bae3bebe81d57978"
-			(at 0 0 0)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "a0e709ce-7b9d-42f5-9694-2b82b6204d0d")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "JLC_3D_Size" "79.9995 36"
-			(at 0 0 0)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "b4fe8878-f46d-42f3-8a0d-e62ce2617de4")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer Part" "?"
+		(property "MPN" "?"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
 			(uuid "1ae3b779-3b4f-49dd-bdea-314d7ed439cf")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Origin Footprint" "LCD-1602"
-			(at 0 0 0)
-			(layer "B.SilkS")
-			(hide yes)
-			(uuid "709412b0-190a-4893-b42f-c7001885dd8f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21939,7 +19203,7 @@
 			(remove_unused_layers no)
 			(net "GND")
 			(pinfunction "VSS_1")
-			(pintype "passive")
+			(pintype "power_in")
 			(uuid "7e7d5ba4-7a36-482a-ad34-067e0d8bb427")
 		)
 		(pad "2" thru_hole circle
@@ -21950,7 +19214,7 @@
 			(remove_unused_layers no)
 			(net "+5V")
 			(pinfunction "VDD_2")
-			(pintype "passive")
+			(pintype "power_in")
 			(thermal_bridge_angle 90)
 			(uuid "40b90f3f-6bfc-4c09-b30f-3770cc224b12")
 		)
@@ -21962,7 +19226,7 @@
 			(remove_unused_layers no)
 			(net "Net-(U5-VO)")
 			(pinfunction "VO_3")
-			(pintype "passive")
+			(pintype "input")
 			(thermal_bridge_angle 90)
 			(uuid "e18fdfae-f867-4eee-a578-af4c6366c68c")
 		)
@@ -21974,7 +19238,7 @@
 			(remove_unused_layers no)
 			(net "/LCD_RS")
 			(pinfunction "RS_4")
-			(pintype "passive")
+			(pintype "input")
 			(thermal_bridge_angle 90)
 			(uuid "02ac71ed-16bb-4688-8fe3-31c85920c22d")
 		)
@@ -21986,7 +19250,7 @@
 			(remove_unused_layers no)
 			(net "GND")
 			(pinfunction "R/W_5")
-			(pintype "passive")
+			(pintype "input")
 			(thermal_bridge_angle 90)
 			(uuid "53b7d632-1a62-4463-a95d-ff05f7df330f")
 		)
@@ -21998,7 +19262,7 @@
 			(remove_unused_layers no)
 			(net "/LCD_EN")
 			(pinfunction "EN_6")
-			(pintype "passive")
+			(pintype "input")
 			(thermal_bridge_angle 90)
 			(uuid "938dce15-22e4-42b1-b212-21a249237891")
 		)
@@ -22010,7 +19274,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U5-DB0-Pad7)")
 			(pinfunction "DB0_7")
-			(pintype "passive+no_connect")
+			(pintype "bidirectional")
 			(thermal_bridge_angle 90)
 			(uuid "9fc7d3ee-fa4b-40e1-a416-855560300425")
 		)
@@ -22022,7 +19286,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U5-DB1-Pad8)")
 			(pinfunction "DB1_8")
-			(pintype "passive+no_connect")
+			(pintype "bidirectional")
 			(thermal_bridge_angle 90)
 			(uuid "947f21d4-bc21-4b7d-80ff-4572aa9640ae")
 		)
@@ -22034,7 +19298,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U5-DB2-Pad9)")
 			(pinfunction "DB2_9")
-			(pintype "passive+no_connect")
+			(pintype "bidirectional")
 			(thermal_bridge_angle 90)
 			(uuid "b10bfaf3-7595-47b0-96f6-f030d9e3b051")
 		)
@@ -22046,7 +19310,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U5-DB3-Pad10)")
 			(pinfunction "DB3_10")
-			(pintype "passive+no_connect")
+			(pintype "bidirectional")
 			(thermal_bridge_angle 90)
 			(uuid "72dc17a6-7d51-4313-99c5-5e2dcc28016a")
 		)
@@ -22058,7 +19322,7 @@
 			(remove_unused_layers no)
 			(net "/LCD_D4")
 			(pinfunction "DB4_11")
-			(pintype "passive")
+			(pintype "bidirectional")
 			(thermal_bridge_angle 90)
 			(uuid "474f029f-af0b-4d50-bc5b-41c13e0dd1a1")
 		)
@@ -22070,7 +19334,7 @@
 			(remove_unused_layers no)
 			(net "/LCD_D5")
 			(pinfunction "DB5_12")
-			(pintype "passive")
+			(pintype "bidirectional")
 			(thermal_bridge_angle 90)
 			(uuid "fda08a14-476f-4a23-b15e-763595afc096")
 		)
@@ -22082,7 +19346,7 @@
 			(remove_unused_layers no)
 			(net "/LCD_D6")
 			(pinfunction "DB6_13")
-			(pintype "passive")
+			(pintype "bidirectional")
 			(thermal_bridge_angle 90)
 			(uuid "ebf551ae-9159-4844-b705-77acb651a36d")
 		)
@@ -22094,7 +19358,7 @@
 			(remove_unused_layers no)
 			(net "/LCD_D7")
 			(pinfunction "DB7_14")
-			(pintype "passive")
+			(pintype "bidirectional")
 			(thermal_bridge_angle 90)
 			(uuid "e6677e90-103a-42da-a18a-26792ee1af27")
 		)
@@ -22135,7 +19399,7 @@
 			)
 		)
 	)
-	(footprint "fabomatic-rev1.3:footprint_17af"
+	(footprint "fabomatic:footprint_17af"
 		(layer "B.Cu")
 		(uuid "5403105f-4c37-4bfb-864b-19f908b67a98")
 		(at 126.002 111.425 -90)
@@ -22190,31 +19454,7 @@
 				(justify mirror)
 			)
 		)
-		(property "JLC_3DModel_Q" "921b22c08da1494b9f58a68edaa1c9dc|18fdc50218d24603bae3bebe81d57978"
-			(at 0 0 90)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "47c7b6b4-5b17-4757-aff6-88a559fda18e")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "JLC_3D_Size" "40 60"
-			(at 0 0 90)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "d36dc5e7-e61a-419c-90b4-ab11bb10d023")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer Part" "Female headerHDR1X8-2.54"
+		(property "MPN" "Female headerHDR1X8-2.54"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -22238,35 +19478,11 @@
 				)
 			)
 		)
-		(property "Supplier Part" "C27438"
+		(property "LCSC" "C27438"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
 			(uuid "b75e52ae-d47a-4c3e-a775-ea37b516229d")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier" "LCSC"
-			(at 0 0 0)
-			(layer "B.SilkS")
-			(hide yes)
-			(uuid "783772a9-0e25-4bcd-a87e-7954d8f169b6")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Origin Footprint" "RFID-RC522"
-			(at 0 0 0)
-			(layer "B.SilkS")
-			(hide yes)
-			(uuid "c9bd1965-c937-4bf4-baca-86c931f66db9")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22726,7 +19942,7 @@
 			(remove_unused_layers no)
 			(net "/RFID_SDA")
 			(pinfunction "SDA_1")
-			(pintype "passive")
+			(pintype "input")
 			(uuid "ec122e08-9c44-43ce-9e1e-a5c1e79de6de")
 		)
 		(pad "2" thru_hole rect
@@ -22737,7 +19953,7 @@
 			(remove_unused_layers no)
 			(net "/RFID_SCK")
 			(pinfunction "SCK_2")
-			(pintype "passive")
+			(pintype "input")
 			(uuid "5e909eaa-7634-4be6-8a85-fa875d86a2db")
 		)
 		(pad "3" thru_hole rect
@@ -22748,7 +19964,7 @@
 			(remove_unused_layers no)
 			(net "/RFID_MOSI")
 			(pinfunction "MOSI_3")
-			(pintype "passive")
+			(pintype "input")
 			(uuid "b481b401-923f-4060-9f5a-0f822377b502")
 		)
 		(pad "4" thru_hole rect
@@ -22759,7 +19975,7 @@
 			(remove_unused_layers no)
 			(net "/RFID_MISO")
 			(pinfunction "MISO_4")
-			(pintype "passive")
+			(pintype "output")
 			(uuid "df27b245-2437-4b6b-8c37-4ee2abf4598e")
 		)
 		(pad "5" thru_hole rect
@@ -22770,7 +19986,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(J4-RQ-Pad5)")
 			(pinfunction "RQ_5")
-			(pintype "passive+no_connect")
+			(pintype "output")
 			(uuid "fe22d860-246e-449c-ad4b-563e3033709b")
 		)
 		(pad "6" thru_hole rect
@@ -22781,7 +19997,7 @@
 			(remove_unused_layers no)
 			(net "GND")
 			(pinfunction "GND_6")
-			(pintype "passive")
+			(pintype "power_in")
 			(uuid "2c9b9304-e708-4b33-97cd-59d24590f832")
 		)
 		(pad "7" thru_hole rect
@@ -22792,7 +20008,7 @@
 			(remove_unused_layers no)
 			(net "/RFID_RST")
 			(pinfunction "RST_7")
-			(pintype "passive")
+			(pintype "input")
 			(uuid "a8a46af6-d180-407d-8106-64471fe0d229")
 		)
 		(pad "8" thru_hole rect
@@ -22803,7 +20019,7 @@
 			(remove_unused_layers no)
 			(net "+3V3")
 			(pinfunction "3V3_8")
-			(pintype "passive")
+			(pintype "power_in")
 			(uuid "cdf2d9cf-3884-47a9-a48d-7ba731ce0155")
 		)
 		(embedded_fonts no)
@@ -22819,7 +20035,7 @@
 			)
 		)
 	)
-	(footprint "fabomatic-rev1.3:KEY-SMD_4P-L6.1-W6.1-P4.50-LS9.0"
+	(footprint "fabomatic:KEY-SMD_4P-L6.1-W6.1-P4.50-LS9.0"
 		(layer "B.Cu")
 		(uuid "d5fb71cc-c22e-4f9d-97bd-1df06e857c88")
 		(at 181.374 136.571 180)
@@ -22861,7 +20077,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" "Circuit:SPST Actuator Style:Round Button Operating Force:250gf Mounting Style:Brick nogging Switch Length:6.1mm Switch Width:6.1mm Switch Height:6mm Strike Gundam:不带 Contact Current:50mA Voltage Rating (DC):12V Insulation Resistance:100MΩ Actuator/Cap Col"
+		(property "Description" "Circuit:SPST Actuator Style:Round Button Operating Force:250gf Mounting Style:Brick nogging Switch Length:6.1mm Switch Width:6.1mm Switch Height:6mm Illuminated:No Contact Current:50mA Voltage Rating (DC):12V Insulation Resistance:100MΩ Actuator/Cap Col"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -22874,31 +20090,7 @@
 				(justify mirror)
 			)
 		)
-		(property "JLC_3DModel_Q" "14dc609026c9412ab5c7662dd5200f88"
-			(at 0 0 0)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "76ac26f1-7d2c-42e9-bef5-da17bd3b184d")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "JLC_3D_Size" "9 6.1"
-			(at 0 0 0)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "257d8d79-d550-461e-8a03-be1dde5a5b9d")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer Part" "TSA063G60-250"
+		(property "MPN" "TSA063G60-250"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -22910,7 +20102,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "BRIGHT(博瑞泰)"
+		(property "Manufacturer" "BRIGHT"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -22922,35 +20114,11 @@
 				)
 			)
 		)
-		(property "Supplier Part" "C294566"
+		(property "LCSC" "C294566"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
 			(uuid "7e940fd6-f475-4b64-9b39-931fa8389e3f")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier" "LCSC"
-			(at 0 0 0)
-			(layer "B.SilkS")
-			(hide yes)
-			(uuid "29f6edb9-6fa3-448e-a140-930849f1e3ff")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "LCSC Part Name" "6.1*6.1*6mm 立贴 轻触开关"
-			(at 0 0 0)
-			(layer "B.SilkS")
-			(hide yes)
-			(uuid "5fa7747e-017a-4e05-abcf-89590574436c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23244,7 +20412,7 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "unconnected-(SW1-Pad1)")
 			(pinfunction "1_1")
-			(pintype "passive+no_connect")
+			(pintype "passive")
 			(uuid "5a7f8edb-27ad-49f8-bdc8-d7088aa66743")
 		)
 		(pad "2" smd rect
@@ -23262,7 +20430,7 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "unconnected-(SW1-Pad3)")
 			(pinfunction "3_3")
-			(pintype "passive+no_connect")
+			(pintype "passive")
 			(uuid "d58e3de7-cedb-4eec-a316-8e4839a05f76")
 		)
 		(pad "4" smd rect
@@ -23287,7 +20455,7 @@
 			)
 		)
 	)
-	(footprint "fabomatic-rev1.3:LED-TH_4P-BD5.8-P1.30"
+	(footprint "fabomatic:LED-TH_4P-BD5.8-P1.30"
 		(layer "B.Cu")
 		(uuid "d70501d1-8953-40a7-822b-7726896b82c5")
 		(at 176.675 127.681 180)
@@ -23329,7 +20497,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" "Lamp Holder Type:5mm圆形灯头"
+		(property "Description" "Lamp Holder Type:5 mm round"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -23342,31 +20510,7 @@
 				(justify mirror)
 			)
 		)
-		(property "JLC_3DModel_Q" "c72be879f3524f1a98ecc777e3f6c776"
-			(at 0 0 0)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "833621d0-fb29-4cd4-8290-b5b4728e5b3a")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "JLC_3D_Size" "5.4 5.7965"
-			(at 0 0 0)
-			(layer "Cmts.User")
-			(hide yes)
-			(uuid "6de08390-de5b-4f81-934a-21f3e926b6b0")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer Part" "WS2812D-F5"
+		(property "MPN" "WS2812D-F5"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -23390,35 +20534,11 @@
 				)
 			)
 		)
-		(property "Supplier Part" "C190565"
+		(property "LCSC" "C190565"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
 			(uuid "1748273c-07c1-4a40-ad9b-8e624aeb873f")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier" "LCSC"
-			(at 0 0 0)
-			(layer "B.SilkS")
-			(hide yes)
-			(uuid "2c47ab34-f054-4085-926e-0075ba45aeae")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "LCSC Part Name" "WS2812D-F5"
-			(at 0 0 0)
-			(layer "B.SilkS")
-			(hide yes)
-			(uuid "2bd2640c-5623-4f28-851c-de15ae27cfb4")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23679,7 +20799,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(D3-Dout-Pad1)")
 			(pinfunction "Dout_1")
-			(pintype "passive+no_connect")
+			(pintype "output")
 			(thermal_bridge_angle 90)
 			(uuid "483bd28d-872b-4bb9-ba75-0c6fd895d14e")
 		)
@@ -23689,9 +20809,9 @@
 			(drill 0.7)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "Net-(D2-C)")
+			(net "Net-(D2-K)")
 			(pinfunction "VDD_2")
-			(pintype "passive")
+			(pintype "power_in")
 			(thermal_bridge_angle 90)
 			(uuid "eff5d202-ad88-4dfe-903a-c1d04eee0422")
 		)
@@ -23703,7 +20823,7 @@
 			(remove_unused_layers no)
 			(net "GND")
 			(pinfunction "GND_3")
-			(pintype "passive")
+			(pintype "power_in")
 			(thermal_bridge_angle 90)
 			(uuid "945361b1-4182-4114-b5ba-e189bfb8acd7")
 		)
@@ -23715,7 +20835,7 @@
 			(remove_unused_layers no)
 			(net "/NEO")
 			(pinfunction "Din_4")
-			(pintype "passive")
+			(pintype "input")
 			(thermal_bridge_angle 90)
 			(uuid "9484fd16-a758-4ce5-9c66-f583ba2007e0")
 		)
@@ -32720,7 +29840,7 @@
 		(end 176.294 123.008)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "Net-(D2-C)")
+		(net "Net-(D2-K)")
 		(uuid "47f8e6f2-6aee-4260-b0fc-58306c391b61")
 	)
 	(segment
@@ -32728,7 +29848,7 @@
 		(end 174.516 119.0195)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "Net-(D2-C)")
+		(net "Net-(D2-K)")
 		(uuid "5539de0b-6571-4ecc-9139-5bd7d96542b2")
 	)
 	(segment
@@ -32736,7 +29856,7 @@
 		(end 176.294 122.601)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "Net-(D2-C)")
+		(net "Net-(D2-K)")
 		(uuid "8fe74b18-4777-4652-8b88-9ce321998369")
 	)
 	(segment
@@ -32744,7 +29864,7 @@
 		(end 176.294 123.008)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "Net-(D2-C)")
+		(net "Net-(D2-K)")
 		(uuid "9d449ba8-6423-4768-8c0e-56f209f3e0f4")
 	)
 	(segment
@@ -32752,7 +29872,7 @@
 		(end 174.516 120.823)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "Net-(D2-C)")
+		(net "Net-(D2-K)")
 		(uuid "b81d9281-743b-4930-a270-5cf19ec57fb2")
 	)
 	(via
@@ -32760,7 +29880,7 @@
 		(size 0.61)
 		(drill 0.305)
 		(layers "F.Cu" "B.Cu")
-		(net "Net-(D2-C)")
+		(net "Net-(D2-K)")
 		(uuid "3500d7a6-9b8c-4cff-abb2-d402b5144d63")
 	)
 	(segment
@@ -32768,7 +29888,7 @@
 		(end 176.294 123.008)
 		(width 0.254)
 		(layer "B.Cu")
-		(net "Net-(D2-C)")
+		(net "Net-(D2-K)")
 		(uuid "08d11ff7-c2ba-46a7-b586-613f5b38edc9")
 	)
 	(segment
@@ -32776,7 +29896,7 @@
 		(end 176.025 123.277)
 		(width 0.254)
 		(layer "B.Cu")
-		(net "Net-(D2-C)")
+		(net "Net-(D2-K)")
 		(uuid "f7db1ffc-baf6-4927-b1f0-cf3f3d06d444")
 	)
 	(segment
@@ -32784,7 +29904,7 @@
 		(end 168.42 66.213)
 		(width 1)
 		(layer "F.Cu")
-		(net "Net-(D1-C)")
+		(net "Net-(D1-K)")
 		(uuid "0bb1a9e1-cff0-43a5-bb7e-5a23341d8ec4")
 	)
 	(segment
@@ -32792,7 +29912,7 @@
 		(end 170.706 70.658)
 		(width 1)
 		(layer "F.Cu")
-		(net "Net-(D1-C)")
+		(net "Net-(D1-K)")
 		(uuid "1b9781e6-f25c-47ff-a377-f67a1cdc09b4")
 	)
 	(segment
@@ -32800,7 +29920,7 @@
 		(end 177.818 91.105)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "Net-(D1-C)")
+		(net "Net-(D1-K)")
 		(uuid "1d753c57-c0d8-44bf-8c21-9d760147bb99")
 	)
 	(segment
@@ -32808,7 +29928,7 @@
 		(end 170.706 68.499)
 		(width 1)
 		(layer "F.Cu")
-		(net "Net-(D1-C)")
+		(net "Net-(D1-K)")
 		(uuid "7f8a877d-cdb5-477d-bd01-eb244ce9ca11")
 	)
 	(segment
@@ -32816,7 +29936,7 @@
 		(end 146.977 74.056)
 		(width 1)
 		(layer "F.Cu")
-		(net "Net-(D1-C)")
+		(net "Net-(D1-K)")
 		(uuid "adf1faa0-dcff-478f-8ccf-e0c12ddd68e5")
 	)
 	(segment
@@ -32824,7 +29944,7 @@
 		(end 150.259 66.314)
 		(width 1)
 		(layer "F.Cu")
-		(net "Net-(D1-C)")
+		(net "Net-(D1-K)")
 		(uuid "c48ec18c-e8cc-49ad-91aa-955dfcdd7add")
 	)
 	(segment
@@ -32832,7 +29952,7 @@
 		(end 150.259 70.774)
 		(width 1)
 		(layer "F.Cu")
-		(net "Net-(D1-C)")
+		(net "Net-(D1-K)")
 		(uuid "dd7ce04f-3dac-48d5-95f5-c3dfc88e89fb")
 	)
 	(via
@@ -32840,7 +29960,7 @@
 		(size 0.61)
 		(drill 0.305)
 		(layers "F.Cu" "B.Cu")
-		(net "Net-(D1-C)")
+		(net "Net-(D1-K)")
 		(uuid "3e92d582-69d2-46f5-8b9a-f5575764ced1")
 	)
 	(via
@@ -32848,7 +29968,7 @@
 		(size 0.61)
 		(drill 0.305)
 		(layers "F.Cu" "B.Cu")
-		(net "Net-(D1-C)")
+		(net "Net-(D1-K)")
 		(uuid "a2025d2f-e69c-44ce-8be7-0cbd6ef3dee5")
 	)
 	(segment
@@ -32856,7 +29976,7 @@
 		(end 177.818 73.96)
 		(width 0.254)
 		(layer "B.Cu")
-		(net "Net-(D1-C)")
+		(net "Net-(D1-K)")
 		(uuid "0d0ae0d0-e097-4d83-a4fb-eb2b981493c3")
 	)
 	(segment
@@ -32864,7 +29984,7 @@
 		(end 177.818 91.105)
 		(width 0.254)
 		(layer "B.Cu")
-		(net "Net-(D1-C)")
+		(net "Net-(D1-K)")
 		(uuid "14be7973-d588-4536-95ea-a6e1c15340c8")
 	)
 	(segment
@@ -32872,7 +29992,7 @@
 		(end 174.516 70.658)
 		(width 0.254)
 		(layer "B.Cu")
-		(net "Net-(D1-C)")
+		(net "Net-(D1-K)")
 		(uuid "f2766463-ca61-4f07-9130-ebdbda5e8e27")
 	)
 	(segment
@@ -32880,7 +30000,7 @@
 		(end 188.435 78.3965)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "Net-(J2-Pad3)")
+		(net "Net-(J2-Pin_3)")
 		(uuid "28ceefd9-5e98-4007-b03d-7754ab2eab2f")
 	)
 	(segment
@@ -32888,7 +30008,7 @@
 		(end 188.325 78.5065)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "Net-(J2-Pad3)")
+		(net "Net-(J2-Pin_3)")
 		(uuid "30e6cb7f-1311-4d98-b07f-272a34d54a9b")
 	)
 	(segment
@@ -32896,7 +30016,7 @@
 		(end 183.406 77.389)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "Net-(J2-Pad3)")
+		(net "Net-(J2-Pin_3)")
 		(uuid "61775c9b-c145-4f1d-8dcf-d38addb26df4")
 	)
 	(segment
@@ -32904,7 +30024,7 @@
 		(end 166.515 81.54)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "Net-(J2-Pad3)")
+		(net "Net-(J2-Pin_3)")
 		(uuid "a338f493-a41f-4202-817f-93112cdb448c")
 	)
 	(segment
@@ -32912,7 +30032,7 @@
 		(end 184.422 78.405)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "Net-(J2-Pad3)")
+		(net "Net-(J2-Pin_3)")
 		(uuid "b59eea6e-b280-42eb-8a0b-e1dbf01855d7")
 	)
 	(segment
@@ -32920,7 +30040,7 @@
 		(end 189.121 78.3965)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "Net-(J2-Pad3)")
+		(net "Net-(J2-Pin_3)")
 		(uuid "c2c0ab27-27a7-4b11-a5b0-f143421237c6")
 	)
 	(segment
@@ -32928,7 +30048,7 @@
 		(end 170.666 77.389)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "Net-(J2-Pad3)")
+		(net "Net-(J2-Pin_3)")
 		(uuid "dd24f10d-f5ba-4d9b-b52d-9ba0ce8189ad")
 	)
 	(segment

@@ -13,346 +13,18 @@
 		(comment 2 "Converted from EasyEDA Pro, see hardware/rev 2.0/README.md")
 	)
 	(lib_symbols
-		(symbol "fabomatic-rev1.3:0603WAF1003T5E"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "R"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "100k"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
+		(symbol "Connector:Screw_Terminal_01x04"
+			(pin_names
+				(offset 1.016)
 				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
 			)
-			(property "Footprint" "fabomatic-rev1.3:R0603"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20200306/C422600_1E6D84923E4A46A82E41ADD87F860B5C.pdf"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Type:Thick Film Resistors Resistance:100kΩ Tolerance:±1% Tolerance:±1% Power(Watts): Overload Voltage (Max): Temperature Coefficient:±100ppm/°C Temperature Coefficient:±100ppm/°C Operating Temperature Range:-55°C~+155°C Operating Temperature Range:-55°C~+155°C"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer Part" "0603WAF1003T5E"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer" "UNI-ROYAL(厚声)"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Supplier Part" "C25803"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Supplier" "LCSC"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "LCSC Part Name" "100kΩ ±1% 100mW 厚膜电阻"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "0603WAF1003T5E_1_0"
-				(rectangle
-					(start -2.54 -1.016)
-					(end 2.54 1.016)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 0.0254 0.0254)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 0.0254 0.0254)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 0 180)
-					(length 2.54)
-					(name "2"
-						(effects
-							(font
-								(size 0.0254 0.0254)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 0.0254 0.0254)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "fabomatic-rev1.3:0603WAF5101T5E"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "R"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "5.1k"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "fabomatic-rev1.3:R0603"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20200306/C422600_1E6D84923E4A46A82E41ADD87F860B5C.pdf"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Type:Thick Film Resistors Resistance:5.1kΩ Tolerance:±1% Tolerance:±1% Power(Watts): Overload Voltage (Max): Temperature Coefficient:±100ppm/°C Temperature Coefficient:±100ppm/°C Operating Temperature Range:-55°C~+155°C Operating Temperature Range:-55°C~+155°C"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer Part" "0603WAF5101T5E"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer" "UNI-ROYAL(厚声)"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Supplier Part" "C23186"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Supplier" "LCSC"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "LCSC Part Name" "5.1kΩ ±1% 100mW 厚膜电阻"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "0603WAF5101T5E_1_0"
-				(rectangle
-					(start -2.54 -1.016)
-					(end 2.54 1.016)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 0.0254 0.0254)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 0.0254 0.0254)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 0 180)
-					(length 2.54)
-					(name "2"
-						(effects
-							(font
-								(size 0.0254 0.0254)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 0.0254 0.0254)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "fabomatic-rev1.3:DB103-5.0-4P-GN-S"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "J"
-				(at 0 0 0)
+				(at 0 5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -362,7 +34,7 @@
 				)
 			)
 			(property "Value" "Screw_Terminal_01x04"
-				(at 0 0 0)
+				(at 0 -7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -371,219 +43,7 @@
 					)
 				)
 			)
-			(property "Footprint" "fabomatic-rev1.3:CONN-TH_4P-P5.00_DB103-5.0-4P-GN-S"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20230106/752C703EF48364998289896F4CC52B88.pdf"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Structure:1x4P Pitch:5mm Color:Green Mounting Style:Straight Current Rating (Max):18A Voltage Rating (Max):250V Number of Pins:4P Number of Rows:1 Wire Gauge - AWG:12~24 Wire Gauge - AWG:12~24 Wire Gauge - mm2:2.5 Wire Gauge - mm2:2.5 Number of PINs Per R"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer Part" "DB103-5.0-4P-GN-S"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer" "DORABO(地博电气)"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Supplier Part" "C430585"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Supplier" "LCSC"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "LCSC Part Name" "5mm 1x4P 排数:1 每排P数:4 直插"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "DB103-5.0-4P-GN-S_1_0"
-				(rectangle
-					(start -2.54 -6.35)
-					(end 2.54 6.35)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center -1.27 5.08)
-					(radius 0.381)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -5.08 3.81 0)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 1.27 0)
-					(length 2.54)
-					(name "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -1.27 0)
-					(length 2.54)
-					(name "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -3.81 0)
-					(length 2.54)
-					(name "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "fabomatic-rev1.3:Jumper"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "JP"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "fabomatic-rev1.3:JUMPER"
+			(property "Footprint" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -605,7 +65,7 @@
 					)
 				)
 			)
-			(property "Description" ""
+			(property "Description" "Generic screw terminal, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -616,25 +76,130 @@
 					)
 				)
 			)
-			(symbol "Jumper_1_0"
+			(property "ki_keywords" "screw terminal"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "TerminalBlock*:*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Screw_Terminal_01x04_1_1"
+				(rectangle
+					(start -1.27 3.81)
+					(end 1.27 -6.35)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
 				(polyline
 					(pts
-						(xy -2.032 0.508) (xy -1.9558 0.508) (xy -1.8796 0.5334) (xy -1.8034 0.5588) (xy -1.7272 0.5842)
-						(xy -1.6764 0.6096) (xy -1.6002 0.635) (xy -1.524 0.635) (xy -1.4732 0.6604) (xy -1.397 0.6858)
-						(xy -1.3462 0.6858) (xy -1.27 0.7112) (xy -1.2192 0.7366) (xy -1.143 0.7366) (xy -1.0922 0.762)
-						(xy -1.016 0.762) (xy -0.9652 0.7874) (xy -0.889 0.7874) (xy -0.8382 0.8128) (xy -0.762 0.8128)
-						(xy -0.7112 0.8128) (xy -0.635 0.8382) (xy -0.5842 0.8382) (xy -0.5334 0.8382) (xy -0.4572 0.8636)
-						(xy -0.4064 0.8636) (xy -0.3556 0.8636) (xy -0.2794 0.8636) (xy -0.2286 0.8636) (xy -0.1778 0.8636)
-						(xy -0.1016 0.8636) (xy -0.0508 0.8636) (xy 0 0.889) (xy 0.0508 0.8636) (xy 0.1016 0.8636) (xy 0.1778 0.8636)
-						(xy 0.2286 0.8636) (xy 0.2794 0.8636) (xy 0.3556 0.8636) (xy 0.4064 0.8636) (xy 0.4572 0.8636)
-						(xy 0.5334 0.8382) (xy 0.5842 0.8382) (xy 0.635 0.8382) (xy 0.7112 0.8128) (xy 0.762 0.8128) (xy 0.8382 0.8128)
-						(xy 0.889 0.7874) (xy 0.9652 0.7874) (xy 1.016 0.762) (xy 1.0922 0.762) (xy 1.143 0.7366) (xy 1.2192 0.7366)
-						(xy 1.27 0.7112) (xy 1.3462 0.6858) (xy 1.397 0.6858) (xy 1.4732 0.6604) (xy 1.524 0.635) (xy 1.6002 0.635)
-						(xy 1.6764 0.6096) (xy 1.7272 0.5842) (xy 1.8034 0.5588) (xy 1.8796 0.5334) (xy 1.9558 0.508)
-						(xy 2.032 0.508)
+						(xy -0.5334 2.8702) (xy 0.3302 2.032)
 					)
 					(stroke
-						(width 0)
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.5334 0.3302) (xy 0.3302 -0.508)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.5334 -2.2098) (xy 0.3302 -3.048)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.5334 -4.7498) (xy 0.3302 -5.588)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.3556 3.048) (xy 0.508 2.2098)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.3556 0.508) (xy 0.508 -0.3302)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.3556 -2.032) (xy 0.508 -2.8702)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.3556 -4.572) (xy 0.508 -5.4102)
+					)
+					(stroke
+						(width 0.1524)
 						(type default)
 					)
 					(fill
@@ -642,10 +207,10 @@
 					)
 				)
 				(circle
-					(center -0.508 0)
-					(radius 0.254)
+					(center 0 2.54)
+					(radius 0.635)
 					(stroke
-						(width 0)
+						(width 0.1524)
 						(type default)
 					)
 					(fill
@@ -653,10 +218,32 @@
 					)
 				)
 				(circle
-					(center 0.508 0)
-					(radius 0.254)
+					(center 0 0)
+					(radius 0.635)
 					(stroke
-						(width 0)
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 -2.54)
+					(radius 0.635)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 -5.08)
+					(radius 0.635)
+					(stroke
+						(width 0.1524)
 						(type default)
 					)
 					(fill
@@ -664,37 +251,73 @@
 					)
 				)
 				(pin passive line
-					(at -2.54 0 0)
-					(length 1.778)
-					(name "1"
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_1"
 						(effects
 							(font
-								(size 0.0254 0.0254)
+								(size 1.27 1.27)
 							)
 						)
 					)
 					(number "1"
 						(effects
 							(font
-								(size 0.0254 0.0254)
+								(size 1.27 1.27)
 							)
 						)
 					)
 				)
 				(pin passive line
-					(at 2.54 0 180)
-					(length 1.778)
-					(name "2"
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_2"
 						(effects
 							(font
-								(size 0.0254 0.0254)
+								(size 1.27 1.27)
 							)
 						)
 					)
 					(number "2"
 						(effects
 							(font
-								(size 0.0254 0.0254)
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -5.08 0)
+					(length 3.81)
+					(name "Pin_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
 							)
 						)
 					)
@@ -702,14 +325,21 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "fabomatic-rev1.3:SS34_C8678"
+		(symbol "Device:D_Schottky"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "D"
-				(at 0 0 0)
+				(at 0 2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -718,8 +348,8 @@
 					)
 				)
 			)
-			(property "Value" ""
-				(at 0 0 0)
+			(property "Value" "D_Schottky"
+				(at 0 -2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -728,18 +358,7 @@
 					)
 				)
 			)
-			(property "Footprint" "fabomatic-rev1.3:SMA_L4.3-W2.6-LS5.2-RD"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20230314/A80AE34493C69B89E2F4B1712F433538.pdf"
+			(property "Footprint" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -750,7 +369,7 @@
 					)
 				)
 			)
-			(property "Description" "Diode Configuration:Single Forward Voltage (Vf@If):550mV@3A Reverse Voltage (Vr):40V Average Rectified Current (Io):3A Reverse Leakage Current (Ir):500uA@40V"
+			(property "Datasheet" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -761,7 +380,7 @@
 					)
 				)
 			)
-			(property "Manufacturer Part" "SS34"
+			(property "Description" "Schottky diode"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -772,7 +391,7 @@
 					)
 				)
 			)
-			(property "Manufacturer" "MDD"
+			(property "ki_keywords" "diode Schottky"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -783,7 +402,7 @@
 					)
 				)
 			)
-			(property "Supplier Part" "C8678"
+			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -794,32 +413,563 @@
 					)
 				)
 			)
-			(property "Supplier" "LCSC"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "LCSC Part Name" "电压:40V 电流:3A"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "SS34_C8678_1_0"
+			(symbol "D_Schottky_0_1"
 				(polyline
 					(pts
-						(xy -1.27 0) (xy -1.27 2.032) (xy -1.27 2.032) (xy -1.778 2.032) (xy -1.778 2.032) (xy -1.778 1.778)
+						(xy -1.905 0.635) (xy -1.905 1.27) (xy -1.27 1.27) (xy -1.27 -1.27) (xy -0.635 -1.27) (xy -0.635 -0.635)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "D_Schottky_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:R"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 2.032 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R"
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Jumper:SolderJumper_2_Open"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "JP"
+				(at 0 2.032 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SolderJumper_2_Open"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Solder Jumper, 2-pole, open"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "solder jumper SPST"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SolderJumper*Open*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SolderJumper_2_Open_0_1"
+				(polyline
+					(pts
+						(xy -0.254 1.016) (xy -0.254 -1.016)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -0.254 -1.016)
+					(mid -1.2656 0)
+					(end -0.254 1.016)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(arc
+					(start 0.254 1.016)
+					(mid 1.2656 0)
+					(end 0.254 -1.016)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 1.016) (xy 0.254 -1.016)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SolderJumper_2_Open_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 3.81)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Power_Protection:USBLC6-2SC6"
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0.635 5.715 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "USBLC6-2SC6"
+				(at 0.635 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
+				(at 1.27 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+					(justify left)
+				)
+			)
+			(property "Datasheet" "https://www.st.com/resource/en/datasheet/usblc6-2.pdf"
+				(at 1.27 -8.255 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Description" "Very low capacitance ESD protection diode, 2 data-line, SOT-23-6"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "usb ethernet video"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SOT?23*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "USBLC6-2SC6_0_0"
+				(circle
+					(center -1.524 0)
+					(radius 0.0001)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -0.508 2.032)
+					(radius 0.0001)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -0.508 -4.572)
+					(radius 0.0001)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0.508 2.032)
+					(radius 0.0001)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0.508 -4.572)
+					(radius 0.0001)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 1.524 -2.54)
+					(radius 0.0001)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "USBLC6-2SC6_0_1"
+				(polyline
+					(pts
+						(xy -2.54 0) (xy 2.54 0)
 					)
 					(stroke
 						(width 0)
@@ -831,7 +981,7 @@
 				)
 				(polyline
 					(pts
-						(xy -1.27 0) (xy -1.27 -2.032) (xy -1.27 -2.032) (xy -0.762 -2.032) (xy -0.762 -2.032) (xy -0.762 -1.778)
+						(xy -2.54 -2.54) (xy 2.54 -2.54)
 					)
 					(stroke
 						(width 0)
@@ -843,7 +993,165 @@
 				)
 				(polyline
 					(pts
-						(xy 1.27 1.524) (xy -1.27 0) (xy -1.27 0) (xy 1.27 -1.778) (xy 1.27 -1.778) (xy 1.27 1.524)
+						(xy -2.032 0.508) (xy -1.016 0.508) (xy -1.524 1.524) (xy -2.032 0.508)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -3.048) (xy -1.016 -3.048)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.016 1.524) (xy -2.032 1.524)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.016 -4.064) (xy -2.032 -4.064) (xy -1.524 -3.048) (xy -1.016 -4.064)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.508 -1.143) (xy -0.508 -0.762) (xy 0.508 -0.762)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy -0.508 2.032) (xy 0.508 2.032) (xy 0 1.524) (xy 0 -4.064) (xy -0.508 -4.572) (xy 0.508 -4.572)
+						(xy 0 -5.08)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.508 -1.778) (xy -0.508 -1.778) (xy 0 -0.762) (xy 0.508 -1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.016 1.524) (xy 2.032 1.524)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.016 -3.048) (xy 2.032 -3.048)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.032 0.508) (xy 1.016 0.508) (xy 1.524 1.524) (xy 2.032 0.508)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.032 -4.064) (xy 1.016 -4.064) (xy 1.524 -3.048) (xy 2.032 -4.064)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "USBLC6-2SC6_1_1"
+				(rectangle
+					(start -2.54 2.794)
+					(end 2.54 -5.334)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.508 2.032) (xy -1.524 2.032) (xy -1.524 -4.572) (xy -0.508 -4.572)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.508 -4.572) (xy 1.524 -4.572) (xy 1.524 2.032) (xy 0.508 2.032)
 					)
 					(stroke
 						(width 0)
@@ -855,36 +1163,108 @@
 				)
 				(pin passive line
 					(at -5.08 0 0)
-					(length 3.81)
-					(name "K"
+					(length 2.54)
+					(name "I/O1"
 						(effects
 							(font
-								(size 0.0254 0.0254)
+								(size 1.27 1.27)
 							)
 						)
 					)
 					(number "1"
 						(effects
 							(font
-								(size 0.0254 0.0254)
+								(size 1.27 1.27)
 							)
 						)
 					)
 				)
 				(pin passive line
-					(at 5.08 0 180)
-					(length 3.81)
-					(name "A"
+					(at 0 -7.62 90)
+					(length 2.54)
+					(name "GND"
 						(effects
 							(font
-								(size 0.0254 0.0254)
+								(size 1.27 1.27)
 							)
 						)
 					)
 					(number "2"
 						(effects
 							(font
-								(size 0.0254 0.0254)
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 2.54)
+					(name "I/O2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -2.54 180)
+					(length 2.54)
+					(name "I/O2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 5.08 270)
+					(length 2.54)
+					(name "VBUS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "I/O1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
 							)
 						)
 					)
@@ -892,7 +1272,10 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "fabomatic-rev1.3:U262-16XN-4BVC11"
+		(symbol "fabomatic:U262-16XN-4BVC11"
+			(pin_names
+				(offset 1.016)
+			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -918,7 +1301,7 @@
 					)
 				)
 			)
-			(property "Footprint" "fabomatic-rev1.3:USB-3.1-SMD_U262-161N-4BVC11"
+			(property "Footprint" "fabomatic:USB-3.1-SMD_U262-161N-4BVC11"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -940,7 +1323,7 @@
 					)
 				)
 			)
-			(property "Description" "Connector Type:Type-C Standard:USB 3.1 Gender:Female Number of Ports:1 Number of Contacts:16P Mounting Style:卧贴 Current Rating - Power (Max):3A Contact Material:Copper Alloy Contact Plating:Gold Operating Temperature Range:-40°C~+85°C Operating Temperature"
+			(property "Description" "Connector Type:Type-C Standard:USB 3.1 Gender:Female Number of Ports:1 Number of Contacts:16P Mounting Style:horizontal SMD Current Rating - Power (Max):3A Contact Material:Copper Alloy Contact Plating:Gold Operating Temperature Range:-40°C~+85°C Operating Temperature"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -951,7 +1334,7 @@
 					)
 				)
 			)
-			(property "Manufacturer Part" "U262-161N-4BVC11"
+			(property "MPN" "U262-161N-4BVC11"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -962,7 +1345,7 @@
 					)
 				)
 			)
-			(property "Manufacturer" "XKB Connectivity(中国星坤)"
+			(property "Manufacturer" "XKB Connectivity"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -973,29 +1356,7 @@
 					)
 				)
 			)
-			(property "Supplier Part" "C319148"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Supplier" "LCSC"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "LCSC Part Name" "Type-C 母 卧贴"
+			(property "LCSC" "C319148"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1054,7 +1415,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin bidirectional line
 					(at -2.54 12.7 270)
 					(length 5.08)
 					(name "CC1"
@@ -1072,7 +1433,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin bidirectional line
 					(at 0 12.7 270)
 					(length 5.08)
 					(name "DP1"
@@ -1090,7 +1451,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin bidirectional line
 					(at 2.54 12.7 270)
 					(length 5.08)
 					(name "DN1"
@@ -1108,7 +1469,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin bidirectional line
 					(at 5.08 12.7 270)
 					(length 5.08)
 					(name "SBU1"
@@ -1162,7 +1523,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin bidirectional line
 					(at -2.54 -12.7 90)
 					(length 5.08)
 					(name "CC2"
@@ -1180,7 +1541,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin bidirectional line
 					(at 0 -12.7 90)
 					(length 5.08)
 					(name "DP2"
@@ -1198,7 +1559,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin bidirectional line
 					(at 2.54 -12.7 90)
 					(length 5.08)
 					(name "DN2"
@@ -1216,7 +1577,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin bidirectional line
 					(at 5.08 -12.7 90)
 					(length 5.08)
 					(name "SBU2"
@@ -1302,199 +1663,6 @@
 						(effects
 							(font
 								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "fabomatic-rev1.3:USBLC6"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "fabomatic-rev1.3:"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "USBLC6_1_0"
-				(rectangle
-					(start -7.62 -5.08)
-					(end 7.62 5.08)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center -6.35 3.81)
-					(radius 0.381)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -10.16 2.54 0)
-					(length 2.54)
-					(name "IO1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -10.16 0 0)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -10.16 -2.54 0)
-					(length 2.54)
-					(name "IO2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 10.16 -2.54 180)
-					(length 2.54)
-					(name "IO2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 10.16 0 180)
-					(length 2.54)
-					(name "VBUS"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 10.16 2.54 180)
-					(length 2.54)
-					(name "IO1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
 							)
 						)
 					)
@@ -2056,18 +2224,6 @@
 		(uuid "db0bfe7d-c411-4e62-9855-231ba79e0a19")
 	)
 	(junction
-		(at 73.66 77.47)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "02e32f89-19c3-43f2-8075-54495833ca53")
-	)
-	(junction
-		(at 66.04 80.01)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "258eb12d-0198-4447-9314-a777332bee15")
-	)
-	(junction
 		(at 66.04 63.5)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2086,10 +2242,10 @@
 		(uuid "a4fdb7a0-4850-432a-b4ce-c90e4b466b52")
 	)
 	(junction
-		(at 71.12 73.66)
+		(at 82.55 60.96)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "ac8b4c82-ef64-4f61-bcf4-7974373cac54")
+		(uuid "af1ae889-f5ae-4445-a7b0-6c1e46241ee1")
 	)
 	(junction
 		(at 27.94 57.15)
@@ -2114,12 +2270,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b62467e5-8138-44b2-8928-1690ba6cd014")
-	)
-	(junction
-		(at 95.25 60.96)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "bb2270cb-d5ff-41a6-ac82-e8dab4dc70c4")
 	)
 	(junction
 		(at 218.44 59.69)
@@ -2181,16 +2331,6 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 77.47) (xy 97.79 77.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0bbcb649-7af2-4501-b2fc-f991328b0b2b")
-	)
-	(wire
-		(pts
 			(xy 66.04 58.42) (xy 68.58 58.42)
 		)
 		(stroke
@@ -2218,6 +2358,16 @@
 			(type default)
 		)
 		(uuid "0e08e036-265a-4dc1-ba72-635d61372208")
+	)
+	(wire
+		(pts
+			(xy 86.36 81.28) (xy 83.82 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0f0b0649-03b6-4ad8-b6ac-dcafa4a94944")
 	)
 	(wire
 		(pts
@@ -2261,7 +2411,7 @@
 	)
 	(wire
 		(pts
-			(xy 214.63 53.34) (xy 218.44 53.34)
+			(xy 217.17 53.34) (xy 218.44 53.34)
 		)
 		(stroke
 			(width 0)
@@ -2271,13 +2421,13 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 73.66) (xy 71.12 82.55)
+			(xy 82.55 60.96) (xy 95.25 60.96)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "30f0adc2-2a4b-4060-92d3-0349b1dc6162")
+		(uuid "36ad9ce3-c5d6-43c6-a696-40c7e128b3cf")
 	)
 	(wire
 		(pts
@@ -2308,6 +2458,16 @@
 			(type default)
 		)
 		(uuid "408325b3-a258-46b6-9099-779a7de27b7f")
+	)
+	(wire
+		(pts
+			(xy 30.48 44.45) (xy 29.21 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "42d1d55a-c1d6-423c-b589-31ff380d54da")
 	)
 	(wire
 		(pts
@@ -2361,16 +2521,6 @@
 	)
 	(wire
 		(pts
-			(xy 186.69 48.26) (xy 191.77 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4faa50f5-0359-4828-8129-fd8673c486f9")
-	)
-	(wire
-		(pts
 			(xy 43.18 72.39) (xy 43.18 69.85)
 		)
 		(stroke
@@ -2388,6 +2538,26 @@
 			(type default)
 		)
 		(uuid "58afac55-c0dd-47b3-9dcf-187a5c6ae3c2")
+	)
+	(wire
+		(pts
+			(xy 91.44 88.9) (xy 91.44 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5b8c4ba5-9fdc-41c8-a885-d2b372a367bf")
+	)
+	(wire
+		(pts
+			(xy 95.25 50.8) (xy 95.25 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5f2f51da-5068-4a18-97c6-257bb8c8eb5b")
 	)
 	(wire
 		(pts
@@ -2411,6 +2581,16 @@
 	)
 	(wire
 		(pts
+			(xy 182.88 53.34) (xy 180.34 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "641c634e-60d1-493a-99fc-136dcb7d8363")
+	)
+	(wire
+		(pts
 			(xy 176.53 73.66) (xy 176.53 71.12)
 		)
 		(stroke
@@ -2421,7 +2601,7 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 60.96) (xy 95.25 60.96)
+			(xy 66.04 60.96) (xy 82.55 60.96)
 		)
 		(stroke
 			(width 0)
@@ -2441,23 +2621,13 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 80.01) (xy 66.04 80.01)
+			(xy 208.28 71.12) (xy 205.74 71.12)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6692027b-f917-4427-9c56-533574646a94")
-	)
-	(wire
-		(pts
-			(xy 95.25 80.01) (xy 93.98 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "67fc3c75-006d-46a4-9d6f-83ad42f63e1f")
+		(uuid "66f58cbc-65cc-4bad-bb68-19e1b5bdaceb")
 	)
 	(wire
 		(pts
@@ -2541,6 +2711,16 @@
 	)
 	(wire
 		(pts
+			(xy 43.18 80.01) (xy 43.18 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "82af7a63-4fab-475a-9a4b-ae76e3a6bfef")
+	)
+	(wire
+		(pts
 			(xy 222.25 59.69) (xy 229.87 59.69)
 		)
 		(stroke
@@ -2561,33 +2741,33 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 82.55) (xy 73.66 82.55)
+			(xy 91.44 76.2) (xy 91.44 73.66)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "8a61dab2-3229-438e-abc2-a8b369dd4b84")
+		(uuid "8e055e30-39e9-42a0-9db0-1dbf3bfbd20e")
 	)
 	(wire
 		(pts
-			(xy 95.25 60.96) (xy 95.25 80.01)
+			(xy 86.36 83.82) (xy 83.82 83.82)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "8be32cbf-49e5-4b43-9745-c4cbb8ea9291")
+		(uuid "90d1c96f-9ceb-4997-acbe-751ed6385853")
 	)
 	(wire
 		(pts
-			(xy 97.79 82.55) (xy 93.98 82.55)
+			(xy 95.25 58.42) (xy 95.25 59.69)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "9607d374-8f03-4650-9d3f-c4523a56aaae")
+		(uuid "9573edf2-cf0e-4570-bdf1-729daaecdc32")
 	)
 	(wire
 		(pts
@@ -2611,7 +2791,7 @@
 	)
 	(wire
 		(pts
-			(xy 205.74 53.34) (xy 209.55 53.34)
+			(xy 207.01 53.34) (xy 205.74 53.34)
 		)
 		(stroke
 			(width 0)
@@ -2628,6 +2808,16 @@
 			(type default)
 		)
 		(uuid "a0e4fbe8-588b-4568-bf1b-4a229b8a42d4")
+	)
+	(wire
+		(pts
+			(xy 96.52 81.28) (xy 99.06 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a2ba1012-78c5-4fe8-a46d-ca8689573897")
 	)
 	(wire
 		(pts
@@ -2721,6 +2911,26 @@
 	)
 	(wire
 		(pts
+			(xy 214.63 59.69) (xy 217.17 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c75e7b12-9897-4efd-87d5-134a9c907d45")
+	)
+	(wire
+		(pts
+			(xy 182.88 66.04) (xy 180.34 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c803d6e4-4ebd-4400-aba4-18a800e532e4")
+	)
+	(wire
+		(pts
 			(xy 44.45 118.11) (xy 41.91 118.11)
 		)
 		(stroke
@@ -2761,6 +2971,26 @@
 	)
 	(wire
 		(pts
+			(xy 96.52 83.82) (xy 99.06 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d3b8bebd-546e-4793-84e1-33e1a2730033")
+	)
+	(wire
+		(pts
+			(xy 38.1 44.45) (xy 39.37 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d9342a3a-3703-4fbf-98d2-8abf1b19b02c")
+	)
+	(wire
+		(pts
 			(xy 27.94 59.69) (xy 27.94 57.15)
 		)
 		(stroke
@@ -2768,6 +2998,16 @@
 			(type default)
 		)
 		(uuid "dc09a0e2-b0dc-4175-82e8-252c28adfc04")
+	)
+	(wire
+		(pts
+			(xy 222.25 67.31) (xy 222.25 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "de75797f-4f10-4b5d-a116-289823823a47")
 	)
 	(wire
 		(pts
@@ -2890,6 +3130,16 @@
 		(uuid "f11964ee-234a-4877-89df-7564c8aabc86")
 	)
 	(label "DP"
+		(at 83.82 83.82 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "10285dd7-1ee7-4332-b4f8-3ba64db881e4")
+	)
+	(label "DP"
 		(at 58.42 73.66 0)
 		(effects
 			(font
@@ -2900,6 +3150,16 @@
 		(uuid "3bd8541d-307b-4d8e-a4c2-2f7d22a4c9df")
 	)
 	(label "DN"
+		(at 83.82 81.28 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d5f98dc6-d0b0-4c38-9cf8-b5c5313558c3")
+	)
+	(label "DN"
 		(at 62.23 40.64 180)
 		(effects
 			(font
@@ -2908,17 +3168,6 @@
 			(justify right bottom)
 		)
 		(uuid "df7cd103-49a7-4f5c-90d2-f3ec0c14580c")
-	)
-	(hierarchical_label "USB-D+"
-		(shape input)
-		(at 97.79 82.55 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "0c1188c8-5d09-4b15-b0bc-c321004893b3")
 	)
 	(hierarchical_label "OUT_COMMON"
 		(shape input)
@@ -2941,6 +3190,17 @@
 			(justify left)
 		)
 		(uuid "41063251-359f-4ec3-9797-6cc24dc190c4")
+	)
+	(hierarchical_label "USB-D+"
+		(shape input)
+		(at 99.06 83.82 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "52604366-fecf-4474-831c-28c943870a42")
 	)
 	(hierarchical_label "POW+"
 		(shape output)
@@ -2966,14 +3226,14 @@
 	)
 	(hierarchical_label "USB-D-"
 		(shape input)
-		(at 97.79 77.47 0)
+		(at 99.06 81.28 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "9ff5a301-93f9-4586-92a4-0816bb25fa58")
+		(uuid "a79c0af4-c113-4497-ab76-025d533624dd")
 	)
 	(hierarchical_label "OUT_NC"
 		(shape input)
@@ -2987,8 +3247,8 @@
 		(uuid "cb2a1b72-b1b7-4bda-8a72-9a46dc3aa67f")
 	)
 	(symbol
-		(lib_id "fabomatic-rev1.3:SS34_C8678")
-		(at 185.42 53.34 180)
+		(lib_id "Device:D_Schottky")
+		(at 186.69 53.34 180)
 		(unit 1)
 		(body_style 0)
 		(exclude_from_sim no)
@@ -2998,28 +3258,26 @@
 		(dnp no)
 		(uuid "2d554422-d034-42e1-9c76-171ff49ab7f6")
 		(property "Reference" "D7"
-			(at 184.15 50.8 0)
+			(at 186.69 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right top)
 			)
 		)
 		(property "Value" "SS34"
-			(at 181.61 58.42 0)
+			(at 186.69 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right top)
 			)
 		)
-		(property "Footprint" "fabomatic-rev1.3:SMA_L4.3-W2.6-LS5.2-RD"
+		(property "Footprint" "fabomatic:SMA_L4.3-W2.6-LS5.2-RD"
 			(at 185.42 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -3052,7 +3310,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "SS34"
+		(property "MPN" "SS34"
 			(at 185.42 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -3074,29 +3332,7 @@
 				)
 			)
 		)
-		(property "Supplier Part" "C8678"
-			(at 185.42 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "LCSC"
-			(at 185.42 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part Name" "电压:40V 电流:3A"
+		(property "LCSC" "C8678"
 			(at 185.42 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -3200,8 +3436,8 @@
 		)
 	)
 	(symbol
-		(lib_id "fabomatic-rev1.3:0603WAF1003T5E")
-		(at 212.09 59.69 180)
+		(lib_id "Device:R")
+		(at 210.82 59.69 270)
 		(unit 1)
 		(body_style 0)
 		(exclude_from_sim no)
@@ -3211,29 +3447,27 @@
 		(dnp no)
 		(uuid "35aa6c18-a283-4045-a965-c517a44c1aee")
 		(property "Reference" "R13"
-			(at 209.55 58.42 0)
+			(at 210.82 62.23 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right top)
 			)
 		)
 		(property "Value" "100k"
-			(at 209.55 63.5 0)
+			(at 210.82 63.5 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right top)
 			)
 		)
-		(property "Footprint" "fabomatic-rev1.3:R0603"
-			(at 212.09 59.69 0)
+		(property "Footprint" "fabomatic:R0603"
+			(at 212.09 59.69 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3244,7 +3478,7 @@
 			)
 		)
 		(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20200306/C422600_1E6D84923E4A46A82E41ADD87F860B5C.pdf"
-			(at 212.09 59.69 0)
+			(at 212.09 59.69 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3255,7 +3489,7 @@
 			)
 		)
 		(property "Description" "Type:Thick Film Resistors Resistance:100kΩ Tolerance:±1% Tolerance:±1% Power(Watts): Overload Voltage (Max): Temperature Coefficient:±100ppm/°C Temperature Coefficient:±100ppm/°C Operating Temperature Range:-55°C~+155°C Operating Temperature Range:-55°C~+155°C"
-			(at 212.09 59.69 0)
+			(at 212.09 59.69 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3265,8 +3499,8 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "0603WAF1003T5E"
-			(at 212.09 59.69 0)
+		(property "MPN" "0603WAF1003T5E"
+			(at 212.09 59.69 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3276,8 +3510,8 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(厚声)"
-			(at 212.09 59.69 0)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 212.09 59.69 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3287,8 +3521,8 @@
 				)
 			)
 		)
-		(property "Supplier Part" "C25803"
-			(at 212.09 59.69 0)
+		(property "LCSC" "C25803"
+			(at 212.09 59.69 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3297,34 +3531,12 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(property "Supplier" "LCSC"
-			(at 212.09 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part Name" "100kΩ ±1% 100mW 厚膜电阻"
-			(at 212.09 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "06efdb4d-7914-4a09-b598-934b97a99b48")
 		)
 		(pin "1"
 			(uuid "e39071ac-189b-4a75-b791-481bfffc064f")
+		)
+		(pin "2"
+			(uuid "06efdb4d-7914-4a09-b598-934b97a99b48")
 		)
 		(instances
 			(project "FAB-O-MATIC-rev1.3"
@@ -3336,8 +3548,8 @@
 		)
 	)
 	(symbol
-		(lib_id "fabomatic-rev1.3:0603WAF5101T5E")
-		(at 43.18 77.47 90)
+		(lib_id "Device:R")
+		(at 43.18 76.2 180)
 		(unit 1)
 		(body_style 0)
 		(exclude_from_sim no)
@@ -3347,29 +3559,27 @@
 		(dnp no)
 		(uuid "3d8f9834-6095-4606-90ba-c1853ee71e5b")
 		(property "Reference" "R12"
-			(at 38.1 77.47 90)
+			(at 39.37 75.565 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right top)
 			)
 		)
 		(property "Value" "5.1k"
-			(at 35.56 81.28 90)
+			(at 38.735 76.835 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right top)
 			)
 		)
-		(property "Footprint" "fabomatic-rev1.3:R0603"
-			(at 43.18 77.47 0)
+		(property "Footprint" "fabomatic:R0603"
+			(at 43.18 77.47 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3380,7 +3590,7 @@
 			)
 		)
 		(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20200306/C422600_1E6D84923E4A46A82E41ADD87F860B5C.pdf"
-			(at 43.18 77.47 0)
+			(at 43.18 77.47 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3391,7 +3601,7 @@
 			)
 		)
 		(property "Description" "Type:Thick Film Resistors Resistance:5.1kΩ Tolerance:±1% Tolerance:±1% Power(Watts): Overload Voltage (Max): Temperature Coefficient:±100ppm/°C Temperature Coefficient:±100ppm/°C Operating Temperature Range:-55°C~+155°C Operating Temperature Range:-55°C~+155°C"
-			(at 43.18 77.47 0)
+			(at 43.18 77.47 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3401,8 +3611,8 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "0603WAF5101T5E"
-			(at 43.18 77.47 0)
+		(property "MPN" "0603WAF5101T5E"
+			(at 43.18 77.47 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3412,8 +3622,8 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(厚声)"
-			(at 43.18 77.47 0)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 43.18 77.47 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3423,30 +3633,8 @@
 				)
 			)
 		)
-		(property "Supplier Part" "C23186"
-			(at 43.18 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "LCSC"
-			(at 43.18 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part Name" "5.1kΩ ±1% 100mW 厚膜电阻"
-			(at 43.18 77.47 0)
+		(property "LCSC" "C23186"
+			(at 43.18 77.47 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3549,6 +3737,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:VBUS")
+		(at 91.44 73.66 0)
+		(unit 1)
+		(body_style 0)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4301125d-4124-4766-bf1d-fe35cf66e315")
+		(property "Reference" "#PWR46"
+			(at 91.44 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VBUS"
+			(at 91.44 69.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 91.44 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 91.44 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 91.44 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "359ef4ab-31da-4084-a83a-739a010de2a8")
+		)
+		(instances
+			(project "FAB-O-MATIC-rev1.3"
+				(path "/1e1d7591-0da6-413a-99b8-9594e29c343a/80c29486-57ee-45d6-9481-86c7acd36b06"
+					(reference "#PWR46")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+5V")
 		(at 191.77 53.34 270)
 		(unit 1)
@@ -3627,7 +3892,7 @@
 		)
 	)
 	(symbol
-		(lib_id "fabomatic-rev1.3:Jumper")
+		(lib_id "Jumper:SolderJumper_2_Open")
 		(at 212.09 53.34 0)
 		(unit 1)
 		(body_style 0)
@@ -3638,28 +3903,26 @@
 		(dnp no)
 		(uuid "56c00ecc-491e-4e07-8ff4-045fa130a3d7")
 		(property "Reference" "JP1"
-			(at 209.55 52.07 0)
+			(at 212.09 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
 			)
 		)
 		(property "Value" "Jumper"
-			(at 209.55 57.15 0)
+			(at 212.09 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
 			)
 		)
-		(property "Footprint" "fabomatic-rev1.3:JUMPER"
+		(property "Footprint" "fabomatic:JUMPER"
 			(at 212.09 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -3785,7 +4048,7 @@
 		)
 	)
 	(symbol
-		(lib_id "fabomatic-rev1.3:SS34_C8678")
+		(lib_id "Device:D_Schottky")
 		(at 95.25 54.61 270)
 		(unit 1)
 		(body_style 0)
@@ -3796,28 +4059,26 @@
 		(dnp no)
 		(uuid "65b87a3d-0075-4858-ad92-7f3004034662")
 		(property "Reference" "D9"
-			(at 99.06 54.61 90)
+			(at 98.425 53.34 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
 			)
 		)
 		(property "Value" "SS34"
-			(at 99.06 57.15 90)
+			(at 99.695 55.245 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
 			)
 		)
-		(property "Footprint" "fabomatic-rev1.3:SMA_L4.3-W2.6-LS5.2-RD"
+		(property "Footprint" "fabomatic:SMA_L4.3-W2.6-LS5.2-RD"
 			(at 95.25 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -3850,7 +4111,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "SS34"
+		(property "MPN" "SS34"
 			(at 95.25 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -3872,29 +4133,7 @@
 				)
 			)
 		)
-		(property "Supplier Part" "C8678"
-			(at 95.25 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "LCSC"
-			(at 95.25 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part Name" "电压:40V 电流:3A"
+		(property "LCSC" "C8678"
 			(at 95.25 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -3921,8 +4160,8 @@
 		)
 	)
 	(symbol
-		(lib_id "fabomatic-rev1.3:DB103-5.0-4P-GN-S")
-		(at 171.45 63.5 180)
+		(lib_id "Connector:Screw_Terminal_01x04")
+		(at 171.45 64.77 180)
 		(unit 1)
 		(body_style 0)
 		(exclude_from_sim no)
@@ -3932,14 +4171,13 @@
 		(dnp no)
 		(uuid "69f42155-e68c-4736-b426-f17b22a555b9")
 		(property "Reference" "J2"
-			(at 168.91 57.15 0)
+			(at 178.435 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right top)
 			)
 		)
 		(property "Value" "Screw_Terminal_01x04"
@@ -3954,7 +4192,7 @@
 				(justify right top)
 			)
 		)
-		(property "Footprint" "fabomatic-rev1.3:CONN-TH_4P-P5.00_DB103-5.0-4P-GN-S"
+		(property "Footprint" "fabomatic:CONN-TH_4P-P5.00_DB103-5.0-4P-GN-S"
 			(at 171.45 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -3987,7 +4225,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "DB103-5.0-4P-GN-S"
+		(property "MPN" "DB103-5.0-4P-GN-S"
 			(at 171.45 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -3998,7 +4236,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "DORABO(地博电气)"
+		(property "Manufacturer" "DORABO"
 			(at 171.45 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -4009,29 +4247,7 @@
 				)
 			)
 		)
-		(property "Supplier Part" "C430585"
-			(at 171.45 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "LCSC"
-			(at 171.45 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part Name" "5mm 1x4P 排数:1 每排P数:4 直插"
+		(property "LCSC" "C430585"
 			(at 171.45 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -4045,14 +4261,14 @@
 		(pin "1"
 			(uuid "322c6d8e-7947-4bc6-b42b-f06b41d0bbaa")
 		)
-		(pin "4"
-			(uuid "c0b9d53b-c7ec-4e83-ba78-6c673d5f808f")
+		(pin "2"
+			(uuid "78724e22-b19b-43d2-8a7a-484939bcceba")
 		)
 		(pin "3"
 			(uuid "6c6cff56-7fad-41d4-9210-83dee7ce8330")
 		)
-		(pin "2"
-			(uuid "78724e22-b19b-43d2-8a7a-484939bcceba")
+		(pin "4"
+			(uuid "c0b9d53b-c7ec-4e83-ba78-6c673d5f808f")
 		)
 		(instances
 			(project "FAB-O-MATIC-rev1.3"
@@ -4064,8 +4280,8 @@
 		)
 	)
 	(symbol
-		(lib_id "fabomatic-rev1.3:SS34_C8678")
-		(at 185.42 66.04 180)
+		(lib_id "Device:D_Schottky")
+		(at 186.69 66.04 180)
 		(unit 1)
 		(body_style 0)
 		(exclude_from_sim no)
@@ -4075,28 +4291,26 @@
 		(dnp no)
 		(uuid "79970a5f-4768-45e8-b370-58efee9716c9")
 		(property "Reference" "D8"
-			(at 184.15 63.5 0)
+			(at 186.69 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right top)
 			)
 		)
 		(property "Value" "SS34"
-			(at 180.34 69.85 0)
+			(at 186.69 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right top)
 			)
 		)
-		(property "Footprint" "fabomatic-rev1.3:SMA_L4.3-W2.6-LS5.2-RD"
+		(property "Footprint" "fabomatic:SMA_L4.3-W2.6-LS5.2-RD"
 			(at 185.42 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -4129,7 +4343,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "SS34"
+		(property "MPN" "SS34"
 			(at 185.42 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -4151,29 +4365,7 @@
 				)
 			)
 		)
-		(property "Supplier Part" "C8678"
-			(at 185.42 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "LCSC"
-			(at 185.42 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part Name" "电压:40V 电流:3A"
+		(property "LCSC" "C8678"
 			(at 185.42 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -4200,8 +4392,8 @@
 		)
 	)
 	(symbol
-		(lib_id "fabomatic-rev1.3:0603WAF1003T5E")
-		(at 222.25 64.77 90)
+		(lib_id "Device:R")
+		(at 222.25 63.5 180)
 		(unit 1)
 		(body_style 0)
 		(exclude_from_sim no)
@@ -4211,29 +4403,27 @@
 		(dnp no)
 		(uuid "7ce475a0-3aff-4306-aa68-3692f02caca7")
 		(property "Reference" "R14"
-			(at 224.79 64.77 90)
+			(at 226.06 62.865 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right top)
 			)
 		)
 		(property "Value" "100k"
-			(at 224.79 67.31 90)
+			(at 226.695 64.135 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right top)
 			)
 		)
-		(property "Footprint" "fabomatic-rev1.3:R0603"
-			(at 222.25 64.77 0)
+		(property "Footprint" "fabomatic:R0603"
+			(at 222.25 64.77 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4244,7 +4434,7 @@
 			)
 		)
 		(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20200306/C422600_1E6D84923E4A46A82E41ADD87F860B5C.pdf"
-			(at 222.25 64.77 0)
+			(at 222.25 64.77 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4255,7 +4445,7 @@
 			)
 		)
 		(property "Description" "Type:Thick Film Resistors Resistance:100kΩ Tolerance:±1% Tolerance:±1% Power(Watts): Overload Voltage (Max): Temperature Coefficient:±100ppm/°C Temperature Coefficient:±100ppm/°C Operating Temperature Range:-55°C~+155°C Operating Temperature Range:-55°C~+155°C"
-			(at 222.25 64.77 0)
+			(at 222.25 64.77 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4265,8 +4455,8 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "0603WAF1003T5E"
-			(at 222.25 64.77 0)
+		(property "MPN" "0603WAF1003T5E"
+			(at 222.25 64.77 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4276,8 +4466,8 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(厚声)"
-			(at 222.25 64.77 0)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 222.25 64.77 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4287,8 +4477,8 @@
 				)
 			)
 		)
-		(property "Supplier Part" "C25803"
-			(at 222.25 64.77 0)
+		(property "LCSC" "C25803"
+			(at 222.25 64.77 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4297,34 +4487,12 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(property "Supplier" "LCSC"
-			(at 222.25 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part Name" "100kΩ ±1% 100mW 厚膜电阻"
-			(at 222.25 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "29a00973-8a05-496f-ae17-08dd7b96f00d")
 		)
 		(pin "1"
 			(uuid "029a79c6-04ff-40f8-96bd-75e89ad483cf")
+		)
+		(pin "2"
+			(uuid "29a00973-8a05-496f-ae17-08dd7b96f00d")
 		)
 		(instances
 			(project "FAB-O-MATIC-rev1.3"
@@ -4336,8 +4504,85 @@
 		)
 	)
 	(symbol
-		(lib_id "fabomatic-rev1.3:0603WAF1003T5E")
-		(at 210.82 71.12 180)
+		(lib_id "power:GND")
+		(at 91.44 91.44 0)
+		(unit 1)
+		(body_style 0)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9be512e1-9590-4ca1-904b-f9bacbf890e0")
+		(property "Reference" "#PWR45"
+			(at 91.44 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 91.44 95.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 91.44 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 91.44 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 91.44 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "757dcfd8-c740-4c26-ac6e-008c8fb46656")
+		)
+		(instances
+			(project "FAB-O-MATIC-rev1.3"
+				(path "/1e1d7591-0da6-413a-99b8-9594e29c343a/80c29486-57ee-45d6-9481-86c7acd36b06"
+					(reference "#PWR45")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 212.09 71.12 270)
 		(unit 1)
 		(body_style 0)
 		(exclude_from_sim no)
@@ -4347,29 +4592,27 @@
 		(dnp no)
 		(uuid "a5924c87-8618-48f0-aa54-cd9aada468c3")
 		(property "Reference" "R15"
-			(at 208.28 69.85 0)
+			(at 212.09 68.58 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right top)
 			)
 		)
 		(property "Value" "100k"
-			(at 208.28 74.93 0)
+			(at 212.09 73.66 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right top)
 			)
 		)
-		(property "Footprint" "fabomatic-rev1.3:R0603"
-			(at 210.82 71.12 0)
+		(property "Footprint" "fabomatic:R0603"
+			(at 210.82 71.12 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4380,7 +4623,7 @@
 			)
 		)
 		(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20200306/C422600_1E6D84923E4A46A82E41ADD87F860B5C.pdf"
-			(at 210.82 71.12 0)
+			(at 210.82 71.12 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4391,7 +4634,7 @@
 			)
 		)
 		(property "Description" "Type:Thick Film Resistors Resistance:100kΩ Tolerance:±1% Tolerance:±1% Power(Watts): Overload Voltage (Max): Temperature Coefficient:±100ppm/°C Temperature Coefficient:±100ppm/°C Operating Temperature Range:-55°C~+155°C Operating Temperature Range:-55°C~+155°C"
-			(at 210.82 71.12 0)
+			(at 210.82 71.12 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4401,8 +4644,8 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "0603WAF1003T5E"
-			(at 210.82 71.12 0)
+		(property "MPN" "0603WAF1003T5E"
+			(at 210.82 71.12 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4412,8 +4655,8 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(厚声)"
-			(at 210.82 71.12 0)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 210.82 71.12 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4423,30 +4666,8 @@
 				)
 			)
 		)
-		(property "Supplier Part" "C25803"
-			(at 210.82 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "LCSC"
-			(at 210.82 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part Name" "100kΩ ±1% 100mW 厚膜电阻"
-			(at 210.82 71.12 0)
+		(property "LCSC" "C25803"
+			(at 210.82 71.12 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4472,7 +4693,7 @@
 		)
 	)
 	(symbol
-		(lib_id "fabomatic-rev1.3:U262-16XN-4BVC11")
+		(lib_id "fabomatic:U262-16XN-4BVC11")
 		(at 45.72 57.15 0)
 		(unit 1)
 		(body_style 0)
@@ -4505,7 +4726,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "fabomatic-rev1.3:USB-3.1-SMD_U262-161N-4BVC11"
+		(property "Footprint" "fabomatic:USB-3.1-SMD_U262-161N-4BVC11"
 			(at 45.72 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -4527,7 +4748,7 @@
 				)
 			)
 		)
-		(property "Description" "Connector Type:Type-C Standard:USB 3.1 Gender:Female Number of Ports:1 Number of Contacts:16P Mounting Style:卧贴 Current Rating - Power (Max):3A Contact Material:Copper Alloy Contact Plating:Gold Operating Temperature Range:-40°C~+85°C Operating Temperature"
+		(property "Description" "Connector Type:Type-C Standard:USB 3.1 Gender:Female Number of Ports:1 Number of Contacts:16P Mounting Style:horizontal SMD Current Rating - Power (Max):3A Contact Material:Copper Alloy Contact Plating:Gold Operating Temperature Range:-40°C~+85°C Operating Temperature"
 			(at 45.72 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -4538,7 +4759,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "U262-161N-4BVC11"
+		(property "MPN" "U262-161N-4BVC11"
 			(at 45.72 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -4549,7 +4770,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "XKB Connectivity(中国星坤)"
+		(property "Manufacturer" "XKB Connectivity"
 			(at 45.72 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -4560,29 +4781,7 @@
 				)
 			)
 		)
-		(property "Supplier Part" "C319148"
-			(at 45.72 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "LCSC"
-			(at 45.72 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part Name" "Type-C 母 卧贴"
+		(property "LCSC" "C319148"
 			(at 45.72 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -4651,8 +4850,8 @@
 		)
 	)
 	(symbol
-		(lib_id "fabomatic-rev1.3:DB103-5.0-4P-GN-S")
-		(at 36.83 116.84 180)
+		(lib_id "Connector:Screw_Terminal_01x04")
+		(at 36.83 118.11 180)
 		(unit 1)
 		(body_style 0)
 		(exclude_from_sim no)
@@ -4662,14 +4861,13 @@
 		(dnp no)
 		(uuid "c6e9ca8e-e2f6-41ba-8c97-6cba68c49cd7")
 		(property "Reference" "J3"
-			(at 34.29 110.49 0)
+			(at 33.655 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right top)
 			)
 		)
 		(property "Value" "Screw_Terminal_01x04"
@@ -4684,7 +4882,7 @@
 				(justify right top)
 			)
 		)
-		(property "Footprint" "fabomatic-rev1.3:CONN-TH_4P-P5.00_DB103-5.0-4P-GN-S"
+		(property "Footprint" "fabomatic:CONN-TH_4P-P5.00_DB103-5.0-4P-GN-S"
 			(at 36.83 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -4717,7 +4915,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "DB103-5.0-4P-GN-S"
+		(property "MPN" "DB103-5.0-4P-GN-S"
 			(at 36.83 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -4728,7 +4926,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "DORABO(地博电气)"
+		(property "Manufacturer" "DORABO"
 			(at 36.83 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -4739,29 +4937,7 @@
 				)
 			)
 		)
-		(property "Supplier Part" "C430585"
-			(at 36.83 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "LCSC"
-			(at 36.83 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part Name" "5mm 1x4P 排数:1 每排P数:4 直插"
+		(property "LCSC" "C430585"
 			(at 36.83 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -4778,11 +4954,11 @@
 		(pin "2"
 			(uuid "fe747453-d581-4699-ae58-371b6a91890c")
 		)
-		(pin "4"
-			(uuid "87b3dfe1-ea56-4afd-bf7c-4fa80886d31c")
-		)
 		(pin "3"
 			(uuid "a8a507d1-b6b9-4733-9ce5-9690db29452c")
+		)
+		(pin "4"
+			(uuid "87b3dfe1-ea56-4afd-bf7c-4fa80886d31c")
 		)
 		(instances
 			(project "FAB-O-MATIC-rev1.3"
@@ -4948,8 +5124,8 @@
 		)
 	)
 	(symbol
-		(lib_id "fabomatic-rev1.3:USBLC6")
-		(at 83.82 80.01 0)
+		(lib_id "Power_Protection:USBLC6-2SC6")
+		(at 91.44 81.28 0)
 		(unit 1)
 		(body_style 0)
 		(exclude_from_sim no)
@@ -4959,29 +5135,29 @@
 		(dnp no)
 		(uuid "dfc2c7df-ee77-4e80-a469-65c4a6a3ba69")
 		(property "Reference" "D6"
-			(at 82.296 72.2122 0)
+			(at 92.075 75.565 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
+				(justify left)
 			)
 		)
 		(property "Value" "USBLC6-2SC6"
-			(at 77.47 74.93 0)
+			(at 92.075 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
+				(justify left)
 			)
 		)
-		(property "Footprint" "fabomatic-rev1.3:SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL"
-			(at 83.82 80.01 0)
+		(property "Footprint" "fabomatic:SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL"
+			(at 92.71 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4989,10 +5165,11 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20210810/FBD75DE717D6D97BAC6DD7F2B5C09DCD.pdf"
-			(at 83.82 80.01 0)
+			(at 92.71 89.535 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5000,9 +5177,21 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Description" ""
+			(at 91.44 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TECH PUBLIC"
 			(at 83.82 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -5013,30 +5202,7 @@
 				)
 			)
 		)
-		(property "LCSC Part Name" "ESD，可防30kV静电"
-			(at 20.32 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Origin Footprint" "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL"
-			(at 83.82 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Manufacturer" "TECH PUBLIC(台舟)"
+		(property "MPN" "USBLC6-2SC6"
 			(at 83.82 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -5047,7 +5213,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "USBLC6-2SC6"
+		(property "LCSC" "C2827654"
 			(at 83.82 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -5057,46 +5223,24 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(property "Supplier" "LCSC"
-			(at 83.82 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier Part" "C2827654"
-			(at 83.82 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "6"
-			(uuid "d3e7920a-a566-451e-b4fa-29e517759333")
 		)
 		(pin "1"
 			(uuid "5ce26c0f-9872-410c-b0e7-b8d486009112")
 		)
+		(pin "2"
+			(uuid "d31285e0-edcf-4140-a0a5-8b0128bcb653")
+		)
 		(pin "3"
 			(uuid "8623e12c-f756-477c-9ed5-7d6070480d04")
 		)
-		(pin "2"
-			(uuid "d31285e0-edcf-4140-a0a5-8b0128bcb653")
+		(pin "4"
+			(uuid "0a65b1e4-031b-49a8-95ab-d76bf126fa1b")
 		)
 		(pin "5"
 			(uuid "2d41b8b8-cfd0-42b6-8e60-3713f64eb4c7")
 		)
-		(pin "4"
-			(uuid "0a65b1e4-031b-49a8-95ab-d76bf126fa1b")
+		(pin "6"
+			(uuid "d3e7920a-a566-451e-b4fa-29e517759333")
 		)
 		(instances
 			(project "FAB-O-MATIC-rev1.3"
@@ -5185,8 +5329,8 @@
 		)
 	)
 	(symbol
-		(lib_id "fabomatic-rev1.3:Jumper")
-		(at 184.15 48.26 0)
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 186.69 48.26 0)
 		(unit 1)
 		(body_style 0)
 		(exclude_from_sim no)
@@ -5196,28 +5340,26 @@
 		(dnp no)
 		(uuid "e29be188-3d4b-41c6-b2c1-f71ba488e848")
 		(property "Reference" "JP3"
-			(at 181.61 46.99 0)
+			(at 186.69 44.45 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
 			)
 		)
 		(property "Value" "Jumper"
-			(at 186.69 48.26 0)
+			(at 186.69 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
 			)
 		)
-		(property "Footprint" "fabomatic-rev1.3:JUMPER"
+		(property "Footprint" "fabomatic:JUMPER"
 			(at 184.15 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -5343,8 +5485,8 @@
 		)
 	)
 	(symbol
-		(lib_id "fabomatic-rev1.3:0603WAF5101T5E")
-		(at 34.29 44.45 180)
+		(lib_id "Device:R")
+		(at 34.29 44.45 270)
 		(unit 1)
 		(body_style 0)
 		(exclude_from_sim no)
@@ -5354,29 +5496,27 @@
 		(dnp no)
 		(uuid "f10efb81-e136-4fad-9a8d-44ddaaab832f")
 		(property "Reference" "R10"
-			(at 31.75 43.18 0)
+			(at 34.29 41.91 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right top)
 			)
 		)
 		(property "Value" "5.1k"
-			(at 31.75 48.26 0)
+			(at 34.29 46.99 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right top)
 			)
 		)
-		(property "Footprint" "fabomatic-rev1.3:R0603"
-			(at 34.29 44.45 0)
+		(property "Footprint" "fabomatic:R0603"
+			(at 34.29 44.45 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5387,7 +5527,7 @@
 			)
 		)
 		(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20200306/C422600_1E6D84923E4A46A82E41ADD87F860B5C.pdf"
-			(at 34.29 44.45 0)
+			(at 34.29 44.45 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5398,7 +5538,7 @@
 			)
 		)
 		(property "Description" "Type:Thick Film Resistors Resistance:5.1kΩ Tolerance:±1% Tolerance:±1% Power(Watts): Overload Voltage (Max): Temperature Coefficient:±100ppm/°C Temperature Coefficient:±100ppm/°C Operating Temperature Range:-55°C~+155°C Operating Temperature Range:-55°C~+155°C"
-			(at 34.29 44.45 0)
+			(at 34.29 44.45 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5408,8 +5548,8 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "0603WAF5101T5E"
-			(at 34.29 44.45 0)
+		(property "MPN" "0603WAF5101T5E"
+			(at 34.29 44.45 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5419,8 +5559,8 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(厚声)"
-			(at 34.29 44.45 0)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 34.29 44.45 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5430,30 +5570,8 @@
 				)
 			)
 		)
-		(property "Supplier Part" "C23186"
-			(at 34.29 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "LCSC"
-			(at 34.29 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part Name" "5.1kΩ ±1% 100mW 厚膜电阻"
-			(at 34.29 44.45 0)
+		(property "LCSC" "C23186"
+			(at 34.29 44.45 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

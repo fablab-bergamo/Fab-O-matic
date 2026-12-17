@@ -13,14 +13,18 @@
 		(comment 2 "Converted from EasyEDA Pro, see hardware/rev 2.0/README.md")
 	)
 	(lib_symbols
-		(symbol "fabomatic-rev1.3:3362P-1-103_C118956"
+		(symbol "Device:R_Potentiometer_Trim"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "R"
-				(at 0 0 0)
+			(property "Reference" "RV"
+				(at -4.445 0 90)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -29,29 +33,17 @@
 					)
 				)
 			)
-			(property "Value" "10k"
-				(at 0 0 0)
+			(property "Value" "R_Potentiometer_Trim"
+				(at -2.54 0 90)
 				(show_name no)
 				(do_not_autoplace no)
-				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
 				)
 			)
-			(property "Footprint" "fabomatic-rev1.3:RES-ADJ-TH_3362P"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20171114/C118956_15106326650691117445.pdf"
+			(property "Footprint" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -62,7 +54,7 @@
 					)
 				)
 			)
-			(property "Description" "Resistance: Tolerance:±10% Tolerance:±10%"
+			(property "Datasheet" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -73,7 +65,7 @@
 					)
 				)
 			)
-			(property "Manufacturer Part" "3362P-1-103"
+			(property "Description" "Trim-potentiometer"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -84,7 +76,7 @@
 					)
 				)
 			)
-			(property "Manufacturer" "BOCHEN(博晨)"
+			(property "Sim.Device" "R"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -95,7 +87,7 @@
 					)
 				)
 			)
-			(property "Supplier Part" "C118956"
+			(property "Sim.Type" "POT"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -106,7 +98,7 @@
 					)
 				)
 			)
-			(property "Supplier" "LCSC"
+			(property "Sim.Pins" "1=r0 2=wiper 3=r1"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -117,7 +109,7 @@
 					)
 				)
 			)
-			(property "LCSC Part Name" "10kΩ ±10%"
+			(property "ki_keywords" "resistor variable trimpot trimmer"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -128,13 +120,23 @@
 					)
 				)
 			)
-			(symbol "3362P-1-103_C118956_1_0"
-				(polyline
-					(pts
-						(xy -2.54 0) (xy -2.032 1.016)
+			(property "ki_fp_filters" "Potentiometer*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
 					)
+				)
+			)
+			(symbol "R_Potentiometer_Trim_0_1"
+				(rectangle
+					(start 1.016 2.54)
+					(end -1.016 -2.54)
 					(stroke
-						(width 0)
+						(width 0.254)
 						(type default)
 					)
 					(fill
@@ -143,31 +145,7 @@
 				)
 				(polyline
 					(pts
-						(xy -2.032 1.016) (xy -1.524 -1.016)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.524 -1.016) (xy -0.762 1.016)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.762 1.016) (xy -0.254 -1.016)
+						(xy 1.524 0.762) (xy 1.524 -0.762)
 					)
 					(stroke
 						(width 0)
@@ -179,7 +157,7 @@
 				)
 				(polyline
 					(pts
-						(xy -0.508 2.54) (xy 0 1.524) (xy 0 1.524) (xy 0.508 2.54) (xy 0.508 2.54) (xy -0.508 2.54)
+						(xy 2.54 0) (xy 1.524 0)
 					)
 					(stroke
 						(width 0)
@@ -189,139 +167,58 @@
 						(type none)
 					)
 				)
-				(polyline
-					(pts
-						(xy -0.254 -1.016) (xy 0.254 1.016)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 5.08) (xy 0 1.524)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.254 1.016) (xy 1.016 -1.016)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.016 -1.016) (xy 1.524 1.016)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.524 1.016) (xy 2.286 -1.016)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.286 -1.016) (xy 2.54 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 2.794 0.762)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
+			)
+			(symbol "R_Potentiometer_Trim_1_1"
 				(pin passive line
-					(at 5.08 0 180)
-					(length 2.54)
+					(at 0 3.81 270)
+					(length 1.27)
 					(name "1"
 						(effects
 							(font
-								(size 0.0254 0.0254)
+								(size 1.27 1.27)
 							)
 						)
 					)
 					(number "1"
 						(effects
 							(font
-								(size 0.0254 0.0254)
+								(size 1.27 1.27)
 							)
 						)
 					)
 				)
 				(pin passive line
-					(at 0 5.08 270)
+					(at 3.81 0 180)
 					(length 1.27)
 					(name "2"
 						(effects
 							(font
-								(size 0.0254 0.0254)
+								(size 1.27 1.27)
 							)
 						)
 					)
 					(number "2"
 						(effects
 							(font
-								(size 0.0254 0.0254)
+								(size 1.27 1.27)
 							)
 						)
 					)
 				)
 				(pin passive line
-					(at -5.08 0 0)
-					(length 2.54)
+					(at 0 -3.81 90)
+					(length 1.27)
 					(name "3"
 						(effects
 							(font
-								(size 0.0254 0.0254)
+								(size 1.27 1.27)
 							)
 						)
 					)
 					(number "3"
 						(effects
 							(font
-								(size 0.0254 0.0254)
+								(size 1.27 1.27)
 							)
 						)
 					)
@@ -329,7 +226,10 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "fabomatic-rev1.3:LCD-1602"
+		(symbol "fabomatic:LCD_1602_Module"
+			(pin_names
+				(offset 1.016)
+			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -355,7 +255,7 @@
 					)
 				)
 			)
-			(property "Footprint" "fabomatic-rev1.3:footprint_8a57"
+			(property "Footprint" "fabomatic:footprint_8a57"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -388,7 +288,7 @@
 					)
 				)
 			)
-			(property "Manufacturer Part" "?"
+			(property "MPN" "?"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -399,7 +299,7 @@
 					)
 				)
 			)
-			(symbol "LCD-1602_1_0"
+			(symbol "LCD_1602_Module_1_0"
 				(rectangle
 					(start -7.62 -5.08)
 					(end 0 38.1)
@@ -411,7 +311,7 @@
 						(type none)
 					)
 				)
-				(pin passive line
+				(pin power_in line
 					(at -12.7 35.56 0)
 					(length 5.08)
 					(name "VSS"
@@ -429,7 +329,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin power_in line
 					(at -12.7 33.02 0)
 					(length 5.08)
 					(name "VDD"
@@ -447,7 +347,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin input line
 					(at -12.7 30.48 0)
 					(length 5.08)
 					(name "VO"
@@ -465,7 +365,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin input line
 					(at -12.7 27.94 0)
 					(length 5.08)
 					(name "RS"
@@ -483,7 +383,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin input line
 					(at -12.7 25.4 0)
 					(length 5.08)
 					(name "R/W"
@@ -501,7 +401,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin input line
 					(at -12.7 22.86 0)
 					(length 5.08)
 					(name "EN"
@@ -519,7 +419,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin bidirectional line
 					(at -12.7 20.32 0)
 					(length 5.08)
 					(name "DB0"
@@ -537,7 +437,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin bidirectional line
 					(at -12.7 17.78 0)
 					(length 5.08)
 					(name "DB1"
@@ -555,7 +455,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin bidirectional line
 					(at -12.7 15.24 0)
 					(length 5.08)
 					(name "DB2"
@@ -573,7 +473,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin bidirectional line
 					(at -12.7 12.7 0)
 					(length 5.08)
 					(name "DB3"
@@ -591,7 +491,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin bidirectional line
 					(at -12.7 10.16 0)
 					(length 5.08)
 					(name "DB4"
@@ -609,7 +509,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin bidirectional line
 					(at -12.7 7.62 0)
 					(length 5.08)
 					(name "DB5"
@@ -627,7 +527,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin bidirectional line
 					(at -12.7 5.08 0)
 					(length 5.08)
 					(name "DB6"
@@ -645,7 +545,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin bidirectional line
 					(at -12.7 2.54 0)
 					(length 5.08)
 					(name "DB7"
@@ -702,7 +602,10 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "fabomatic-rev1.3:RFID"
+		(symbol "fabomatic:RC522_Module"
+			(pin_names
+				(offset 1.016)
+			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -728,7 +631,7 @@
 					)
 				)
 			)
-			(property "Footprint" "fabomatic-rev1.3:footprint_17af"
+			(property "Footprint" "fabomatic:footprint_17af"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -761,7 +664,7 @@
 					)
 				)
 			)
-			(property "Manufacturer Part" "Female headerHDR1X8-2.54"
+			(property "MPN" "Female headerHDR1X8-2.54"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -783,7 +686,7 @@
 					)
 				)
 			)
-			(property "Supplier Part" "C27438"
+			(property "LCSC" "C27438"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -794,18 +697,7 @@
 					)
 				)
 			)
-			(property "Supplier" "LCSC"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "RFID_1_0"
+			(symbol "RC522_Module_1_0"
 				(rectangle
 					(start -7.62 -11.43)
 					(end 1.27 11.43)
@@ -817,7 +709,7 @@
 						(type none)
 					)
 				)
-				(pin passive line
+				(pin input line
 					(at 3.81 8.89 180)
 					(length 2.54)
 					(name "SDA"
@@ -835,7 +727,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin input line
 					(at 3.81 6.35 180)
 					(length 2.54)
 					(name "SCK"
@@ -853,7 +745,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin input line
 					(at 3.81 3.81 180)
 					(length 2.54)
 					(name "MOSI"
@@ -871,7 +763,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin output line
 					(at 3.81 1.27 180)
 					(length 2.54)
 					(name "MISO"
@@ -889,7 +781,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin output line
 					(at 3.81 -1.27 180)
 					(length 2.54)
 					(name "RQ"
@@ -907,7 +799,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin power_in line
 					(at 3.81 -3.81 180)
 					(length 2.54)
 					(name "GND"
@@ -925,7 +817,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin input line
 					(at 3.81 -6.35 180)
 					(length 2.54)
 					(name "RST"
@@ -943,7 +835,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin power_in line
 					(at 3.81 -8.89 180)
 					(length 2.54)
 					(name "3V3"
@@ -1481,6 +1373,26 @@
 	)
 	(wire
 		(pts
+			(xy 40.64 52.07) (xy 39.37 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "62fffc93-3376-485c-97c0-b1730f2a644e")
+	)
+	(wire
+		(pts
+			(xy 44.45 55.88) (xy 44.45 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "686d02ec-274c-4510-a721-2231280db75e")
+	)
+	(wire
+		(pts
 			(xy 34.29 62.23) (xy 34.29 52.07)
 		)
 		(stroke
@@ -1709,6 +1621,16 @@
 		)
 		(uuid "f8355834-9e95-419d-9942-d16fb65293b3")
 	)
+	(wire
+		(pts
+			(xy 48.26 52.07) (xy 49.53 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fa86ad0a-23af-47b0-b015-1a642b5317cc")
+	)
 	(hierarchical_label "LCD_D5"
 		(shape input)
 		(at 60.96 80.01 180)
@@ -1831,7 +1753,7 @@
 		(uuid "e2ecf982-d6cc-4ac0-956c-73894f23dc9e")
 	)
 	(symbol
-		(lib_id "fabomatic-rev1.3:RFID")
+		(lib_id "fabomatic:RC522_Module")
 		(at 92.71 64.77 0)
 		(unit 1)
 		(body_style 0)
@@ -1864,7 +1786,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Footprint" "fabomatic-rev1.3:footprint_17af"
+		(property "Footprint" "fabomatic:footprint_17af"
 			(at 92.71 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -1897,7 +1819,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "Female headerHDR1X8-2.54"
+		(property "MPN" "Female headerHDR1X8-2.54"
 			(at 92.71 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -1919,7 +1841,7 @@
 				)
 			)
 		)
-		(property "Supplier Part" "C27438"
+		(property "LCSC" "C27438"
 			(at 92.71 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -1928,29 +1850,6 @@
 				(font
 					(size 1.27 1.27)
 				)
-			)
-		)
-		(property "Supplier" "LCSC"
-			(at 92.71 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Origin Footprint" "RFID-RC522"
-			(at 92.71 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
 			)
 		)
 		(pin "6"
@@ -2373,7 +2272,7 @@
 		)
 	)
 	(symbol
-		(lib_id "fabomatic-rev1.3:LCD-1602")
+		(lib_id "fabomatic:LCD_1602_Module")
 		(at 76.2 87.63 0)
 		(unit 1)
 		(body_style 0)
@@ -2405,7 +2304,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "fabomatic-rev1.3:footprint_8a57"
+		(property "Footprint" "fabomatic:footprint_8a57"
 			(at 76.2 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -2438,7 +2337,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "?"
+		(property "MPN" "?"
 			(at 76.2 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -2447,18 +2346,6 @@
 				(font
 					(size 1.27 1.27)
 				)
-			)
-		)
-		(property "Origin Footprint" "LCD-1602"
-			(at 76.2 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
 			)
 		)
 		(pin "1"
@@ -2519,8 +2406,9 @@
 		)
 	)
 	(symbol
-		(lib_id "fabomatic-rev1.3:3362P-1-103_C118956")
-		(at 44.45 52.07 180)
+		(lib_id "Device:R_Potentiometer_Trim")
+		(at 44.45 52.07 90)
+		(mirror x)
 		(unit 1)
 		(body_style 0)
 		(exclude_from_sim no)
@@ -2530,29 +2418,27 @@
 		(dnp no)
 		(uuid "e47c76e8-1ac7-4226-a14d-d5c8661765ef")
 		(property "Reference" "R8"
-			(at 41.91 50.8 0)
+			(at 44.45 48.26 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right top)
 			)
 		)
 		(property "Value" "10k"
-			(at 45.72 55.88 0)
+			(at 44.45 49.53 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right top)
 			)
 		)
-		(property "Footprint" "fabomatic-rev1.3:RES-ADJ-TH_3362P"
-			(at 44.45 52.07 0)
+		(property "Footprint" "fabomatic:RES-ADJ-TH_3362P"
+			(at 44.45 52.07 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2563,7 +2449,7 @@
 			)
 		)
 		(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20171114/C118956_15106326650691117445.pdf"
-			(at 44.45 52.07 0)
+			(at 44.45 52.07 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2574,7 +2460,7 @@
 			)
 		)
 		(property "Description" "Resistance: Tolerance:±10% Tolerance:±10%"
-			(at 44.45 52.07 0)
+			(at 44.45 52.07 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2584,8 +2470,8 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "3362P-1-103"
-			(at 44.45 52.07 0)
+		(property "MPN" "3362P-1-103"
+			(at 44.45 52.07 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2595,8 +2481,8 @@
 				)
 			)
 		)
-		(property "Manufacturer" "BOCHEN(博晨)"
-			(at 44.45 52.07 0)
+		(property "Manufacturer" "BOCHEN"
+			(at 44.45 52.07 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2606,8 +2492,8 @@
 				)
 			)
 		)
-		(property "Supplier Part" "C118956"
-			(at 44.45 52.07 0)
+		(property "LCSC" "C118956"
+			(at 44.45 52.07 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2616,37 +2502,15 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(property "Supplier" "LCSC"
-			(at 44.45 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part Name" "10kΩ ±10%"
-			(at 44.45 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "3"
-			(uuid "0bfe3c36-a3b3-44e9-912e-4fc66246f04f")
 		)
 		(pin "1"
 			(uuid "2c5ef12d-a9a9-4ba7-9807-13215579885b")
 		)
 		(pin "2"
 			(uuid "74175841-4afa-4522-8682-af82fc87b720")
+		)
+		(pin "3"
+			(uuid "0bfe3c36-a3b3-44e9-912e-4fc66246f04f")
 		)
 		(instances
 			(project "FAB-O-MATIC-rev1.3"

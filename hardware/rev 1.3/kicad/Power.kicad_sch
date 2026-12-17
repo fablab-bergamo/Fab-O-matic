@@ -13,14 +13,21 @@
 		(comment 2 "Converted from EasyEDA Pro, see hardware/rev 2.0/README.md")
 	)
 	(lib_symbols
-		(symbol "fabomatic-rev1.3:0577-0-43-80-21-27-10-0"
+		(symbol "Connector:TestPoint"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "TP"
-				(at 0 0 0)
+				(at 0 6.858 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -30,7 +37,7 @@
 				)
 			)
 			(property "Value" "TestPoint"
-				(at 0 0 0)
+				(at 0 5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -39,8 +46,8 @@
 					)
 				)
 			)
-			(property "Footprint" "fabomatic-rev1.3:footprint_662d"
-				(at 0 0 0)
+			(property "Footprint" ""
+				(at 5.08 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -51,6 +58,17 @@
 				)
 			)
 			(property "Datasheet" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "test point"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -61,7 +79,7 @@
 					)
 				)
 			)
-			(property "Description" ""
+			(property "ki_keywords" "test point tp"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -72,7 +90,7 @@
 					)
 				)
 			)
-			(property "Manufacturer Part" "0577-0-43-80-21-27-10-0"
+			(property "ki_fp_filters" "Pin* Test*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -83,43 +101,10 @@
 					)
 				)
 			)
-			(property "Manufacturer" "null"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Supplier Part" "C2895400"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Supplier" "LCSC"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "0577-0-43-80-21-27-10-0_1_0"
-				(rectangle
-					(start -5.08 -2.54)
-					(end 0 2.54)
+			(symbol "TestPoint_0_1"
+				(circle
+					(center 0 3.302)
+					(radius 0.762)
 					(stroke
 						(width 0)
 						(type default)
@@ -128,13 +113,15 @@
 						(type none)
 					)
 				)
+			)
+			(symbol "TestPoint_1_1"
 				(pin passive line
-					(at 5.08 0 180)
-					(length 5.08)
+					(at 0 0 90)
+					(length 2.54)
 					(name "1"
 						(effects
 							(font
-								(size 0.0254 0.0254)
+								(size 1.27 1.27)
 							)
 						)
 					)
@@ -149,14 +136,530 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "fabomatic-rev1.3:0603WAF1003T5E"
+		(symbol "Device:C"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0.9652 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Unpolarized capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.762) (xy 2.032 0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -0.762) (xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:C_Polarized"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C_Polarized"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0.9652 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Polarized capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "CP_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_Polarized_0_1"
+				(rectangle
+					(start -2.286 0.508)
+					(end 2.286 1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.778 2.286) (xy -0.762 2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 2.794) (xy -1.27 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 2.286 -0.508)
+					(end -2.286 -1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+			)
+			(symbol "C_Polarized_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:L"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "L"
+				(at -1.27 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "L"
+				(at 1.905 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Inductor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "inductor choke coil reactor magnetic"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Choke_* *Coil* Inductor_* L_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "L_0_1"
+				(arc
+					(start 0 2.54)
+					(mid 0.6323 1.905)
+					(end 0 1.27)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 1.27)
+					(mid 0.6323 0.635)
+					(end 0 0)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 0)
+					(mid 0.6323 -0.635)
+					(end 0 -1.27)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -1.27)
+					(mid 0.6323 -1.905)
+					(end 0 -2.54)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "L_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:R"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "R"
-				(at 0 0 0)
+				(at 2.032 0 90)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -165,7 +668,28 @@
 					)
 				)
 			)
-			(property "Value" "100k"
+			(property "Value" "R"
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -176,7 +700,7 @@
 					)
 				)
 			)
-			(property "Footprint" "fabomatic-rev1.3:R0603"
+			(property "Description" "Resistor"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -187,7 +711,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20200306/C422600_1E6D84923E4A46A82E41ADD87F860B5C.pdf"
+			(property "ki_keywords" "R res resistor"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -198,7 +722,7 @@
 					)
 				)
 			)
-			(property "Description" "Type:Thick Film Resistors Resistance:100kΩ Tolerance:±1% Tolerance:±1% Power(Watts): Overload Voltage (Max): Temperature Coefficient:±100ppm/°C Temperature Coefficient:±100ppm/°C Operating Temperature Range:-55°C~+155°C Operating Temperature Range:-55°C~+155°C"
+			(property "ki_fp_filters" "R_*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -209,105 +733,52 @@
 					)
 				)
 			)
-			(property "Manufacturer Part" "0603WAF1003T5E"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer" "UNI-ROYAL(厚声)"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Supplier Part" "C25803"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Supplier" "LCSC"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "LCSC Part Name" "100kΩ ±1% 100mW 厚膜电阻"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "0603WAF1003T5E_1_0"
+			(symbol "R_0_1"
 				(rectangle
-					(start -2.54 -1.016)
-					(end 2.54 1.016)
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
 					(stroke
-						(width 0)
+						(width 0.254)
 						(type default)
 					)
 					(fill
 						(type none)
 					)
 				)
+			)
+			(symbol "R_1_1"
 				(pin passive line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "1"
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
 						(effects
 							(font
-								(size 0.0254 0.0254)
+								(size 1.27 1.27)
 							)
 						)
 					)
 					(number "1"
 						(effects
 							(font
-								(size 0.0254 0.0254)
+								(size 1.27 1.27)
 							)
 						)
 					)
 				)
 				(pin passive line
-					(at 5.08 0 180)
-					(length 2.54)
-					(name "2"
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
 						(effects
 							(font
-								(size 0.0254 0.0254)
+								(size 1.27 1.27)
 							)
 						)
 					)
 					(number "2"
 						(effects
 							(font
-								(size 0.0254 0.0254)
+								(size 1.27 1.27)
 							)
 						)
 					)
@@ -315,927 +786,10 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "fabomatic-rev1.3:0603WAF2402T5E"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "R"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
+		(symbol "fabomatic:LD1117S33TR_SOT223_Tab4"
+			(pin_names
+				(offset 1.016)
 			)
-			(property "Value" "24k"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "fabomatic-rev1.3:R0603"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20200306/C422600_1E6D84923E4A46A82E41ADD87F860B5C.pdf"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Type:Thick Film Resistors Resistance:24kΩ Tolerance:±1% Tolerance:±1% Power(Watts): Overload Voltage (Max): Temperature Coefficient:±100ppm/°C Temperature Coefficient:±100ppm/°C Operating Temperature Range:-55°C~+155°C Operating Temperature Range:-55°C~+155°C"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer Part" "0603WAF2402T5E"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer" "UNI-ROYAL(厚声)"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Supplier Part" "C23352"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Supplier" "LCSC"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "LCSC Part Name" "24kΩ ±1% 100mW 厚膜电阻"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "0603WAF2402T5E_1_0"
-				(rectangle
-					(start -2.54 -1.016)
-					(end 2.54 1.016)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 0.0254 0.0254)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 0.0254 0.0254)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 0 180)
-					(length 2.54)
-					(name "2"
-						(effects
-							(font
-								(size 0.0254 0.0254)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 0.0254 0.0254)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "fabomatic-rev1.3:100kΩ"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "R"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "fabomatic-rev1.3:"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "100kΩ_1_0"
-				(rectangle
-					(start -2.54 -1.016)
-					(end 2.54 1.016)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 0.0254 0.0254)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 0.0254 0.0254)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 0 180)
-					(length 2.54)
-					(name "2"
-						(effects
-							(font
-								(size 0.0254 0.0254)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 0.0254 0.0254)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "fabomatic-rev1.3:100nF"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "C"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "fabomatic-rev1.3:"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "100nF_1_0"
-				(polyline
-					(pts
-						(xy -1.27 0) (xy -0.508 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.508 2.032) (xy -0.508 -2.032)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.508 2.032) (xy 0.508 -2.032)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.508 0) (xy 1.27 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -3.81 0 0)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 0.0254 0.0254)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 0.0254 0.0254)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 3.81 0 180)
-					(length 2.54)
-					(name "2"
-						(effects
-							(font
-								(size 0.0254 0.0254)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 0.0254 0.0254)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "fabomatic-rev1.3:10uF"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "C"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "fabomatic-rev1.3:"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "10uF_1_0"
-				(polyline
-					(pts
-						(xy -0.508 0) (xy -2.54 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.508 -2.032) (xy -0.508 2.032)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.508 2.032) (xy 0.508 -2.032)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 0) (xy 0.508 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 0.0254 0.0254)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 0.0254 0.0254)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 0 180)
-					(length 2.54)
-					(name "2"
-						(effects
-							(font
-								(size 0.0254 0.0254)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 0.0254 0.0254)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "fabomatic-rev1.3:1uF"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "C"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "fabomatic-rev1.3:"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "1uF_1_0"
-				(polyline
-					(pts
-						(xy -1.27 0) (xy -0.508 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.508 2.032) (xy -0.508 -2.032)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.508 2.032) (xy 0.508 -2.032)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.508 0) (xy 1.27 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -3.81 0 0)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 0.0254 0.0254)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 0.0254 0.0254)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 3.81 0 180)
-					(length 2.54)
-					(name "2"
-						(effects
-							(font
-								(size 0.0254 0.0254)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 0.0254 0.0254)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "fabomatic-rev1.3:CC0603KRX7R9BB104"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "C"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "100nF"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "fabomatic-rev1.3:C0603"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20180910/C282072_33301C7F631E79921B82A8DAC6BCC5B3.pdf"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Capacitance: Tolerance:±10% Tolerance:±10% Voltage Rated: Temperature Coefficient:"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer Part" "CC0603KRX7R9BB104"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer" "YAGEO(国巨)"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Supplier Part" "C14663"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Supplier" "LCSC"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "LCSC Part Name" "100nF ±10% 50V"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "CC0603KRX7R9BB104_1_0"
-				(polyline
-					(pts
-						(xy -0.508 0) (xy -2.54 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.508 -2.032) (xy -0.508 2.032)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.508 2.032) (xy 0.508 -2.032)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 0) (xy 0.508 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 0.0254 0.0254)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 0.0254 0.0254)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 0 180)
-					(length 2.54)
-					(name "2"
-						(effects
-							(font
-								(size 0.0254 0.0254)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 0.0254 0.0254)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "fabomatic-rev1.3:LD1117S33TR"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -1261,7 +815,7 @@
 					)
 				)
 			)
-			(property "Footprint" "fabomatic-rev1.3:"
+			(property "Footprint" "fabomatic:"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1294,7 +848,7 @@
 					)
 				)
 			)
-			(symbol "LD1117S33TR_1_0"
+			(symbol "LD1117S33TR_SOT223_Tab4_1_0"
 				(rectangle
 					(start -7.62 -5.08)
 					(end 7.62 5.08)
@@ -1306,7 +860,7 @@
 						(type none)
 					)
 				)
-				(pin passive line
+				(pin power_in line
 					(at -12.7 2.54 0)
 					(length 5.08)
 					(name "GND"
@@ -1324,7 +878,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin power_out line
 					(at 12.7 2.54 180)
 					(length 5.08)
 					(name "VOUT"
@@ -1342,7 +896,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin power_in line
 					(at -12.7 -2.54 0)
 					(length 5.08)
 					(name "VIN"
@@ -1381,603 +935,10 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "fabomatic-rev1.3:RC0603FR-07127KL"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "R"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
+		(symbol "fabomatic:TP6841S6"
+			(pin_names
+				(offset 1.016)
 			)
-			(property "Value" "127k"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "fabomatic-rev1.3:R0603"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20181031/C326976_E9901E35333D136A19B6CE377E889A82.pdf"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Type:Thick Film Resistors Resistance: Tolerance:±1% Tolerance:±1% Power(Watts): Overload Voltage (Max): Temperature Coefficient:±100ppm/°C Temperature Coefficient:±100ppm/°C Operating Temperature Range:-55°C~+155°C Operating Temperature Range:-55°C~+155°C"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer Part" "RC0603FR-07127KL"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer" "YAGEO(国巨)"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Supplier Part" "C245905"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Supplier" "LCSC"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "LCSC Part Name" "厚膜电阻 127kΩ ±1% 100mW"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "RC0603FR-07127KL_1_0"
-				(rectangle
-					(start -2.54 -1.016)
-					(end 2.54 1.016)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 0.0254 0.0254)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 0.0254 0.0254)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 0 180)
-					(length 2.54)
-					(name "2"
-						(effects
-							(font
-								(size 0.0254 0.0254)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 0.0254 0.0254)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "fabomatic-rev1.3:RVT22UF50V67RV0028"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "C"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "22uF"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "fabomatic-rev1.3:CAP-SMD_BD6.3-L6.6-W6.6-FD"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20210528/C2836438_BFA13B3627CC6B20ADD0B3BB98082A71.pdf"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Capacitance: Tolerance:±20% Tolerance:±20% Rated Voltage: Ripple Current:43mA@120Hz Equivalent Series Resistance(ESR):- φD: L: Lifetime @ Temp:2000hrs@105°C Operating Temperature:-55°C~+105°C Operating Temperature:-55°C~+105°C"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer Part" "RVT22UF50V67RV0028"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer" "KNSCHA(科尼盛)"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Supplier Part" "C2836438"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Supplier" "LCSC"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "LCSC Part Name" "22uF ±20% 50V"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "RVT22UF50V67RV0028_1_0"
-				(polyline
-					(pts
-						(xy -2.54 0) (xy -0.508 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.286 1.27) (xy -1.27 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.778 1.778) (xy -1.778 0.762)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.508 1.778) (xy -0.508 -1.778)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.508 0) (xy 2.54 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 1.1176 -1.7526)
-					(mid 0.4064 0)
-					(end 1.143 1.778)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 0.0254 0.0254)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 0.0254 0.0254)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 0 180)
-					(length 2.54)
-					(name "2"
-						(effects
-							(font
-								(size 0.0254 0.0254)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 0.0254 0.0254)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "fabomatic-rev1.3:SWPA4030S100MT"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "L"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "10uH"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "fabomatic-rev1.3:IND-SMD_L4.0-W4.0"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20231024/317626D2AA2F8AB4113C1875E432E6E1.pdf"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Inductance: Tolerance:±20% Tolerance:±20% Rated Current: Saturation Current (Isat):2.4A DC Resistance (DCR): Type:- Ratings:-"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer Part" "SWPA4030S100MT"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer" "Sunlord(顺络)"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Supplier Part" "C38117"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Supplier" "LCSC"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "LCSC Part Name" "10uH ±20% 2.4A"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "SWPA4030S100MT_1_0"
-				(arc
-					(start -4.2672 0)
-					(mid -3.2512 1.0922)
-					(end -2.2606 0)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start -2.1082 0)
-					(mid -1.1176 1.0922)
-					(end -0.1016 0)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0 0)
-					(mid 1.016 1.0922)
-					(end 2.032 0)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 2.2098 0)
-					(mid 3.2004 1.0922)
-					(end 4.2164 0)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 0.762)
-					(name "1"
-						(effects
-							(font
-								(size 0.0254 0.0254)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 0.0254 0.0254)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 0 180)
-					(length 0.762)
-					(name "2"
-						(effects
-							(font
-								(size 0.0254 0.0254)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 0.0254 0.0254)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "fabomatic-rev1.3:TP6841S6-A"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -2003,7 +964,7 @@
 					)
 				)
 			)
-			(property "Footprint" "fabomatic-rev1.3:SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL"
+			(property "Footprint" "fabomatic:SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2036,7 +997,7 @@
 					)
 				)
 			)
-			(property "Manufacturer Part" "TP6841S6-A"
+			(property "MPN" "TP6841S6-A"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2047,7 +1008,7 @@
 					)
 				)
 			)
-			(property "Manufacturer" "TECH PUBLIC(台舟)"
+			(property "Manufacturer" "TECH PUBLIC"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2058,7 +1019,7 @@
 					)
 				)
 			)
-			(property "Supplier Part" "C2844924"
+			(property "LCSC" "C2844924"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2069,29 +1030,7 @@
 					)
 				)
 			)
-			(property "Supplier" "LCSC"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "LCSC Part Name" "TP6841S6-A"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "TP6841S6-A_1_0"
+			(symbol "TP6841S6_1_0"
 				(rectangle
 					(start -6.35 -5.08)
 					(end 6.35 5.08)
@@ -2132,7 +1071,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin power_in line
 					(at -8.89 0 0)
 					(length 2.54)
 					(name "GND"
@@ -2150,7 +1089,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin input line
 					(at -8.89 -2.54 0)
 					(length 2.54)
 					(name "FB"
@@ -2168,7 +1107,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin input line
 					(at 8.89 -2.54 180)
 					(length 2.54)
 					(name "EN"
@@ -2186,7 +1125,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin power_in line
 					(at 8.89 0 180)
 					(length 2.54)
 					(name "VIN"
@@ -2204,7 +1143,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin power_out line
 					(at 8.89 2.54 180)
 					(length 2.54)
 					(name "SW"
@@ -2901,6 +1840,16 @@
 	)
 	(wire
 		(pts
+			(xy 189.23 55.88) (xy 189.23 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "06627042-1cad-4a78-851c-f4f5e7077e8f")
+	)
+	(wire
+		(pts
 			(xy 87.63 52.07) (xy 64.77 52.07)
 		)
 		(stroke
@@ -2961,6 +1910,26 @@
 	)
 	(wire
 		(pts
+			(xy 91.44 52.07) (xy 88.9 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1d9645b5-d1d7-4b3c-9897-c80426960cba")
+	)
+	(wire
+		(pts
+			(xy 58.42 36.83) (xy 60.96 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "21528048-73c3-49d4-a45f-04f28e35b2d1")
+	)
+	(wire
+		(pts
 			(xy 102.87 52.07) (xy 120.65 52.07)
 		)
 		(stroke
@@ -2988,6 +1957,16 @@
 			(type default)
 		)
 		(uuid "2f8646a2-31ca-4154-bb83-d486119a90f3")
+	)
+	(wire
+		(pts
+			(xy 109.22 36.83) (xy 106.68 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3676705f-5441-416b-acd3-59c8a3df34fc")
 	)
 	(wire
 		(pts
@@ -3091,6 +2070,36 @@
 	)
 	(wire
 		(pts
+			(xy 105.41 60.96) (xy 102.87 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "74f6844b-6ada-4a57-bbcc-3d3e910e1cdc")
+	)
+	(wire
+		(pts
+			(xy 87.63 49.53) (xy 87.63 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7b853d6f-4506-4264-be3d-c96e4dc89bf0")
+	)
+	(wire
+		(pts
+			(xy 48.26 53.34) (xy 48.26 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7c8748fb-223c-4e13-853e-6f8ae0dad488")
+	)
+	(wire
+		(pts
 			(xy 189.23 57.15) (xy 189.23 58.42)
 		)
 		(stroke
@@ -3141,13 +2150,33 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 39.37) (xy 40.64 39.37)
+			(xy 48.26 39.37) (xy 45.72 39.37)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "98f2373e-0ce6-43ea-8fef-777e6e49b69c")
+	)
+	(wire
+		(pts
+			(xy 237.49 48.26) (xy 237.49 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9a2995e5-0a3b-42d5-b830-ac01aa89cdfc")
+	)
+	(wire
+		(pts
+			(xy 58.42 48.26) (xy 58.42 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a1207c1e-7501-4a99-9bb8-87aba0580e50")
 	)
 	(wire
 		(pts
@@ -3261,6 +2290,16 @@
 	)
 	(wire
 		(pts
+			(xy 102.87 41.91) (xy 102.87 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cf8402c7-93be-4b23-a7fe-1f53074f1f3c")
+	)
+	(wire
+		(pts
 			(xy 82.55 41.91) (xy 87.63 41.91)
 		)
 		(stroke
@@ -3301,6 +2340,16 @@
 	)
 	(wire
 		(pts
+			(xy 237.49 55.88) (xy 237.49 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e77349fb-4166-4be1-9ec7-7b08dfb3a9bd")
+	)
+	(wire
+		(pts
 			(xy 102.87 52.07) (xy 102.87 49.53)
 		)
 		(stroke
@@ -3311,6 +2360,16 @@
 	)
 	(wire
 		(pts
+			(xy 189.23 48.26) (xy 189.23 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eed66459-321d-4ad2-a5f0-bb77dc495e4e")
+	)
+	(wire
+		(pts
 			(xy 40.64 39.37) (xy 38.1 39.37)
 		)
 		(stroke
@@ -3318,6 +2377,16 @@
 			(type default)
 		)
 		(uuid "f0c96a97-6229-4f7a-805c-5268147ed85d")
+	)
+	(wire
+		(pts
+			(xy 45.72 39.37) (xy 40.64 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f2c211c5-62da-48d3-875c-dbe0ffd675e8")
 	)
 	(wire
 		(pts
@@ -3341,85 +2410,8 @@
 		(uuid "9e162df5-0bd9-4351-8dc5-3a2535222de7")
 	)
 	(symbol
-		(lib_id "power:+3V3")
-		(at 129.54 95.25 0)
-		(unit 1)
-		(body_style 0)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "0cecc90e-8bc8-4289-aa77-4566b430c710")
-		(property "Reference" "#PWR42"
-			(at 129.54 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 129.54 91.44 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 118.11 -3.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 118.11 -3.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 118.11 -3.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "dd1bead8-81c2-49e3-b0bb-f7b4579273a4")
-		)
-		(instances
-			(project "FAB-O-MATIC-rev1.3"
-				(path "/1e1d7591-0da6-413a-99b8-9594e29c343a/7f090534-b97f-4e19-91eb-8efbe16b5621"
-					(reference "#PWR42")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "fabomatic-rev1.3:RC0603FR-07127KL")
-		(at 102.87 44.45 90)
+		(lib_id "Device:R")
+		(at 102.87 45.72 180)
 		(unit 1)
 		(body_style 0)
 		(exclude_from_sim no)
@@ -3429,29 +2421,27 @@
 		(dnp no)
 		(uuid "0d61cd24-8d60-4f5b-8fda-ad13ed423ef6")
 		(property "Reference" "R9"
-			(at 105.41 44.45 90)
+			(at 106.045 45.085 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right top)
 			)
 		)
 		(property "Value" "127k"
-			(at 105.41 46.99 90)
+			(at 107.315 46.355 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right top)
 			)
 		)
-		(property "Footprint" "fabomatic-rev1.3:R0603"
-			(at 102.87 44.45 0)
+		(property "Footprint" "fabomatic:R0603"
+			(at 102.87 44.45 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3462,7 +2452,7 @@
 			)
 		)
 		(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20181031/C326976_E9901E35333D136A19B6CE377E889A82.pdf"
-			(at 102.87 44.45 0)
+			(at 102.87 44.45 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3473,7 +2463,7 @@
 			)
 		)
 		(property "Description" "Type:Thick Film Resistors Resistance: Tolerance:±1% Tolerance:±1% Power(Watts): Overload Voltage (Max): Temperature Coefficient:±100ppm/℃ Temperature Coefficient:±100ppm/℃ Operating Temperature Range:-55℃~+155℃ Operating Temperature Range:-55℃~+155℃"
-			(at 102.87 44.45 90)
+			(at 102.87 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3484,8 +2474,8 @@
 				(justify right top)
 			)
 		)
-		(property "Manufacturer Part" "RC0603FR-07127KL"
-			(at 102.87 44.45 0)
+		(property "MPN" "RC0603FR-07127KL"
+			(at 102.87 44.45 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3495,8 +2485,8 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO(国巨)"
-			(at 102.87 44.45 0)
+		(property "Manufacturer" "YAGEO"
+			(at 102.87 44.45 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3506,30 +2496,8 @@
 				)
 			)
 		)
-		(property "Supplier Part" "C245905"
-			(at 102.87 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "LCSC"
-			(at 102.87 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part Name" "厚膜电阻 127kΩ ±1% 100mW"
-			(at 102.87 44.45 0)
+		(property "LCSC" "C245905"
+			(at 102.87 44.45 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3632,8 +2600,8 @@
 		)
 	)
 	(symbol
-		(lib_id "fabomatic-rev1.3:RVT22UF50V67RV0028")
-		(at 48.26 50.8 270)
+		(lib_id "Device:C_Polarized")
+		(at 48.26 49.53 0)
 		(unit 1)
 		(body_style 0)
 		(exclude_from_sim no)
@@ -3643,29 +2611,27 @@
 		(dnp no)
 		(uuid "279bb945-9d5c-4ec0-bff1-4495c58c8b01")
 		(property "Reference" "C10"
-			(at 43.18 49.53 90)
+			(at 43.18 47.625 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
 			)
 		)
 		(property "Value" "22uF"
-			(at 41.91 54.61 90)
+			(at 42.545 49.53 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
 			)
 		)
-		(property "Footprint" "fabomatic-rev1.3:CAP-SMD_BD6.3-L6.6-W6.6-FD"
-			(at 48.26 50.8 0)
+		(property "Footprint" "fabomatic:CAP-SMD_BD6.3-L6.6-W6.6-FD"
+			(at 48.26 50.8 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3676,7 +2642,7 @@
 			)
 		)
 		(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20210528/C2836438_BFA13B3627CC6B20ADD0B3BB98082A71.pdf"
-			(at 48.26 50.8 0)
+			(at 48.26 50.8 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3687,7 +2653,7 @@
 			)
 		)
 		(property "Description" "Capacitance: Tolerance:±20% Tolerance:±20% Rated Voltage: Ripple Current:43mA@120Hz Equivalent Series Resistance(ESR):- φD: L: Lifetime @ Temp:2000hrs@105℃ Operating Temperature:-55℃~+105℃ Operating Temperature:-55℃~+105℃"
-			(at 48.26 50.8 90)
+			(at 48.26 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3698,8 +2664,8 @@
 				(justify left bottom)
 			)
 		)
-		(property "Manufacturer Part" "RVT22UF50V67RV0028"
-			(at 48.26 50.8 0)
+		(property "MPN" "RVT22UF50V67RV0028"
+			(at 48.26 50.8 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3709,8 +2675,8 @@
 				)
 			)
 		)
-		(property "Manufacturer" "KNSCHA(科尼盛)"
-			(at 48.26 50.8 0)
+		(property "Manufacturer" "KNSCHA"
+			(at 48.26 50.8 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3720,8 +2686,8 @@
 				)
 			)
 		)
-		(property "Supplier Part" "C2836438"
-			(at 48.26 50.8 0)
+		(property "LCSC" "C2836438"
+			(at 48.26 50.8 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3730,34 +2696,12 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(property "Supplier" "LCSC"
-			(at 48.26 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part Name" "22uF ±20% 50V"
-			(at 48.26 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "b3dc812f-4605-4e77-af61-6eb1a160ed5f")
 		)
 		(pin "1"
 			(uuid "ce7491fd-ef08-4e63-ac65-337c7b1311be")
+		)
+		(pin "2"
+			(uuid "b3dc812f-4605-4e77-af61-6eb1a160ed5f")
 		)
 		(instances
 			(project "FAB-O-MATIC-rev1.3"
@@ -4000,8 +2944,8 @@
 		)
 	)
 	(symbol
-		(lib_id "fabomatic-rev1.3:100kΩ")
-		(at 189.23 52.07 90)
+		(lib_id "Device:R")
+		(at 189.23 52.07 180)
 		(unit 1)
 		(body_style 0)
 		(exclude_from_sim no)
@@ -4011,29 +2955,27 @@
 		(dnp no)
 		(uuid "4d2dfa3c-9676-4db6-abe1-31ac67139811")
 		(property "Reference" "R6"
-			(at 183.2356 51.9938 90)
+			(at 186.055 51.435 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right top)
 			)
 		)
 		(property "Value" "100k"
-			(at 180.6702 54.5338 90)
+			(at 184.785 52.705 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right top)
 			)
 		)
-		(property "Footprint" "fabomatic-rev1.3:R0805"
-			(at 189.23 52.07 0)
+		(property "Footprint" "fabomatic:R0805"
+			(at 189.23 52.07 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4044,7 +2986,7 @@
 			)
 		)
 		(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20200306/C422600_1E6D84923E4A46A82E41ADD87F860B5C.pdf"
-			(at 189.23 52.07 0)
+			(at 189.23 52.07 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4055,7 +2997,7 @@
 			)
 		)
 		(property "Description" "Type:Thick Film Resistors Resistance:100kΩ Tolerance:±1% Tolerance:±1% Power(Watts): Overload Voltage (Max): Temperature Coefficient:±100ppm/℃ Temperature Coefficient:±100ppm/℃ Operating Temperature Range:-55℃~+155℃ Operating Temperature Range:-55℃~+155℃"
-			(at 189.23 52.07 90)
+			(at 189.23 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4066,18 +3008,7 @@
 				(justify right top)
 			)
 		)
-		(property "LCSC Part Name" "100kΩ ±1% 125mW 厚膜电阻"
-			(at 228.6 259.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Origin Footprint" "R0805"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 189.23 52.07 90)
 			(hide yes)
 			(show_name no)
@@ -4086,11 +3017,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right top)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(厚声)"
-			(at 189.23 52.07 0)
+		(property "MPN" "0805W8F1003T5E"
+			(at 189.23 52.07 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4100,30 +3030,8 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "0805W8F1003T5E"
-			(at 189.23 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "LCSC"
-			(at 189.23 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier Part" "C149504"
-			(at 189.23 52.07 0)
+		(property "LCSC" "C149504"
+			(at 189.23 52.07 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4149,8 +3057,8 @@
 		)
 	)
 	(symbol
-		(lib_id "fabomatic-rev1.3:RVT22UF50V67RV0028")
-		(at 107.95 60.96 0)
+		(lib_id "Device:C_Polarized")
+		(at 109.22 60.96 90)
 		(unit 1)
 		(body_style 0)
 		(exclude_from_sim no)
@@ -4160,29 +3068,27 @@
 		(dnp no)
 		(uuid "5e656ab7-29c0-4109-8058-2d74c82dc922")
 		(property "Reference" "C12"
-			(at 104.14 58.42 0)
+			(at 108.585 64.77 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
 			)
 		)
 		(property "Value" "22uF"
-			(at 105.41 64.77 0)
+			(at 108.585 66.04 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
 			)
 		)
-		(property "Footprint" "fabomatic-rev1.3:CAP-SMD_BD6.3-L6.6-W6.6-FD"
-			(at 107.95 60.96 0)
+		(property "Footprint" "fabomatic:CAP-SMD_BD6.3-L6.6-W6.6-FD"
+			(at 107.95 60.96 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4193,7 +3099,7 @@
 			)
 		)
 		(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20210528/C2836438_BFA13B3627CC6B20ADD0B3BB98082A71.pdf"
-			(at 107.95 60.96 0)
+			(at 107.95 60.96 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4204,7 +3110,7 @@
 			)
 		)
 		(property "Description" "Capacitance: Tolerance:±20% Tolerance:±20% Rated Voltage: Ripple Current:43mA@120Hz Equivalent Series Resistance(ESR):- φD: L: Lifetime @ Temp:2000hrs@105℃ Operating Temperature:-55℃~+105℃ Operating Temperature:-55℃~+105℃"
-			(at 107.95 60.96 0)
+			(at 107.95 60.96 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4215,8 +3121,8 @@
 				(justify left bottom)
 			)
 		)
-		(property "Manufacturer Part" "RVT22UF50V67RV0028"
-			(at 107.95 60.96 0)
+		(property "MPN" "RVT22UF50V67RV0028"
+			(at 107.95 60.96 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4226,8 +3132,8 @@
 				)
 			)
 		)
-		(property "Manufacturer" "KNSCHA(科尼盛)"
-			(at 107.95 60.96 0)
+		(property "Manufacturer" "KNSCHA"
+			(at 107.95 60.96 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4237,8 +3143,8 @@
 				)
 			)
 		)
-		(property "Supplier Part" "C2836438"
-			(at 107.95 60.96 0)
+		(property "LCSC" "C2836438"
+			(at 107.95 60.96 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4247,34 +3153,12 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(property "Supplier" "LCSC"
-			(at 107.95 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part Name" "22uF ±20% 50V"
-			(at 107.95 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "ea354d11-2b60-4056-8412-35ca9c7faa52")
 		)
 		(pin "1"
 			(uuid "3188f3c7-617d-4cd2-b421-fc909fdd196e")
+		)
+		(pin "2"
+			(uuid "ea354d11-2b60-4056-8412-35ca9c7faa52")
 		)
 		(instances
 			(project "FAB-O-MATIC-rev1.3"
@@ -4286,8 +3170,8 @@
 		)
 	)
 	(symbol
-		(lib_id "fabomatic-rev1.3:10uF")
-		(at 237.49 52.07 90)
+		(lib_id "Device:C")
+		(at 237.49 52.07 180)
 		(unit 1)
 		(body_style 0)
 		(exclude_from_sim no)
@@ -4297,29 +3181,27 @@
 		(dnp no)
 		(uuid "6283eb35-4a07-420a-838a-ebaf8f9e4965")
 		(property "Reference" "C7"
-			(at 230.886 52.0192 90)
+			(at 233.045 51.435 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right top)
 			)
 		)
 		(property "Value" "10uF"
-			(at 229.6922 54.5592 90)
+			(at 231.775 52.705 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right top)
 			)
 		)
-		(property "Footprint" "fabomatic-rev1.3:C0805"
-			(at 237.49 52.07 0)
+		(property "Footprint" "fabomatic:C0805"
+			(at 237.49 52.07 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4330,7 +3212,7 @@
 			)
 		)
 		(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20230811/95AAE0C9AF55EDC31B7A4D8B733F534E.pdf"
-			(at 237.49 52.07 0)
+			(at 237.49 52.07 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4341,7 +3223,7 @@
 			)
 		)
 		(property "Description" "Capacitance: Tolerance:±10% Tolerance:±10% Voltage Rated: Temperature Coefficient:"
-			(at 237.49 52.07 90)
+			(at 237.49 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4352,18 +3234,7 @@
 				(justify right top)
 			)
 		)
-		(property "LCSC Part Name" "10uF ±10% 50V"
-			(at 276.86 307.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Origin Footprint" "C0805"
+		(property "Manufacturer" "muRata"
 			(at 237.49 52.07 90)
 			(hide yes)
 			(show_name no)
@@ -4372,11 +3243,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right top)
 			)
 		)
-		(property "Manufacturer" "muRata(村田)"
-			(at 237.49 52.07 0)
+		(property "MPN" "GRM21BR61H106KE43L"
+			(at 237.49 52.07 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4386,8 +3256,8 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "GRM21BR61H106KE43L"
-			(at 237.49 52.07 0)
+		(property "LCSC" "C440198"
+			(at 237.49 52.07 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4396,34 +3266,12 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(property "Supplier" "LCSC"
-			(at 237.49 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier Part" "C440198"
-			(at 237.49 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "a0083ad5-e9cc-4e09-9e94-a2caaf78f65a")
 		)
 		(pin "1"
 			(uuid "ee1fe314-31f7-4547-894e-74ac9dfb29d7")
+		)
+		(pin "2"
+			(uuid "a0083ad5-e9cc-4e09-9e94-a2caaf78f65a")
 		)
 		(instances
 			(project "FAB-O-MATIC-rev1.3"
@@ -4512,8 +3360,8 @@
 		)
 	)
 	(symbol
-		(lib_id "fabomatic-rev1.3:1uF")
-		(at 196.85 50.8 270)
+		(lib_id "Device:C")
+		(at 196.85 50.8 0)
 		(unit 1)
 		(body_style 0)
 		(exclude_from_sim no)
@@ -4523,29 +3371,27 @@
 		(dnp no)
 		(uuid "72e7dc33-c2f7-4c07-86ee-b43270d232aa")
 		(property "Reference" "C6"
-			(at 199.39 51.9938 90)
+			(at 201.295 50.165 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
 			)
 		)
 		(property "Value" "1uF"
-			(at 199.39 54.229 90)
+			(at 201.93 51.435 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
 			)
 		)
-		(property "Footprint" "fabomatic-rev1.3:C0805"
-			(at 196.85 50.8 0)
+		(property "Footprint" "fabomatic:C0805"
+			(at 196.85 50.8 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4556,7 +3402,7 @@
 			)
 		)
 		(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20160218/1457707763339.pdf"
-			(at 196.85 50.8 0)
+			(at 196.85 50.8 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4567,6 +3413,18 @@
 			)
 		)
 		(property "Description" "Capacitance: Tolerance:±10% Tolerance:±10% Voltage Rated: Temperature Coefficient:"
+			(at 196.85 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Manufacturer" "SAMSUNG"
 			(at 196.85 50.8 90)
 			(hide yes)
 			(show_name no)
@@ -4575,11 +3433,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
 			)
 		)
-		(property "LCSC Part Name" "1uF ±10% 50V"
-			(at 156.2354 -163.83 0)
+		(property "MPN" "CL21B105KBFNNNE"
+			(at 196.85 50.8 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4589,20 +3446,8 @@
 				)
 			)
 		)
-		(property "Origin Footprint" "C0805"
-			(at 196.85 50.7746 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Manufacturer" "SAMSUNG(三星)"
-			(at 196.85 50.8 0)
+		(property "LCSC" "C28323"
+			(at 196.85 50.8 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4611,45 +3456,12 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(property "Manufacturer Part" "CL21B105KBFNNNE"
-			(at 196.85 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "LCSC"
-			(at 196.85 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier Part" "C28323"
-			(at 196.85 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "f33c52af-2636-44ff-9eac-58f61327b50a")
 		)
 		(pin "1"
 			(uuid "b3a0f412-0554-439e-8c77-0f3449072d37")
+		)
+		(pin "2"
+			(uuid "f33c52af-2636-44ff-9eac-58f61327b50a")
 		)
 		(instances
 			(project "FAB-O-MATIC-rev1.3"
@@ -4661,8 +3473,8 @@
 		)
 	)
 	(symbol
-		(lib_id "fabomatic-rev1.3:CC0603KRX7R9BB104")
-		(at 58.42 50.8 90)
+		(lib_id "Device:C")
+		(at 58.42 52.07 180)
 		(unit 1)
 		(body_style 0)
 		(exclude_from_sim no)
@@ -4672,29 +3484,27 @@
 		(dnp no)
 		(uuid "76a0c373-5a92-45a2-a8c4-898c963114f7")
 		(property "Reference" "C11"
-			(at 55.88 49.53 90)
+			(at 53.34 51.435 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right top)
 			)
 		)
 		(property "Value" "100nF"
-			(at 52.07 54.61 90)
+			(at 52.07 52.705 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right top)
 			)
 		)
-		(property "Footprint" "fabomatic-rev1.3:C0603"
-			(at 58.42 50.8 0)
+		(property "Footprint" "fabomatic:C0603"
+			(at 58.42 50.8 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4705,7 +3515,7 @@
 			)
 		)
 		(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20180910/C282072_33301C7F631E79921B82A8DAC6BCC5B3.pdf"
-			(at 58.42 50.8 0)
+			(at 58.42 50.8 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4716,7 +3526,7 @@
 			)
 		)
 		(property "Description" "Capacitance: Tolerance:±10% Tolerance:±10% Voltage Rated: Temperature Coefficient:"
-			(at 58.42 50.8 90)
+			(at 58.42 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4727,8 +3537,8 @@
 				(justify right top)
 			)
 		)
-		(property "Manufacturer Part" "CC0603KRX7R9BB104"
-			(at 58.42 50.8 0)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 58.42 50.8 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4738,8 +3548,8 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO(国巨)"
-			(at 58.42 50.8 0)
+		(property "Manufacturer" "YAGEO"
+			(at 58.42 50.8 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4749,8 +3559,8 @@
 				)
 			)
 		)
-		(property "Supplier Part" "C14663"
-			(at 58.42 50.8 0)
+		(property "LCSC" "C14663"
+			(at 58.42 50.8 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4759,34 +3569,12 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(property "Supplier" "LCSC"
-			(at 58.42 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part Name" "100nF ±10% 50V"
-			(at 58.42 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "7387e12e-49b0-45a1-985d-1fc3f2c36648")
 		)
 		(pin "1"
 			(uuid "561962ad-6701-4918-bf69-5d6eff710645")
+		)
+		(pin "2"
+			(uuid "7387e12e-49b0-45a1-985d-1fc3f2c36648")
 		)
 		(instances
 			(project "FAB-O-MATIC-rev1.3"
@@ -4798,8 +3586,8 @@
 		)
 	)
 	(symbol
-		(lib_id "fabomatic-rev1.3:SWPA4030S100MT")
-		(at 93.98 52.07 0)
+		(lib_id "Device:L")
+		(at 95.25 52.07 90)
 		(unit 1)
 		(body_style 0)
 		(exclude_from_sim no)
@@ -4809,29 +3597,27 @@
 		(dnp no)
 		(uuid "7a7a4ad2-6319-4ab8-901d-5b79ab2dd9b0")
 		(property "Reference" "L1"
-			(at 90.17 50.8 0)
+			(at 95.25 50.165 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
 			)
 		)
 		(property "Value" "10uH"
-			(at 90.17 54.61 0)
+			(at 95.25 53.34 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
 			)
 		)
-		(property "Footprint" "fabomatic-rev1.3:IND-SMD_L4.0-W4.0"
-			(at 93.98 52.07 0)
+		(property "Footprint" "fabomatic:IND-SMD_L4.0-W4.0"
+			(at 93.98 52.07 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4842,7 +3628,7 @@
 			)
 		)
 		(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20231024/317626D2AA2F8AB4113C1875E432E6E1.pdf"
-			(at 93.98 52.07 0)
+			(at 93.98 52.07 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4853,7 +3639,7 @@
 			)
 		)
 		(property "Description" "Inductance: Tolerance:±20% Tolerance:±20% Rated Current: Saturation Current (Isat):2.4A DC Resistance (DCR): Type:- Ratings:-"
-			(at 93.98 52.07 0)
+			(at 93.98 52.07 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4863,8 +3649,8 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "SWPA4030S100MT"
-			(at 93.98 52.07 0)
+		(property "MPN" "SWPA4030S100MT"
+			(at 93.98 52.07 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4874,8 +3660,8 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Sunlord(顺络)"
-			(at 93.98 52.07 0)
+		(property "Manufacturer" "Sunlord"
+			(at 93.98 52.07 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4885,30 +3671,8 @@
 				)
 			)
 		)
-		(property "Supplier Part" "C38117"
-			(at 93.98 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "LCSC"
-			(at 93.98 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part Name" "10uH ±20% 2.4A"
-			(at 93.98 52.07 0)
+		(property "LCSC" "C38117"
+			(at 93.98 52.07 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4934,8 +3698,8 @@
 		)
 	)
 	(symbol
-		(lib_id "fabomatic-rev1.3:0603WAF2402T5E")
-		(at 111.76 36.83 180)
+		(lib_id "Device:R")
+		(at 113.03 36.83 270)
 		(unit 1)
 		(body_style 0)
 		(exclude_from_sim no)
@@ -4945,29 +3709,27 @@
 		(dnp no)
 		(uuid "817cdf10-63bb-4b57-8f23-91d4e10a5e02")
 		(property "Reference" "R11"
-			(at 109.22 35.56 0)
+			(at 113.03 34.29 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right top)
 			)
 		)
 		(property "Value" "24k"
-			(at 109.22 40.64 0)
+			(at 113.03 39.37 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right top)
 			)
 		)
-		(property "Footprint" "fabomatic-rev1.3:R0603"
-			(at 111.76 36.83 0)
+		(property "Footprint" "fabomatic:R0603"
+			(at 111.76 36.83 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4978,7 +3740,7 @@
 			)
 		)
 		(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20200306/C422600_1E6D84923E4A46A82E41ADD87F860B5C.pdf"
-			(at 111.76 36.83 0)
+			(at 111.76 36.83 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4989,7 +3751,7 @@
 			)
 		)
 		(property "Description" "Type:Thick Film Resistors Resistance:24kΩ Tolerance:±1% Tolerance:±1% Power(Watts): Overload Voltage (Max): Temperature Coefficient:±100ppm/℃ Temperature Coefficient:±100ppm/℃ Operating Temperature Range:-55℃~+155℃ Operating Temperature Range:-55℃~+155℃"
-			(at 111.76 36.83 0)
+			(at 111.76 36.83 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5000,8 +3762,8 @@
 				(justify right top)
 			)
 		)
-		(property "Manufacturer Part" "0603WAF2402T5E"
-			(at 111.76 36.83 0)
+		(property "MPN" "0603WAF2402T5E"
+			(at 111.76 36.83 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5011,8 +3773,8 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(厚声)"
-			(at 111.76 36.83 0)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 111.76 36.83 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5022,8 +3784,8 @@
 				)
 			)
 		)
-		(property "Supplier Part" "C23352"
-			(at 111.76 36.83 0)
+		(property "LCSC" "C23352"
+			(at 111.76 36.83 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5032,34 +3794,12 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(property "Supplier" "LCSC"
-			(at 111.76 36.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part Name" "24kΩ ±1% 100mW 厚膜电阻"
-			(at 111.76 36.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "adbe0637-8f98-4ce8-b604-ea577f99716c")
 		)
 		(pin "1"
 			(uuid "7bdc14cf-a8e0-4a28-9a5f-831546eba54b")
+		)
+		(pin "2"
+			(uuid "adbe0637-8f98-4ce8-b604-ea577f99716c")
 		)
 		(instances
 			(project "FAB-O-MATIC-rev1.3"
@@ -5071,8 +3811,8 @@
 		)
 	)
 	(symbol
-		(lib_id "fabomatic-rev1.3:0577-0-43-80-21-27-10-0")
-		(at 175.26 41.91 270)
+		(lib_id "Connector:TestPoint")
+		(at 175.26 46.99 270)
 		(unit 1)
 		(body_style 0)
 		(exclude_from_sim no)
@@ -5082,14 +3822,13 @@
 		(dnp no)
 		(uuid "8d567485-c53b-4d61-9f1b-5ae62f0d0955")
 		(property "Reference" "TP2"
-			(at 172.72 36.83 90)
+			(at 178.435 45.085 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
 			)
 		)
 		(property "Value" "TestPoint"
@@ -5104,7 +3843,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "fabomatic-rev1.3:footprint_662d"
+		(property "Footprint" "fabomatic:footprint_662d"
 			(at 175.26 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -5137,7 +3876,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "0577-0-43-80-21-27-10-0"
+		(property "MPN" "0577-0-43-80-21-27-10-0"
 			(at 175.26 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -5148,7 +3887,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "null"
+		(property "LCSC" "C2895400"
 			(at 175.26 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -5157,52 +3896,6 @@
 				(font
 					(size 1.27 1.27)
 				)
-			)
-		)
-		(property "Supplier Part" "C2895400"
-			(at 175.26 41.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "LCSC"
-			(at 175.26 41.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Add into BOM" "no"
-			(at 175.26 41.91 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Origin Footprint" "TESTPOINT-TH_D0.5_0577-0-43-80-21-27-10-0"
-			(at 175.26 41.91 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
 			)
 		)
 		(pin "1"
@@ -5218,8 +3911,8 @@
 		)
 	)
 	(symbol
-		(lib_id "fabomatic-rev1.3:100nF")
-		(at 243.84 52.07 90)
+		(lib_id "Device:C")
+		(at 243.84 52.07 180)
 		(unit 1)
 		(body_style 0)
 		(exclude_from_sim no)
@@ -5229,29 +3922,27 @@
 		(dnp no)
 		(uuid "8e8f98af-c766-47d8-8282-5321f499f969")
 		(property "Reference" "C8"
-			(at 247.396 51.9684 90)
+			(at 248.285 51.435 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right top)
 			)
 		)
 		(property "Value" "100nF"
-			(at 246.8118 54.5084 90)
+			(at 250.19 52.705 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right top)
 			)
 		)
-		(property "Footprint" "fabomatic-rev1.3:C0805"
-			(at 243.84 52.07 0)
+		(property "Footprint" "fabomatic:C0805"
+			(at 243.84 52.07 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5262,7 +3953,7 @@
 			)
 		)
 		(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20160218/1457707763339.pdf"
-			(at 243.84 52.07 0)
+			(at 243.84 52.07 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5273,7 +3964,7 @@
 			)
 		)
 		(property "Description" "Capacitance: Tolerance:±10% Tolerance:±10% Voltage Rated: Temperature Coefficient:"
-			(at 243.84 52.07 90)
+			(at 243.84 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5284,18 +3975,7 @@
 				(justify right top)
 			)
 		)
-		(property "LCSC Part Name" "100nF ±10% 100V"
-			(at 283.21 313.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Origin Footprint" "C0805"
+		(property "Manufacturer" "SAMSUNG"
 			(at 243.84 52.07 90)
 			(hide yes)
 			(show_name no)
@@ -5304,11 +3984,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right top)
 			)
 		)
-		(property "Manufacturer" "SAMSUNG(三星)"
-			(at 243.84 52.07 0)
+		(property "MPN" "CL21B104KCFNNNE"
+			(at 243.84 52.07 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5318,30 +3997,8 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "CL21B104KCFNNNE"
-			(at 243.84 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "LCSC"
-			(at 243.84 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier Part" "C28233"
-			(at 243.84 52.07 0)
+		(property "LCSC" "C28233"
+			(at 243.84 52.07 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5599,8 +4256,8 @@
 		)
 	)
 	(symbol
-		(lib_id "fabomatic-rev1.3:CC0603KRX7R9BB104")
-		(at 87.63 46.99 270)
+		(lib_id "Device:C")
+		(at 87.63 45.72 0)
 		(unit 1)
 		(body_style 0)
 		(exclude_from_sim no)
@@ -5610,29 +4267,27 @@
 		(dnp no)
 		(uuid "a79602e8-e4a7-4640-8a09-bca8cef86320")
 		(property "Reference" "C9"
-			(at 90.17 44.45 90)
+			(at 92.075 45.085 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
 			)
 		)
 		(property "Value" "100nF"
-			(at 90.17 46.99 90)
+			(at 93.98 46.355 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
 			)
 		)
-		(property "Footprint" "fabomatic-rev1.3:C0603"
-			(at 87.63 46.99 0)
+		(property "Footprint" "fabomatic:C0603"
+			(at 87.63 46.99 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5643,7 +4298,7 @@
 			)
 		)
 		(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20180910/C282072_33301C7F631E79921B82A8DAC6BCC5B3.pdf"
-			(at 87.63 46.99 0)
+			(at 87.63 46.99 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5654,7 +4309,7 @@
 			)
 		)
 		(property "Description" "Capacitance: Tolerance:±10% Tolerance:±10% Voltage Rated: Temperature Coefficient:"
-			(at 87.63 46.99 90)
+			(at 87.63 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5665,8 +4320,8 @@
 				(justify left bottom)
 			)
 		)
-		(property "Manufacturer Part" "CC0603KRX7R9BB104"
-			(at 87.63 46.99 0)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 87.63 46.99 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5676,8 +4331,8 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO(国巨)"
-			(at 87.63 46.99 0)
+		(property "Manufacturer" "YAGEO"
+			(at 87.63 46.99 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5687,30 +4342,8 @@
 				)
 			)
 		)
-		(property "Supplier Part" "C14663"
-			(at 87.63 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "LCSC"
-			(at 87.63 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part Name" "100nF ±10% 50V"
-			(at 87.63 46.99 0)
+		(property "LCSC" "C14663"
+			(at 87.63 46.99 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5736,8 +4369,8 @@
 		)
 	)
 	(symbol
-		(lib_id "fabomatic-rev1.3:0603WAF1003T5E")
-		(at 55.88 36.83 0)
+		(lib_id "Device:R")
+		(at 54.61 36.83 90)
 		(unit 1)
 		(body_style 0)
 		(exclude_from_sim no)
@@ -5747,29 +4380,27 @@
 		(dnp no)
 		(uuid "a9169a1e-7bad-4a6c-8222-718cd7108002")
 		(property "Reference" "R7"
-			(at 53.34 35.56 0)
+			(at 54.61 33.02 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
 			)
 		)
 		(property "Value" "100k"
-			(at 53.34 34.29 0)
+			(at 54.61 34.29 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
 			)
 		)
-		(property "Footprint" "fabomatic-rev1.3:R0603"
-			(at 55.88 36.83 0)
+		(property "Footprint" "fabomatic:R0603"
+			(at 55.88 36.83 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5780,7 +4411,7 @@
 			)
 		)
 		(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20200306/C422600_1E6D84923E4A46A82E41ADD87F860B5C.pdf"
-			(at 55.88 36.83 0)
+			(at 55.88 36.83 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5791,7 +4422,7 @@
 			)
 		)
 		(property "Description" "Type:Thick Film Resistors Resistance:100kΩ Tolerance:±1% Tolerance:±1% Power(Watts): Overload Voltage (Max): Temperature Coefficient:±100ppm/°C Temperature Coefficient:±100ppm/°C Operating Temperature Range:-55°C~+155°C Operating Temperature Range:-55°C~+155°C"
-			(at 55.88 36.83 0)
+			(at 55.88 36.83 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5801,8 +4432,8 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "0603WAF1003T5E"
-			(at 55.88 36.83 0)
+		(property "MPN" "0603WAF1003T5E"
+			(at 55.88 36.83 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5812,8 +4443,8 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(厚声)"
-			(at 55.88 36.83 0)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 55.88 36.83 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5823,30 +4454,8 @@
 				)
 			)
 		)
-		(property "Supplier Part" "C25803"
-			(at 55.88 36.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "LCSC"
-			(at 55.88 36.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part Name" "100kΩ ±1% 100mW 厚膜电阻"
-			(at 55.88 36.83 0)
+		(property "LCSC" "C25803"
+			(at 55.88 36.83 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5872,8 +4481,8 @@
 		)
 	)
 	(symbol
-		(lib_id "fabomatic-rev1.3:0577-0-43-80-21-27-10-0")
-		(at 40.64 34.29 270)
+		(lib_id "Connector:TestPoint")
+		(at 40.64 39.37 270)
 		(unit 1)
 		(body_style 0)
 		(exclude_from_sim no)
@@ -5883,14 +4492,13 @@
 		(dnp no)
 		(uuid "ad69b96f-c485-402a-970b-a7fe3eabe8a7")
 		(property "Reference" "TP1"
-			(at 38.1 29.21 90)
+			(at 43.815 41.275 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
 			)
 		)
 		(property "Value" "TestPoint"
@@ -5905,7 +4513,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "fabomatic-rev1.3:footprint_662d"
+		(property "Footprint" "fabomatic:footprint_662d"
 			(at 40.64 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -5938,7 +4546,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "0577-0-43-80-21-27-10-0"
+		(property "MPN" "0577-0-43-80-21-27-10-0"
 			(at 40.64 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -5949,7 +4557,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "null"
+		(property "LCSC" "C2895400"
 			(at 40.64 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -5958,52 +4566,6 @@
 				(font
 					(size 1.27 1.27)
 				)
-			)
-		)
-		(property "Supplier Part" "C2895400"
-			(at 40.64 34.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "LCSC"
-			(at 40.64 34.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Add into BOM" "no"
-			(at 40.64 34.29 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Origin Footprint" "TESTPOINT-TH_D0.5_0577-0-43-80-21-27-10-0"
-			(at 40.64 34.29 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
 			)
 		)
 		(pin "1"
@@ -6328,8 +4890,8 @@
 		)
 	)
 	(symbol
-		(lib_id "fabomatic-rev1.3:0577-0-43-80-21-27-10-0")
-		(at 252.73 41.91 270)
+		(lib_id "Connector:TestPoint")
+		(at 252.73 46.99 270)
 		(unit 1)
 		(body_style 0)
 		(exclude_from_sim no)
@@ -6339,14 +4901,13 @@
 		(dnp no)
 		(uuid "c274598c-bfcc-4660-bcf7-9d96097990ca")
 		(property "Reference" "TP3"
-			(at 250.19 36.83 90)
+			(at 255.905 45.085 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
 			)
 		)
 		(property "Value" "TestPoint"
@@ -6361,7 +4922,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "fabomatic-rev1.3:footprint_662d"
+		(property "Footprint" "fabomatic:footprint_662d"
 			(at 252.73 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -6394,7 +4955,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "0577-0-43-80-21-27-10-0"
+		(property "MPN" "0577-0-43-80-21-27-10-0"
 			(at 252.73 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -6405,7 +4966,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "null"
+		(property "LCSC" "C2895400"
 			(at 252.73 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -6414,52 +4975,6 @@
 				(font
 					(size 1.27 1.27)
 				)
-			)
-		)
-		(property "Supplier Part" "C2895400"
-			(at 252.73 41.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "LCSC"
-			(at 252.73 41.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Add into BOM" "no"
-			(at 252.73 41.91 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Origin Footprint" "TESTPOINT-TH_D0.5_0577-0-43-80-21-27-10-0"
-			(at 252.73 41.91 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
 			)
 		)
 		(pin "1"
@@ -6475,7 +4990,7 @@
 		)
 	)
 	(symbol
-		(lib_id "fabomatic-rev1.3:LD1117S33TR")
+		(lib_id "fabomatic:LD1117S33TR_SOT223_Tab4")
 		(at 218.44 44.45 0)
 		(unit 1)
 		(body_style 0)
@@ -6507,7 +5022,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "fabomatic-rev1.3:SOT-223_L6.5-W3.5-P2.30-LS7.0-BR"
+		(property "Footprint" "fabomatic:SOT-223_L6.5-W3.5-P2.30-LS7.0-BR"
 			(at 218.44 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -6540,30 +5055,7 @@
 				)
 			)
 		)
-		(property "LCSC Part Name" "输入15V 输出3.3V 800mA"
-			(at -17.78 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Origin Footprint" "SOT-223_L6.5-W3.5-P2.30-LS7.0-BR"
-			(at 218.44 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Manufacturer" "ST(意法半导体)"
+		(property "Manufacturer" "ST"
 			(at 218.44 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -6574,7 +5066,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "LD1117S33TR"
+		(property "MPN" "LD1117S33TR"
 			(at 218.44 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -6585,18 +5077,7 @@
 				)
 			)
 		)
-		(property "Supplier" "LCSC"
-			(at 218.44 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier Part" "C86781"
+		(property "LCSC" "C86781"
 			(at 218.44 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -6629,7 +5110,7 @@
 		)
 	)
 	(symbol
-		(lib_id "fabomatic-rev1.3:TP6841S6-A")
+		(lib_id "fabomatic:TP6841S6")
 		(at 73.66 39.37 180)
 		(unit 1)
 		(body_style 0)
@@ -6661,7 +5142,7 @@
 				(justify right top)
 			)
 		)
-		(property "Footprint" "fabomatic-rev1.3:SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL"
+		(property "Footprint" "fabomatic:SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL"
 			(at 73.66 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -6694,7 +5175,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "TP6841S6-A"
+		(property "MPN" "TP6841S6-A"
 			(at 73.66 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -6705,7 +5186,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "TECH PUBLIC(台舟)"
+		(property "Manufacturer" "TECH PUBLIC"
 			(at 73.66 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -6716,29 +5197,7 @@
 				)
 			)
 		)
-		(property "Supplier Part" "C2844924"
-			(at 73.66 39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "LCSC"
-			(at 73.66 39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part Name" "TP6841S6-A"
+		(property "LCSC" "C2844924"
 			(at 73.66 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -6855,7 +5314,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 129.54 95.25 180)
+		(at 45.72 39.37 0)
 		(unit 1)
 		(body_style 0)
 		(exclude_from_sim no)
@@ -6863,9 +5322,9 @@
 		(on_board no)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "ccd7625d-9bb8-4b4f-8a84-e5530516060b")
-		(property "Reference" "#FLG02"
-			(at 129.54 95.25 0)
+		(uuid "cd0d9351-0d68-4c54-9629-b111df637f5f")
+		(property "Reference" "#FLG05"
+			(at 45.72 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6876,7 +5335,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 129.54 100.33 0)
+			(at 45.72 35.56 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6886,7 +5345,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 118.11 -3.81 0)
+			(at 45.72 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6897,7 +5356,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 118.11 -3.81 0)
+			(at 45.72 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6908,7 +5367,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 118.11 -3.81 0)
+			(at 45.72 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6919,12 +5378,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "65f33d40-643c-462a-a3d6-744e61379eca")
+			(uuid "2a1fe124-0fbc-4e38-a77d-46b62dbadebc")
 		)
 		(instances
 			(project "FAB-O-MATIC-rev1.3"
-				(path "/1e1d7591-0da6-413a-99b8-9594e29c343a/7f090534-b97f-4e19-91eb-8efbe16b5621"
-					(reference "#FLG02")
+				(path "/1e1d7591-0da6-413a-99b8-9594e29c343a/80c29486-57ee-45d6-9481-86c7acd36b06"
+					(reference "#FLG05")
 					(unit 1)
 				)
 			)
